@@ -1,0 +1,4436 @@
+{
+  "what-is-grok-build": [
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "What is Grok Build"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Grok Build runs an AI agent on your code. You describe a task in plain words, the way you'd brief a teammate. The agent reads your codebase, plans the steps, edits files, runs commands, and checks its own work. Then you review the changes before you keep them."
+          ]
+        ],
+        [
+          "p",
+          {
+            "className": "note"
+          },
+          [
+            [
+              "strong",
+              {},
+              [
+                [
+                  "a",
+                  {
+                    "href": "https://grok.com/news/cursor-is-now-grok-build"
+                  },
+                  [
+                    "Cursor is now Grok Build."
+                  ]
+                ]
+              ]
+            ],
+            " The core app experience works as before, and everything in this course applies directly to Grok Build. If you see Cursor in an older screenshot, recording, or link, it refers to Grok Build, and configuration paths such as ",
+            [
+              "code",
+              {},
+              [
+                ".cursor/"
+              ]
+            ],
+            " still work as written."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Picture a normal morning. The money tests, which check how your app adds up invoice amounts, failed overnight. A teammate wants a small change to a settings page. Two pull requests wait for your review, and nobody has decided how next sprint's invoice export should handle large files. The failing tests and the settings change alone could take all morning. With an agent, you hand off the money tests with a note on what passing looks like, and you spend the time comparing 2 options for the invoice export. You hand off the settings change the same way. When the agent finishes, you read its changes, keep them, and start on the 2 pull request reviews."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "You can run Grok Build in 3 ways. Grok Build Desktop runs the agent in an app, and you work in its Agents Window, where you start agents, chat with them, and follow their work. The command-line interface (CLI) runs the agent in your terminal, and you can script it so your own tools start agent tasks. The software development kit (SDK) lets you build the same agent into your own applications."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Start in the desktop app. When you open your codebase with a local agent, the agent edits the copy of the code on your computer, the same code you run every day. Because you know that code, you can tell quickly whether the agent's changes fit."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Follow 1 task from prompt to changes"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "When you hand off the money tests, the work goes in 4 steps:"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "You tell the agent which tests fail and what passing looks like."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "The agent reads the tests and the code they cover, then works out a plan."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "It edits the code as it goes and runs the tests to check its work."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "When it finishes, you click the Changes tab to see the lines it added and removed."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "For example:"
+          ]
+        ],
+        [
+          "gb-prompt-demo",
+          {
+            "title": "Fix the failing money tests"
+          },
+          [
+            [
+              "gb-user",
+              {},
+              [
+                "The money tests are failing. Find the cause and fix it."
+              ]
+            ],
+            [
+              "gb-agent",
+              {},
+              [
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "tests/money.test.ts"
+                  ]
+                ],
+                " and ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "tests/dashboard.test.ts"
+                  ]
+                ],
+                " both pass. On the dashboard, the totals that use this sum are positive: monthly recurring revenue ",
+                [
+                  "strong",
+                  {},
+                  [
+                    "$3,026.00"
+                  ]
+                ],
+                ", open invoices ",
+                [
+                  "strong",
+                  {},
+                  [
+                    "$2,035.00"
+                  ]
+                ],
+                ", disputes ",
+                [
+                  "strong",
+                  {},
+                  [
+                    "$847.00"
+                  ]
+                ],
+                ", and collected this month ",
+                [
+                  "strong",
+                  {},
+                  [
+                    "$1,438.00"
+                  ]
+                ],
+                "."
+              ]
+            ],
+            [
+              "gb-file",
+              {
+                "name": "money.ts",
+                "added": "1",
+                "removed": "1"
+              },
+              []
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Read the changes the way you'd read a teammate's pull request. Look for files you didn't expect the agent to edit, and check that it fixed the code in ",
+            [
+              "code",
+              {},
+              [
+                "money.ts"
+              ]
+            ],
+            " instead of changing the tests to pass. If the change looks right, keep it. If it's close, send a follow-up prompt to correct it."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "On any task, the agent can misread a vague request, pick an approach your team avoids, or stop before the task is done. Build 2 habits to catch these problems:"
+          ]
+        ],
+        [
+          "ul",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Before you start, write down what done looks like, as a result you can check. For the money tests, done means both test files pass."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "When the agent finishes, review the changes before you keep them, as you did with ",
+                [
+                  "code",
+                  {},
+                  [
+                    "money.ts"
+                  ]
+                ],
+                "."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Ask for the right kind of help"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Some tasks need more than a direct edit. You might want a plan to review before any edits, help finding the cause of a bug, several pieces of work running at once, or an explanation of code you've never read. Grok Build has a mode for each: Plan, Debug, Multitask, and Ask. When you want the agent to edit files and run commands, as with the money tests, use the default, with no mode picked. If you didn't know why the money tests failed, you could start in Debug mode instead. Your organization may also limit what the agent can do, such as which models you can pick."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Grok Build hands your coding tasks to an agent that edits files and runs commands. You define done before you start, review the changes before you keep them, and pick a mode when a task needs more than a direct edit."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Try this"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Open Grok Build Desktop."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Go to the Agents Window."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Open a codebase you know well with a local agent."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Click New Chat."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Enter this prompt, which asks the agent to explain the codebase without changing anything:"
+          ]
+        ],
+        [
+          "gb-prompt-demo",
+          {
+            "title": "Explain the codebase and its folders"
+          },
+          [
+            [
+              "gb-user",
+              {},
+              [
+                "Explain what this codebase does and list its main folders. Don't edit any files or run any commands."
+              ]
+            ],
+            [
+              "gb-agent",
+              {},
+              [
+                "Ledgerly is a demo app for Fieldnote Workspace. It has a dashboard, invoices, collections, disputes, runbooks, and settings, and its customer data is synthetic and seeded.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                "The main folders are ",
+                [
+                  "code",
+                  {},
+                  [
+                    "app/"
+                  ]
+                ],
+                " for the Next.js pages and API routes, ",
+                [
+                  "code",
+                  {},
+                  [
+                    "components/"
+                  ]
+                ],
+                " for the UI, ",
+                [
+                  "code",
+                  {},
+                  [
+                    "lib/"
+                  ]
+                ],
+                " for the domain code, ",
+                [
+                  "code",
+                  {},
+                  [
+                    "prisma/"
+                  ]
+                ],
+                " for the database schema and seed, ",
+                [
+                  "code",
+                  {},
+                  [
+                    "tests/"
+                  ]
+                ],
+                " for the Vitest suite, and ",
+                [
+                  "code",
+                  {},
+                  [
+                    "scripts/"
+                  ]
+                ],
+                " for the demo reset.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                "I read ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "README.md"
+                  ]
+                ],
+                " and the top-level folders and changed nothing."
+              ]
+            ]
+          ]
+        ],
+        [
+          "ol",
+          {
+            "start": "5"
+          },
+          [
+            [
+              "li",
+              {},
+              [
+                "Compare the agent's answer with what you know about the codebase."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Click the Changes tab, and confirm the agent made no changes."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Click the Files tab, and confirm the folders match the ones the agent listed. If the agent lists a folder that doesn't exist, ask it which files it read."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "find-the-work-an-agent-can-do-for-you": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "A feature request, a bug report, a review queue, and a test that failed overnight can all compete for the same day. An agent can handle a real share of it, but only when you hand it the right tasks. Start by seeing where your effort goes today, then pick 1 task an agent can finish while you keep the decisions."
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "Two terms come up often:"
+      ]
+    ],
+    [
+      "ul",
+      {},
+      [
+        [
+          "li",
+          {},
+          [
+            [
+              "strong",
+              {},
+              [
+                "Agent:"
+              ]
+            ],
+            " An agent reads your code, plans the steps, edits files, runs commands, and checks its own work."
+          ]
+        ],
+        [
+          "li",
+          {},
+          [
+            [
+              "strong",
+              {},
+              [
+                "Agents Window:"
+              ]
+            ],
+            " In the Agents Window in Grok Build Desktop, you start agents, chat with them, and follow their work."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Follow the effort through your SDLC"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "The software development life cycle (SDLC) names the phases of every change you ship: plan, design, build, test, and deploy. Teammates often help with planning, design, testing, and deployment. For most developers, building the feature, which means writing the code and reviewing it, tends to take the most time."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "width": "100%"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/875c54ab175d4858e2c6.png",
+                "width": 1600,
+                "height": 800,
+                "labels": [],
+                "alt": "Diagram of the software development phases showing effort shifting from build toward planning, design, testing, and deployment as AI and agents take on more of the work"
+              },
+              []
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "When you begin integrating artificial intelligence (AI) into your software development process, it suggests code as you work and helps you write it. You spend less time writing and reviewing code. The effort doesn't disappear, though. It shifts toward planning, design, testing, and deployment, where your team's judgment counts most."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "As you get comfortable with AI, you start to hand whole tasks to an agent. An agent does more than suggest the next line. It reads your code, plans the steps, edits files, runs commands, and checks its own work. As the bottom row of the diagram, With an agent, shows, each task you hand off cuts the effort you spend building, and more of your effort goes to planning, design, testing, and deployment."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Think back to the morning you pictured, with the failing money tests. You can prompt an agent to find why the tests fail, build a plan, and make the fix. As it works, you can follow its changes in the Agents Window."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Grow from 1 agent to many"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Teams adopt agents in stages. Most start with 1 agent that works alongside them while they watch and steer. Later, some teams run many agents on many tasks at once. Those agents keep working without waiting for a person at each step."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "For now, focus on the first stage: 1 agent, 1 chat, and a codebase you know well. That focus gives you room to learn how to judge the agent's work before you trust it with more."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Before you get there, you need a first task worth handing off, one that gives you something real to watch and a clear way to tell when it's done."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Pick a first task and define done"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "A good first task fits 1 of 3 kinds of work:"
+          ]
+        ],
+        [
+          "ul",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Fix:"
+                  ]
+                ],
+                " repair a bug, a failing test, or a small problem that keeps recurring."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Refactor:"
+                  ]
+                ],
+                " restructure existing code without changing what it does."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Add:"
+                  ]
+                ],
+                " build a small feature that a teammate or user requested."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Pick a task small enough to explain to a teammate in 2 sentences. When the task changes code you know, you can review the agent's change with confidence instead of guessing whether it fits."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Once you've picked the task, write a definition of done, which tells you, and later the agent, when the task has finished. Write it as a result you can check, such as passing tests, a page that shows the right value, or a function that returns the expected output. Skip vague goals such as cleaner code or a better page, because neither you nor the agent can easily confirm when these tasks are done. A definition of done for a failing test could be \"The failing test passes, and every other test still passes.\""
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Try this"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "List the phases of your SDLC."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "For each phase, note 1 task from last week that took more time than it should have."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Choose 1 of those tasks to hand to an agent, in a codebase you know well, and label it a fix, a refactor, or a small feature."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Write 1 line that says what done looks like for that task."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Read the task and its definition of done as if a new teammate handed them to you, and rewrite any word like better or cleaner as a result you can test."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "open-a-codebase-you-know-in-grok-build": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "Use Grok Build in a codebase you know and begin with a simple request, such as asking the agent to start your application. That way, you can watch the agent work in your own code and see how it handles a real job."
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Choose where you work with Grok Build"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "You can use Grok Build on the desktop app, from a command-line interface (CLI), or from your own code through a software development kit (SDK). As you practice, you use Grok Build Desktop and its Agents Window, where you chat with agents and follow their work."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "For most developers, the desktop app is the right place to start. It supports every feature you need as you practice. To get it, click ",
+            [
+              "a",
+              {
+                "href": "https://cursor.com/download"
+              },
+              [
+                "Download Grok Build Desktop"
+              ]
+            ],
+            "."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Open your codebase with a local agent"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "When you open a repository, you give the agent context: the code, files, and docs it can read as it works. A local agent is an agent that runs on your computer. You can give it access to your files and your local network. That access lets you work closely with the agent as you build."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "width": "100%"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/ba6032b60223bc0c3b43.png",
+                "width": 1640,
+                "height": 1025,
+                "labels": [],
+                "alt": "Grok Build Agents Window with the open project control and the local agent option labeled"
+              },
+              []
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "For now, open your codebase with a local agent, so the agent works with the copy of the code on your computer. It's the same code you already run every day, so you can tell right away whether the agent's work fits. To start, open the Agents Window, open your repository with a local agent, and then click New Chat."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Ask the agent to start your application"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Ask Grok Build to start your application. The agent finds out how the application runs, installs the dependencies it needs, starts the application server, and opens the running application in the built-in browser, in a pane next to the chat or in its own window. For example:"
+          ]
+        ],
+        [
+          "gb-prompt-demo",
+          {
+            "title": "Start the application"
+          },
+          [
+            [
+              "gb-user",
+              {},
+              [
+                "Start the application."
+              ]
+            ],
+            [
+              "gb-agent",
+              {},
+              [
+                "Ledgerly is running at http://localhost:43173. The runbooks view is at http://localhost:43173/runbooks.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                "The database already had customer records, so the seed was skipped. Both pages respond with HTTP 200."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "As the agent works, follow its progress in the chat. You can see how the agent reasons and adjusts its plan as it works toward the goal. If the application needs something the agent can't find, tell it where to look, the same way you'd point a new teammate to the setup notes."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "For instance, you might see the agent read your README, install dependencies, and then start the development server. If it wants to run a command that needs your approval, it pauses and asks first. Read the command, and approve it if it matches what you expect."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Try this"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Click ",
+                [
+                  "a",
+                  {
+                    "href": "https://cursor.com/download"
+                  },
+                  [
+                    "Download Grok Build Desktop"
+                  ]
+                ],
+                ", install the app, and open the Agents Window."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Open the repository for your first task with a local agent, and click New Chat."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Send the Start the application prompt shown above."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "When the application opens in the built-in browser, click through 1 screen you know and confirm it behaves the way it does when you start it yourself. If it didn't start, read the agent's last few messages and give it the missing detail."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "choose-ai-assisted-or-agent-first-work": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "An agent can do a lot, but handing it every change isn't always the fastest path. For a 1-line fix, explaining the task can take longer than making the change. For a change that spans 10 files, doing it all by hand wastes the help you have. When you choose how to work with the agent for each task, you keep control of quality and spend your effort where it counts."
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Write the code yourself with AI-assisted work"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "In AI-assisted work, you write the code, and artificial intelligence (AI) helps inline, such as by suggesting completions as you write. As you write in a code file, AI suggestions appear in a popup box next to the line you're editing. To accept a suggestion, press Tab. To skip it, keep writing. This approach suits small, well-defined changes, where you already know what to write and where. You stay hands-on in every line, and AI saves you keystrokes and lookups."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "width": "100%"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/70e951575ebf7d980f0b.png",
+                "width": 1640,
+                "height": 800,
+                "labels": [],
+                "alt": "Inline AI-assisted edit/Tab suggestion in editor"
+              },
+              []
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Direct the work with agent-first work"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "In agent-first work, the agent writes the code. Tell the agent what should change. Then review the code it writes. When you don't pick a mode, the agent edits files and runs commands. This approach suits changes that span many files and any task you want to delegate. You spend your effort on the request and the review rather than on each edit."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Agent-first work doesn't always mean edits. In the example below, the prompt asks the agent to read the suggested-credit client and the v2 route, run the suggested-credit tests, and summarize what it finds without editing any files. The agent finds the files, runs both test files, and reports that the client still calls the deprecated v1 endpoint."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "width": "100%"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/d97336b733c832c0f3b4.png",
+                "width": 1640,
+                "height": 1082,
+                "labels": [],
+                "alt": "Agent-first run in which the agent reads the suggested-credit files, runs the suggested-credit tests with 1 of 2 test files failing, and reports that the client still calls v1, with no files edited"
+              },
+              []
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "When a task needs edits, the agent makes them too. For instance, say you need to rename a field that shows up in 12 files. Instead of finding each one yourself, you can describe the rename and let the agent find and update every place it appears. When it finishes, you read through the changes before you accept them, the same way you'd review a teammate's work."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Decide for each task"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Ask yourself these questions before you start. A yes points you to the way of working in the same row:"
+          ]
+        ],
+        [
+          "table",
+          {
+            "width": "100%"
+          },
+          [
+            [
+              "thead",
+              {},
+              [
+                [
+                  "tr",
+                  {},
+                  [
+                    [
+                      "th",
+                      {},
+                      [
+                        "Question"
+                      ]
+                    ],
+                    [
+                      "th",
+                      {},
+                      [
+                        "If yes, work"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            [
+              "tbody",
+              {},
+              [
+                [
+                  "tr",
+                  {},
+                  [
+                    [
+                      "td",
+                      {},
+                      [
+                        "Do you already know the exact lines to change?"
+                      ]
+                    ],
+                    [
+                      "td",
+                      {},
+                      [
+                        "AI-assisted"
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "tr",
+                  {},
+                  [
+                    [
+                      "td",
+                      {},
+                      [
+                        "Does the change touch several files or need code you haven't read yet?"
+                      ]
+                    ],
+                    [
+                      "td",
+                      {},
+                      [
+                        "Agent-first"
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "tr",
+                  {},
+                  [
+                    [
+                      "td",
+                      {},
+                      [
+                        "Do you want to hand the task off and review it later?"
+                      ]
+                    ],
+                    [
+                      "td",
+                      {},
+                      [
+                        "Agent-first"
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "tr",
+                  {},
+                  [
+                    [
+                      "td",
+                      {},
+                      [
+                        "Would explaining the task take longer than doing it?"
+                      ]
+                    ],
+                    [
+                      "td",
+                      {},
+                      [
+                        "AI-assisted"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "The choice isn't permanent. You might start agent-first on a feature, then switch to AI-assisted work to polish a few lines the agent wrote."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Try this"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Pick 2 tasks from your current work: 1 that fits AI-assisted work and 1 that fits agent-first work. Use the questions in Decide for each task."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Complete the AI-assisted task yourself, with AI suggestions."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Hand the agent-first task to the agent."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Compare the 2 experiences, and note which way of working fits your first task."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "give-the-agent-what-it-needs-to-do-good-work": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "A vague request leads to code you have to fix, and fixing an agent's guesses can take longer than writing the code yourself. The agent's results depend on a few inputs, and you control most of them. When you know which inputs drive the result, you can write requests that come back close to what you'd approve on the first try."
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Give the agent 4 inputs"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Grok Build picks models and gathers context for you, so you can focus on the work. The result depends on 4 parts:"
+          ]
+        ],
+        [
+          "ul",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Instructions:"
+                  ]
+                ],
+                " your prompt, plus any rules that apply. Rules are standing instructions that the agent follows."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Tools:"
+                  ]
+                ],
+                " the actions the agent can take, such as editing files, running commands, searching, and calling Model Context Protocol (MCP) servers. MCP servers connect the agent to external tools."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Model:"
+                  ]
+                ],
+                " the program that recognizes patterns and writes the response."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Context:"
+                  ]
+                ],
+                " the files, code, docs, and errors you give the agent."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "You write the instructions with every prompt. You add context when you open a codebase, name a file, or paste an error."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Follow the agent loop"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "An agent runs a loop. It repeats 4 steps until the job finishes:"
+          ]
+        ],
+        [
+          "figure",
+          {
+            "width": "100%"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/3380311a0c903cfe0ab0.png",
+                "width": 1600,
+                "height": 1040,
+                "labels": [],
+                "alt": "Agent loop diagram: Understand, Plan, Act, and Verify in a circle, with an arrow from Verify back to Understand when a check fails"
+              },
+              []
+            ]
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Understand:"
+                  ]
+                ],
+                " it gathers the context the task needs."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Plan:"
+                  ]
+                ],
+                " it decides on the steps and the files to touch."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Act:"
+                  ]
+                ],
+                " it writes code, edits files, and runs commands."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Verify:"
+                  ]
+                ],
+                " it checks its work and debugs problems it finds."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "You'll see this loop play out in the chat. The agent may open a few files to understand your code, list the steps it plans to take, make its edits, and then run your tests. If a test fails, the agent goes back through the loop until the job finishes, so it checks the work before you see it. Each step depends on your request, so write it with care."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Describe outcomes, then judge results"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Working with an agent splits the job 3 ways: you describe the outcome, the agent writes the code, and you judge the result. A request that describes an outcome well answers 4 questions a new teammate would ask:"
+          ]
+        ],
+        [
+          "ul",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "What should change?"
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Where in the code should it change?"
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Which patterns or limits should the agent follow?"
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "How will you both know the work has finished?"
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Here's a request that answers all 4:"
+          ]
+        ],
+        [
+          "gb-prompt-demo",
+          {
+            "title": "Fix a bug with a clear request"
+          },
+          [
+            [
+              "gb-user",
+              {},
+              [
+                "Fix the $400 suggested credit on dsp_1043 in lib/disputes/suggested-credit-api.ts. Follow the patterns in this repo. Done when tests pass."
+              ]
+            ],
+            [
+              "gb-agent",
+              {},
+              [
+                "The suggested-credit client for ",
+                [
+                  "code",
+                  {},
+                  [
+                    "dsp_1043"
+                  ]
+                ],
+                " now calls v2, so the page shows the Scale cap of $249.00 instead of the raw $400.00 claim.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "lib/disputes/suggested-credit-api.ts"
+                  ]
+                ],
+                " sets ",
+                [
+                  "code",
+                  {},
+                  [
+                    "SUGGESTED_CREDIT_API_VERSION"
+                  ]
+                ],
+                " to ",
+                [
+                  "code",
+                  {},
+                  [
+                    "\"v2\""
+                  ]
+                ],
+                ". The existing test already expected v2, so no new test was needed.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "code",
+                  {},
+                  [
+                    "npm test"
+                  ]
+                ],
+                " passes, 33 tests."
+              ]
+            ],
+            [
+              "gb-file",
+              {
+                "name": "lib/disputes/suggested-credit-api.ts",
+                "added": "1",
+                "removed": "1"
+              },
+              []
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Compare it with a request such as \"Fix the login bug.\" That shorter version leaves the agent to guess the file, the approach, and what counts as done. Each guess adds a chance for work you'll undo."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Say what's out of scope, too. If you want a new form field without validation for now, write \"Don't implement validation.\" A clear limit keeps the agent from building extra work that you then have to review."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Try this"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Write 1 sentence that says what your first task should change."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Add the file, folder, or screen where the change belongs."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Add any pattern to follow or limit to respect, including anything out of scope."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "End with your definition of done, and save the request for when you finish the task."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Read the request back and confirm it answers all 4 questions: what, where, which patterns or limits, and when done."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "match-the-mode-to-the-task": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "Not every request calls for new code. Sometimes you need an answer about unfamiliar code, a plan you can review, or a diagnosis of a failure. When the agent starts editing files before you've agreed on an approach, you end up reviewing and undoing changes you never wanted. Modes let you choose the kind of help you get, so the agent does the work the moment calls for and nothing more."
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Connect each mode to the agent loop"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Grok Build has 4 built-in modes. Here's what each mode does:"
+          ]
+        ],
+        [
+          "ul",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Ask"
+                  ]
+                ],
+                " gets you answers about unfamiliar code before you change anything."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Plan"
+                  ]
+                ],
+                " has the agent lay out the steps and the files it expects to touch, so you can correct the approach before any code changes."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Debug"
+                  ]
+                ],
+                " has the agent present hypotheses about the root cause of a failure and add logging to collect evidence while the code runs."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Multitask"
+                  ]
+                ],
+                " runs several parts of a task at once."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "When you don't pick a mode, the agent uses the default. The default, with no mode picked, has the agent write code, edit files, and run commands until the result meets your definition of done."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "To pick a mode, open the menu in the prompt box and click the mode. You can also press Shift+Tab to cycle through the modes. To go back to the default, clear the mode you picked."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "You choose the model in a separate control, the model picker. A new agent starts on Auto (shown as Auto Balance on Teams and Enterprise plans, where Optimize For is available; on Individual and Pro plans, the picker shows Auto alongside Fast, Context, Effort, and Model controls)."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "In the command-line interface (CLI), switch modes with the /ask, /plan, and /debug commands."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Get answers in Ask mode"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Ask mode helps when you face unfamiliar code, such as a codebase you just joined, or code that another team owns. Click Ask in the mode picker, then ask a direct question and set the length of the answer you want:"
+          ]
+        ],
+        [
+          "gb-prompt-demo",
+          {
+            "title": "Ask what the application does",
+            "mode": "Ask"
+          },
+          [
+            [
+              "gb-user",
+              {},
+              [
+                "Tell me what this application does in 2 sentences."
+              ]
+            ],
+            [
+              "gb-agent",
+              {},
+              [
+                "Ledgerly is a fictional B2B billing workspace for Fieldnote, operated by Avery Quinn, that tracks subscription invoices on three catalog plans: Starter at $49, Growth at $99, and Scale at $249. Its dashboard, invoice list, collections queue, and dispute pages show open balances, overdue accounts, and suggested credits for a seeded book of synthetic customers, with the demo clock frozen on 23 August 2026."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Use the answers to get oriented before you change anything. A few questions in Ask mode can save you from a request that rests on a wrong idea of how the code works."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Map the change in Plan"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Plan helps when a change touches several files or when you're not sure of the best approach. To start, click Plan in the mode picker, then write a plan request the same way you write any request: the outcome, where it belongs, and what's out of scope. For example:"
+          ]
+        ],
+        [
+          "gb-prompt-demo",
+          {
+            "title": "Plan the customer email change",
+            "mode": "Plan"
+          },
+          [
+            [
+              "gb-user",
+              {},
+              [
+                "Add a way to update the customer email on the customer detail screen. Don't implement email validation."
+              ]
+            ],
+            [
+              "gb-agent",
+              {},
+              [
+                "The only customer surface is the Customer card on the invoice detail page, so the plan puts the edit there and writes the email on the customer record.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                "The plan touches 3 files: ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "app/invoices/[id]/page.tsx"
+                  ]
+                ],
+                ", a new ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "components/customer-email-form.tsx"
+                  ]
+                ],
+                ", and a new PATCH route in ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "app/api/customers/[id]/route.ts"
+                  ]
+                ],
+                ".",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                "Out of scope: no format check, no required @, and no domain check.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                "To verify, open http://localhost:43173/invoices/inv_1048, save a new email, and reload."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "The agent lays out the steps and the files it expects to touch, so you can review the plan and correct the approach before any code changes. The plan below, from a different fix, shows the parts to check: the root cause, the change, what not to touch, and how to verify the result."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "width": "100%"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/2b5084d22c45a78a00d9.png",
+                "width": 1640,
+                "height": 1082,
+                "labels": [],
+                "alt": "Plan for the suggested-credit fix, with sections for the root cause, the one-line change, what not to touch, and how to verify"
+              },
+              []
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Read the plan the way you'd read a teammate's design note. Check that it touches the files you expect, follows the patterns your codebase uses, and stays inside the scope you set. You can also change the plan in 2 ways: send a follow-up message that asks the agent for changes, or edit the plan yourself where it opens in Grok Build. When the plan looks right, clear Plan to return to the default build mode (there is no separate Build item in the mode picker; if a plan card shows a build action, you can click it there) and have the agent build it."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Build without a mode"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "With no mode picked, the agent writes code, edits files, and runs commands until the result meets your definition of done."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "As it works, you can watch the edits and commands appear in the chat. When it finishes, it summarizes what it changed. If your definition of done names a check, such as passing tests, the agent can run that check itself before it tells you it's finished."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "You don't always need a plan first. A well-scoped change, one where you can say exactly what should change and how to check it, can go straight to the agent with no mode picked. A plan helps most when the change spans many files, when the approach isn't clear yet, or when a wrong turn would cost you a long review."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Find the root cause in Debug mode"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Debug mode helps when something fails and you don't know why. The agent investigates the codebase, presents hypotheses about the root cause, and adds logging to collect evidence while the code runs. You decide which hypothesis to pursue and reproduce the bug if you want proof. To start, click Debug in the mode picker. Then describe what fails, such as the name of the failing test, as in this prompt:"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            [
+              "span",
+              {},
+              [
+                "The suggested-credit test fails, and I don't know why. Find the root cause before you change any code."
+              ]
+            ]
+          ]
+        ],
+        [
+          "figure",
+          {
+            "width": "100%"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/bc7042d75b8782c7bed0.png",
+                "width": 1640,
+                "height": 1082,
+                "labels": [],
+                "alt": "Debug mode tracing a root cause"
+              },
+              []
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "For instance, for the failing suggested-credit test, Debug mode lists 5 hypotheses. It confirms that the API version constant still says v1 and rejects the other 4. The logging it adds records what happens when the code runs, so when you reproduce the bug, you can see which idea the evidence supports."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Once you agree on the cause, Debug mode makes a targeted fix. Then you rerun the reproduction steps to check it, and the agent removes its logging."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Try this"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "In the mode picker, click Ask, and enter the prompt below:"
+              ]
+            ]
+          ]
+        ],
+        [
+          "gb-prompt-demo",
+          {
+            "title": "Ask what the application does",
+            "mode": "Ask"
+          },
+          [
+            [
+              "gb-user",
+              {},
+              [
+                "Tell me what this application does in 2 sentences."
+              ]
+            ],
+            [
+              "gb-agent",
+              {},
+              [
+                "Ledgerly is a fictional B2B billing workspace for Fieldnote, operated by Avery Quinn, that tracks subscription invoices on three catalog plans: Starter at $49, Growth at $99, and Scale at $249. Its dashboard, invoice list, collections queue, and dispute pages show open balances, overdue accounts, and suggested credits for a seeded book of synthetic customers."
+              ]
+            ]
+          ]
+        ],
+        [
+          "ol",
+          {
+            "start": "2"
+          },
+          [
+            [
+              "li",
+              {},
+              [
+                "In the mode picker, click Plan."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Send a request for a small change in the code your first task touches. Name 1 thing that's out of scope, the way the customer email request above says \"Don't implement email validation.\""
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "When the plan lists the steps and files you expect, clear Plan to return to the default build mode (with no mode selected—or use the plan card's build action if shown) and have the agent build it."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Run your tests. If one fails, click Debug in the mode picker, describe the failing test, and choose a hypothesis before Debug mode makes a fix."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Note which mode your first task needs, so you can start there when you finish it."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "review-steer-and-rewind-the-agents-changes": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "An agent that moves fast can also go in the wrong direction fast. Requirements change mid-task, a teammate sends new feedback, or the agent picks an approach you don't want. You don't need to discard the work and restart. With a few controls, you can catch a wrong turn early, keep the good work, and undo the rest."
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Pick how involved you want to be"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "You decide how closely you follow the agent. These 3 habits cover most of what you need:"
+          ]
+        ],
+        [
+          "ul",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Review:"
+                  ]
+                ],
+                " read the changes."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Approve:"
+                  ]
+                ],
+                " let the agent go ahead, 1 action at a time or automatically for actions you trust."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Rewind:"
+                  ]
+                ],
+                " restore your code to an earlier point with a checkpoint."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "You can also stop and steer. When the agent heads the wrong way, stop it. Then redirect it, approve its changes, or rewind them."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Set what runs without asking"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Run Mode controls how much the agent can do without asking for your approval first. Go to Settings > Agents > Execution and Approvals, and click a Run Mode."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "width": "100%"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/bbb8e5b75eb4f10a6df9.png",
+                "width": 1600,
+                "height": 760,
+                "labels": [],
+                "alt": "Allowlist mode chart: allowlisted commands and workspace file edits run without asking. Other commands, MCP tools, and fetches wait for approval"
+              },
+              []
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "The Allowlist setting gives the agent a known set of commands it can run without asking for review. In Allowlist mode, commands, Model Context Protocol (MCP) tools, and fetches that aren't on the list still wait for your approval. The agent edits files in your workspace without asking. An allowlist works well for commands you run all day and trust completely, such as your test command, while anything riskier keeps coming back to you."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "The Run Mode dropdown offers 2 options besides Allowlist. Auto-Review (with Sandbox) runs known-safe calls and sends the rest to a safety review. Run Everything runs every tool call without asking. To add a command such as your test command, go to Settings > Agents > Execution and Approvals, expand the Allowlist Options accordion (which holds Command, MCP, Fetch Domain, and Read lists), and add it to the Command list."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Stop and steer mid-task"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "When you see the agent heading somewhere you don't want, click Stop in the chat. Then send a new prompt that says what changed and what you want now:"
+          ]
+        ],
+        [
+          "gb-prompt-demo",
+          {
+            "title": "Steer the stopped agent"
+          },
+          [
+            [
+              "gb-user",
+              {},
+              [
+                "Change of plan. Hide the whole value behind a control instead of hiding part of it."
+              ]
+            ],
+            [
+              "gb-agent",
+              {},
+              [
+                "The Customer card on an invoice now keeps the full email behind a control. ",
+                [
+                  "strong",
+                  {},
+                  [
+                    "Show email"
+                  ]
+                ],
+                " reveals the address, and ",
+                [
+                  "strong",
+                  {},
+                  [
+                    "Hide email"
+                  ]
+                ],
+                " puts it away again.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                "I checked this on INV-1048 (Maple & Ember Co) and INV-1047 (Silverpine Outfitters). The address stays off the card until Show email is clicked, and the invoice list is unchanged."
+              ]
+            ],
+            [
+              "gb-file",
+              {
+                "name": "app/invoices/[id]/page.tsx",
+                "added": "2",
+                "removed": "1"
+              },
+              []
+            ],
+            [
+              "gb-file",
+              {
+                "name": "components/customer-email.tsx",
+                "added": "39",
+                "removed": "0"
+              },
+              []
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "When you ",
+            [
+              "em",
+              {},
+              [
+                "steer"
+              ]
+            ],
+            " an agent, you re-prompt it to give it additional context, without losing the context it has already gathered. Suppose you asked the agent to hide part of a value on a screen, and halfway through, a teammate tells you to hide the whole value behind a control instead. Stop the agent, then send the updated request. The agent picks up from what it already learned about the screen rather than starting from nothing."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Ask the agent to pause for review"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "You can also set how involved you want to be inside the prompt itself. Add a line to any request that tells the agent when to stop."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "For example, after the agent drafts a plan, start the build with a line like this:"
+          ]
+        ],
+        [
+          "gb-prompt-demo",
+          {
+            "title": "Pause after each file"
+          },
+          [
+            [
+              "gb-user",
+              {},
+              [
+                "Build the plan. Stop every time you change a file for me to review."
+              ]
+            ],
+            [
+              "gb-agent",
+              {},
+              [
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "app/api/customers/[id]/route.ts"
+                  ]
+                ],
+                " is in place. Stopping here so you can review it before I change another file.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "code",
+                  {},
+                  [
+                    "PATCH /api/customers/[id]"
+                  ]
+                ],
+                " reads ",
+                [
+                  "code",
+                  {},
+                  [
+                    "{ email }"
+                  ]
+                ],
+                " from the body. If that customer id is missing, it returns 404. Otherwise it writes the string onto the ",
+                [
+                  "code",
+                  {},
+                  [
+                    "Customer"
+                  ]
+                ],
+                " row. There is no format check.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                "Say when to continue and I will add the form next."
+              ]
+            ],
+            [
+              "gb-file",
+              {
+                "name": "app/api/customers/[id]/route.ts",
+                "added": "32",
+                "removed": "0"
+              },
+              []
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "The agent then pauses after each file for your approval. Review the first 1 or 2 files. When you trust the direction, tell the agent to finish on its own:"
+          ]
+        ],
+        [
+          "gb-prompt-demo",
+          {
+            "title": "Let the agent finish on its own"
+          },
+          [
+            [
+              "gb-user",
+              {},
+              [
+                "Continue to the end. Don't wait for my approval."
+              ]
+            ],
+            [
+              "gb-agent",
+              {},
+              [
+                "The Customer card on an invoice can now change that account's email, and a save writes the value as typed.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                "The card shows the current address in a text field with a Save button. Save sends ",
+                [
+                  "code",
+                  {},
+                  [
+                    "PATCH /api/customers/[id]"
+                  ]
+                ],
+                ", and the route stores the string on the customer record. There is no format check, so a value like ",
+                [
+                  "code",
+                  {},
+                  [
+                    "desk maple"
+                  ]
+                ],
+                " is saved.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                "Because the address lives on the customer, every invoice for that account shows the new value after a reload."
+              ]
+            ],
+            [
+              "gb-file",
+              {
+                "name": "app/api/customers/[id]/route.ts"
+              },
+              []
+            ],
+            [
+              "gb-file",
+              {
+                "name": "components/customer-email-form.tsx"
+              },
+              []
+            ],
+            [
+              "gb-file",
+              {
+                "name": "app/invoices/[id]/page.tsx",
+                "added": "3",
+                "removed": "2"
+              },
+              []
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "This pattern gives you close control at the start. Once the direction looks right, you trade that control for speed."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Read the changes before you accept"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Every change shows the lines the agent added and removed. After the agent finishes, click the Changes tab and then the Last Agent Turn scope, or click Review in the end-of-turn summary, to see the changes from its last turn."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "width": "100%"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/76591ff08ff7c1b82321.png",
+                "width": 1640,
+                "height": 552,
+                "labels": [],
+                "alt": "Review of the changes with accept and reject controls"
+              },
+              []
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Read the changes the way you'd review a teammate's pull request. Look for files you didn't expect the agent to touch, names that don't match your codebase's patterns, removed code you still need, and tests the agent edited to pass instead of fixing the code."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Rewind with a checkpoint"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "When a change goes wrong, a checkpoint lets you rewind to the state before a prompt. Scroll up to the prompt you sent before the change and click Restore checkpoint on the prompt row (the label changes to Redo checkpoint after you click it). Checkpoints make it safe to try an uncertain approach, because if it fails, you rewind and try a different request. For instance, if you're not sure whether a new library or a small helper function is the better fix, ask for one, review it, restore the checkpoint, and then ask for the other."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "A checkpoint is meant to restore the files the agent changed, though it doesn't undo commands the agent already ran, such as installing a package. Always check the Changes tab or ",
+            [
+              "code",
+              {},
+              [
+                "git status"
+              ]
+            ],
+            " afterward—if any files remain edited on disk after restoring a checkpoint, discard those remaining edits in the Changes tab or Git."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Try this"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Send a request for a small change near your first task, then click Stop before the agent finishes."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Send an updated request that changes the direction and starts with \"Stop every time you change a file for me to review.\""
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Review the first file the agent changes, then tell it to continue to the end without waiting for your approval."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Click the Changes tab, click the Last Agent Turn scope, and confirm the changes match your request, with no surprise files."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Scroll up to the prompt before the change and click Restore checkpoint on the prompt row (the button changes to Redo checkpoint)."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Check the Changes tab or ",
+                [
+                  "code",
+                  {},
+                  [
+                    "git status"
+                  ]
+                ],
+                " to confirm your code matches its state before the change; if any files remain edited on disk, discard the remaining edits in the Changes tab or Git."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "let-auto-pick-the-model-for-each-task": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "Picking a model by hand for every change slows you down. You judge each task, recall which model fits it, and keep that list current as models change. The model is the program that recognizes patterns and writes the response. Some models are faster and cost less, and others take more time to work through hard problems. A quick rename doesn't need the same model as a refactor that touches your whole data layer. Auto can make that call for you, so you can focus on the task and the result."
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Compare picking a model yourself"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Start with the manual approach, so you can see what Auto saves you. When you pick models by hand, you follow a few rules on every change you request:"
+          ]
+        ],
+        [
+          "ul",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Start on the default model, and switch to a stronger one if it misses."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Use a faster model for routine work."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Use a more intelligent model for ambiguous work or a refactor."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "These rules work, but each one makes you stop, judge the task, and recall which model does what. Every stop pulls your attention away from the feature."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Let Auto choose the model"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "A new agent starts on Auto, and Auto picks a model for each request. On Teams and Enterprise plans, selecting Auto in the model picker reveals Optimize For, which sets how Auto weighs cost against capability with 3 options: Intelligence, Balance, and Cost. With Balance or Intelligence, Auto routes by the type of task, so routine requests can run on a cost-effective model and harder requests on a more capable one. With Cost, Auto keeps token spend low and doesn't route by task. On Individual and Pro plans, Optimize For isn't shown—instead, the model picker displays Auto alongside Fast, Context, Effort, and Model controls. Routing by task also depends on your plan."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "width": "320"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/2eb66c917cd0c987fa42.png",
+                "width": 766,
+                "height": 550,
+                "labels": [],
+                "alt": "Model picker with Auto selected"
+              },
+              []
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Balance weighs intelligence, speed, and cost. Intelligence sends harder tasks to the most capable models. Both use your usage limits faster than Cost. For instance, with Balance on, a typo fix may run on a fast model, while a redesign of a component runs on a stronger one. Responses don't show which model Auto picked unless your team turns that on, so check with your team if you want to see it."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Try this"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Click the model picker and select Auto. On a Teams or Enterprise plan, click Optimize For and select Balance or Intelligence. On an Individual or Pro plan (where Optimize For doesn't appear), leave Auto on or note the Fast, Context, Effort, and Model controls in the picker."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Send a routine request about your first task, such as a question about the code it touches."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Send your next ambiguous task or refactor."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Compare each result with its definition of done."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "set-rules-so-the-agent-follows-your-standards": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "After a few tasks, you notice yourself writing the same reminders. Don't rename this. Use our date format. Ask before you touch that screen. Each reminder costs you time, and the one time you forget, you get a change you have to undo. A rule saves the reminder once, so the agent follows it on every request."
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Decide what belongs in a rule"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Rules give the agent standing instructions. A rule tells the agent what must or must not happen. Strong rules share 3 traits:"
+          ]
+        ],
+        [
+          "ul",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "They name a specific behavior, such as editing a database migration file."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "They say what the agent should do instead, or when the rule doesn't apply."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "They describe a result you can test with a single request."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "For example, in a codebase that keeps database migrations, the files that change the database's structure, a rule might say: \"Never edit files in the migrations folder. To change the database schema, add a new migration file instead.\" The rule names 1 behavior, tells the agent what to do instead, and lets you test it with 1 request, such as asking the agent to change a column in an existing migration. If your codebase has no migrations folder, pick a behavior your own team guards against, such as putting API keys in source files."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Choose the scope"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Rules apply at 3 levels: user rules for you, project rules for 1 codebase, and team rules for your whole team on Teams and Enterprise plans. Pick the narrowest level that covers the people who need the rule."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "width": "100%"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/d38491e8c5e540210203.png",
+                "width": 1640,
+                "height": 740,
+                "labels": [],
+                "alt": "Rules settings: scope options + manual rule file"
+              },
+              []
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "A user rule follows you across your work and affects no one else. It suits your own preferences and a first try at any rule. If you work alone, user rules may cover everything you need. If you work on a team, a standard that every teammate should follow belongs at the project or team level, and your team may already set team rules that apply to everyone."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "You can also give project instructions in an ",
+            [
+              "code",
+              {},
+              [
+                "AGENTS.md"
+              ]
+            ],
+            " file, a plain Markdown file at the root of your repository. The agent reads it as standing instructions for that codebase. For instance, an ",
+            [
+              "code",
+              {},
+              [
+                "AGENTS.md"
+              ]
+            ],
+            " file might say: \"Use the date helpers in ",
+            [
+              "code",
+              {},
+              [
+                "utils/date"
+              ]
+            ],
+            " for all date formatting. Don't add a new date library.\""
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Create a rule from the chat"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Grok Build includes a built-in command, /create-rule, that turns a plain description into a rule. Describe the behavior, what the agent should do instead, and the scope."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Customize, which you open from the sidebar, is a single view with filter pills (Plugins, MCPs, Skills, Subagents, Rules, Commands, and Hooks) and an All scope dropdown at the left of the filter row. To see the rule, open Customize, click the Rules filter, and set the All scope dropdown to User."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Test the rule"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "A rule you haven't tested might not do what you expect. Test it by asking for exactly what the rule forbids, such as asking the agent to change a column in an existing migration. The agent should follow the rule rather than make the change, for example by offering to add a new migration instead. If it makes the change anyway, ask the agent to suggest clearer wording for the rule, update the rule, and test again."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Add a rule by hand when chat can't create it"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Some organizations turn on privacy mode. On some of those accounts, you can't create rules from the chat. You can still add the rule yourself:"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Ask the agent to show you the rule so you can add it manually, as in the prompt below:"
+              ]
+            ]
+          ]
+        ],
+        [
+          "gb-prompt-demo",
+          {
+            "title": "Show the rule text"
+          },
+          [
+            [
+              "gb-user",
+              {},
+              [
+                "Show me the rule so I can add it manually."
+              ]
+            ],
+            [
+              "gb-agent",
+              {},
+              [
+                "Open Customize, click the Rules filter, and set the All scope dropdown to User to add this rule. Title: ",
+                [
+                  "strong",
+                  {},
+                  [
+                    "Never edit migration files"
+                  ]
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                "Never edit files in the migrations folder. To change the database schema, add a new migration file instead."
+              ]
+            ]
+          ]
+        ],
+        [
+          "ol",
+          {
+            "start": "2"
+          },
+          [
+            [
+              "li",
+              {},
+              [
+                "Copy the rule text from the agent's answer."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Open Customize and click the Rules filter."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Click Add Rule."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Paste the rule text and save it."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Spot your organization's existing setup"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "If you notice rules you didn't add, your organization or a teammate likely added them. If you notice MCP servers you didn't add, your team likely shared them, either through a team marketplace or in the codebase's ",
+            [
+              "code",
+              {},
+              [
+                ".cursor/mcp.json"
+              ]
+            ],
+            " file. In a team marketplace, your team shares plugins. A plugin bundles rules and MCP servers for teammates to install. Shared plugins save you setup work and keep your work in line with team standards. Read them before you add your own, so the rules you write fit alongside them instead of repeating or contradicting them."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Try this"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Write down 1 reminder you gave the agent more than once while you practiced on your first task."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Rewrite it as a rule that names the behavior and what the agent should do instead, then send it with /create-rule as a user rule."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Open Customize, click the Rules filter, set the All scope dropdown on the left to User, and confirm the rule appears."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Ask the agent for something the rule forbids, and confirm it follows the rule. If it makes the change anyway, ask the agent to suggest clearer wording for the rule. Update the rule with that wording, and test it again."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "connect-tools-with-mcp-and-track-work-in-canvas": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "Your work reaches beyond your code. Designs, issues, docs, and slides live in other tools, and copying them into chat by hand slows you down and leaves gaps. Long sessions create a second problem: after a full day with an agent, you can lose track of what happened. Model Context Protocol (MCP) servers connect the agent to more of your tools, and Canvas gives you a live view of the work, so you spend less time copying and less time reconstructing."
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Connect the agent to more tools"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "MCP servers connect the agent to external tools and give it more context. With an MCP server for a tool, the agent can read from that tool or act in it as part of a task, such as building a short slide deck in a design tool from the work you just finished."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "width": "100%"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/24319ef245fd7a7772db.png",
+                "width": 1600,
+                "height": 960,
+                "labels": [],
+                "alt": "Diagram of the agent in the center, connected through MCP servers to an issue tracker, a design tool, and a docs tool"
+              },
+              []
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "With an MCP server for your issue tracker, you can ask the agent to read the issue for a bug before it starts the fix, so it works from the same details you see."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "To see which MCP servers you can use, open Customize and click the MCPs filter (you can also narrow by scope with the All dropdown at the left of the filter row). If you don't see any servers there, check with your team about which servers you can use. If you see servers you didn't add, your team likely shared them, either through a team marketplace or in the codebase's ",
+            [
+              "code",
+              {},
+              [
+                ".cursor/mcp.json"
+              ]
+            ],
+            " file. On Enterprise plans, your team can set an MCP allowlist that controls which servers you can run. Once you know which servers you can use, name the tool and the result you want when you ask for work through one, the same way you'd name a file:"
+          ]
+        ],
+        [
+          "gb-prompt-demo",
+          {
+            "title": "Build slides through MCP"
+          },
+          [
+            [
+              "gb-user",
+              {},
+              [
+                "Create 3 slides in <tool> outlining how I used Grok Build to develop a new feature."
+              ]
+            ],
+            [
+              "gb-agent",
+              {},
+              [
+                "The deck ",
+                [
+                  "strong",
+                  {},
+                  [
+                    "Building the customer email edit with Grok Build"
+                  ]
+                ],
+                " is in Google Slides, with 3 slides.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "strong",
+                  {},
+                  [
+                    "Slide 1, Plan"
+                  ]
+                ],
+                ": Plan mode put the edit on the Customer card of invoice detail and kept email validation out of scope.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "strong",
+                  {},
+                  [
+                    "Slide 2, Build"
+                  ]
+                ],
+                ": In the default build mode, the agent added the ",
+                [
+                  "code",
+                  {},
+                  [
+                    "PATCH /api/customers/[id]"
+                  ]
+                ],
+                " route in ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "app/api/customers/[id]/route.ts"
+                  ]
+                ],
+                ", the form in ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "components/customer-email-form.tsx"
+                  ]
+                ],
+                ", and the card change in ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "app/invoices/[id]/page.tsx"
+                  ]
+                ],
+                ".",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "strong",
+                  {},
+                  [
+                    "Slide 3, Review"
+                  ]
+                ],
+                ": You reviewed the route before the form went in, then saved a new email on INV-1048 and confirmed it after a reload."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Track the work in Canvas"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Canvas gives you a live surface that the agent builds while you watch. The agent creates interactive artifacts that open in a narrow pane on the right side of the window, and you can use them to track what's happening in a session. To get a canvas like the one below, send a prompt such as \"Create a canvas that summarizes the suggested-credit fix.\" This canvas shows the one-line change, what changed on screen and in the tests, the files the agent touched and left alone, and how it verified the fix."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "width": "100%"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/48b7fc4943eb90dbc8c2.png",
+                "width": 1640,
+                "height": 832,
+                "labels": [],
+                "alt": "Canvas titled Suggested-credit fix, dsp_1043, with the one-line version change, a before-and-after table for the dispute and the tests, lists of files touched and left untouched, and a verified test run"
+              },
+              []
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "An artifact might be a table of the files you changed, a diagram of how a feature fits together, or a checklist of what's left. Halfway through a long refactor, you can ask for a canvas that shows which files the agent has updated and which ones remain."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Canvas helps most after a long session, when you've lost track of what changed and why. A summary canvas helps you write a status update, prepare a handoff to a teammate, or remind yourself where to pick up next time. To get one, send a prompt such as \"Create a canvas explaining what we did today.\""
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Grok Build saves each canvas so you can reopen it later. To share a canvas, click Publish in the canvas toolbar. Copy the link and send it to a teammate. Your teammate can open the canvas in a browser with read-only access. To share, you need a paid plan, team membership, and a privacy mode that allows data storage. Your team can also turn off sharing."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Try this"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Open Customize, click the MCPs filter, and choose 1 server for a tool you use in your work."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Ask the agent for 1 small result in that tool that helps your first task, such as reading its issue, and name the tool in your request."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "At the end of your session, send the prompt below:"
+              ]
+            ]
+          ]
+        ],
+        [
+          "gb-prompt-demo",
+          {
+            "title": "Recap the session in a canvas"
+          },
+          [
+            [
+              "gb-user",
+              {},
+              [
+                "Create a canvas explaining what we did today."
+              ]
+            ],
+            [
+              "gb-agent",
+              {},
+              [
+                "The canvas ",
+                [
+                  "strong",
+                  {},
+                  [
+                    "What we did today"
+                  ]
+                ],
+                " is open on the right. It follows the customer email edit from plan to review, then the deck you built from it.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "strong",
+                  {},
+                  [
+                    "Plan"
+                  ]
+                ],
+                ": The edit lives on the Customer card of invoice detail, with no email validation.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "strong",
+                  {},
+                  [
+                    "Build"
+                  ]
+                ],
+                ": 3 files changed. ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "app/api/customers/[id]/route.ts"
+                  ]
+                ],
+                " and ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "components/customer-email-form.tsx"
+                  ]
+                ],
+                " are new, and ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "app/invoices/[id]/page.tsx"
+                  ]
+                ],
+                " renders the form.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "strong",
+                  {},
+                  [
+                    "Review"
+                  ]
+                ],
+                ": The agent paused after the route, then ran to the end. A save on INV-1048 writes the email as typed, and every invoice for that customer shows it after a reload.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "strong",
+                  {},
+                  [
+                    "Slides"
+                  ]
+                ],
+                ": The 3-slide Google Slides deck covers Plan, Build, and Review."
+              ]
+            ]
+          ]
+        ],
+        [
+          "ol",
+          {
+            "start": "4"
+          },
+          [
+            [
+              "li",
+              {},
+              [
+                "Compare the canvas with your own memory of the session, and ask the agent to add anything it left out."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "work-within-your-organizations-controls": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "You open Customize and find rules you didn't write. A menu option your teammate described doesn't appear for you. These differences usually mean your organization has set up Grok Build for its own needs. When you know what your organization controls, you can build on its setup instead of working against it, and you know whom to ask when something seems missing."
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Spot the controls you see day to day"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Your organization can control many parts of Grok Build. Three of them show up most often in your daily work:"
+          ]
+        ],
+        [
+          "ul",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Models you can pick:"
+                  ]
+                ],
+                " on Enterprise plans, your team can limit the models you use, and Auto picks only from the models your team allows."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Rules the agent follows:"
+                  ]
+                ],
+                " your team can enforce rules that the agent follows alongside your own rules."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Model Context Protocol (MCP) servers you can run:"
+                  ]
+                ],
+                " on Enterprise plans, your team can set an MCP allowlist that controls which servers you can run."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Privacy mode can also keep you from creating rules in the chat. In that case, add them by hand in Customize."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "When something you expect doesn't appear, check with your team before you look for a workaround. The control might exist for a reason that protects your code or your customers."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Try this"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Open Customize, click the Rules and MCPs filter pills (using the All scope dropdown on the left if needed), and note any rules or MCP servers you didn't add."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Click the model picker and select Auto. On a Teams or Enterprise plan, click Optimize For and note the options; on an Individual or Pro plan (where Optimize For doesn't appear), note the Auto, Fast, Context, Effort, and Model controls instead."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Write 1 question for your team about anything your first task needs that you didn't find."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Sort your notes into items you'll reuse and items to raise with your team."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "complete-a-real-task-from-prompt-to-approved-changes": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "You've picked a task, written a request for it, and practiced every habit on small changes near it. Now the task itself needs finishing. When you carry it from the first prompt to approved changes, you see what an agent can do for your own work, and you leave with a pattern you can repeat tomorrow."
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "See how 1 developer runs a fix"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "A developer gets a report that a discount calculation in her team's billing service applies the wrong maximum. Here's how she runs the fix from start to finish."
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "She orients in Ask mode."
+                  ]
+                ],
+                " She hasn't worked in the billing code before, so she clicks Ask in the mode picker and sends this request:"
+              ]
+            ]
+          ]
+        ],
+        [
+          "gb-prompt-demo",
+          {
+            "title": "Orient in Ask mode",
+            "mode": "Ask"
+          },
+          [
+            [
+              "gb-user",
+              {},
+              [
+                "Where does this billing service calculate discounts? Show me the function that applies them and the constant that sets the maximum discount."
+              ]
+            ],
+            [
+              "gb-agent",
+              {},
+              [
+                "Discounts are applied in ",
+                [
+                  "code",
+                  {},
+                  [
+                    "applyDiscount()"
+                  ]
+                ],
+                " in ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "src/billing/discounts.ts"
+                  ]
+                ],
+                ". It clamps the result with ",
+                [
+                  "code",
+                  {},
+                  [
+                    "MAX_DISCOUNT_PERCENT"
+                  ]
+                ],
+                ", which is set to ",
+                [
+                  "code",
+                  {},
+                  [
+                    "50"
+                  ]
+                ],
+                " near the top of the file. The tests for it are in ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "src/billing/discounts.test.ts"
+                  ]
+                ],
+                "."
+              ]
+            ]
+          ]
+        ],
+        [
+          "ol",
+          {
+            "start": "2"
+          },
+          [
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "She skips planning."
+                  ]
+                ],
+                " The Ask answer shows that the fix touches 1 constant, ",
+                [
+                  "code",
+                  {},
+                  [
+                    "MAX_DISCOUNT_PERCENT"
+                  ]
+                ],
+                ", in 1 file. She can also say exactly how to check it, so she doesn't need a plan first."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "She writes a request that can finish."
+                  ]
+                ],
+                " She sends this request and lets Auto choose the model:"
+              ]
+            ]
+          ]
+        ],
+        [
+          "gb-prompt-demo",
+          {
+            "title": "Make the fix",
+            "model": "Auto"
+          },
+          [
+            [
+              "gb-user",
+              {},
+              [
+                "Fix the discount maximum in src/billing/discounts.ts. MAX_DISCOUNT_PERCENT should be 30, per the billing spec, not 50. Add a test in src/billing/discounts.test.ts that checks a 40% discount is capped at 30%. Follow the patterns in this repo. Done when npm test -- discounts passes."
+              ]
+            ],
+            [
+              "gb-agent",
+              {},
+              [
+                "Found ",
+                [
+                  "code",
+                  {},
+                  [
+                    "MAX_DISCOUNT_PERCENT"
+                  ]
+                ],
+                " near the top of ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "src/billing/discounts.ts"
+                  ]
+                ],
+                ". I'll change it from ",
+                [
+                  "code",
+                  {},
+                  [
+                    "50"
+                  ]
+                ],
+                " to ",
+                [
+                  "code",
+                  {},
+                  [
+                    "30"
+                  ]
+                ],
+                ", add a test to ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "src/billing/discounts.test.ts"
+                  ]
+                ],
+                " that follows the existing ",
+                [
+                  "code",
+                  {},
+                  [
+                    "applyDiscount()"
+                  ]
+                ],
+                " cases, then run ",
+                [
+                  "code",
+                  {},
+                  [
+                    "npm test -- discounts"
+                  ]
+                ],
+                "."
+              ]
+            ]
+          ]
+        ],
+        [
+          "ol",
+          {
+            "start": "4"
+          },
+          [
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "She steers when the agent drifts."
+                  ]
+                ],
+                " The agent starts to rewrite ",
+                [
+                  "code",
+                  {},
+                  [
+                    "formatInvoiceTotal()"
+                  ]
+                ],
+                ", a nearby function that formats invoice totals for display. The maximum discount has nothing to do with display, so that rewrite falls outside the fix. She clicks Stop and sends this request. The agent undoes that edit and finishes the fix:"
+              ]
+            ]
+          ]
+        ],
+        [
+          "gb-prompt-demo",
+          {
+            "title": "Steer the agent"
+          },
+          [
+            [
+              "gb-user",
+              {},
+              [
+                "Only change MAX_DISCOUNT_PERCENT and add the test. Don't touch formatInvoiceTotal() or any other function in src/billing/discounts.ts."
+              ]
+            ],
+            [
+              "gb-agent",
+              {},
+              [
+                "Reverted my edits to ",
+                [
+                  "code",
+                  {},
+                  [
+                    "formatInvoiceTotal()"
+                  ]
+                ],
+                ". The only change in ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "src/billing/discounts.ts"
+                  ]
+                ],
+                " is ",
+                [
+                  "code",
+                  {},
+                  [
+                    "MAX_DISCOUNT_PERCENT"
+                  ]
+                ],
+                ", now ",
+                [
+                  "code",
+                  {},
+                  [
+                    "30"
+                  ]
+                ],
+                ". The new test in ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "src/billing/discounts.test.ts"
+                  ]
+                ],
+                " checks that a 40% discount is capped at 30%. ",
+                [
+                  "code",
+                  {},
+                  [
+                    "npm test -- discounts"
+                  ]
+                ],
+                " passes."
+              ]
+            ],
+            [
+              "gb-file",
+              {
+                "name": "src/billing/discounts.ts",
+                "added": "1",
+                "removed": "1"
+              },
+              []
+            ],
+            [
+              "gb-file",
+              {
+                "name": "src/billing/discounts.test.ts",
+                "added": "8"
+              },
+              []
+            ]
+          ]
+        ],
+        [
+          "ol",
+          {
+            "start": "5"
+          },
+          [
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "She reads the changes before she accepts."
+                  ]
+                ],
+                " She clicks the Changes tab, confirms the agent changed only the value and added the test, and runs the tests herself."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "She saves what she learned."
+                  ]
+                ],
+                " She has given the same reminder on earlier tasks, so she turns it into a user rule with /create-rule. She sends this request:"
+              ]
+            ]
+          ]
+        ],
+        [
+          "gb-prompt-demo",
+          {
+            "title": "Save a user rule"
+          },
+          [
+            [
+              "gb-user",
+              {},
+              [
+                "/create-rule When I ask for a fix, change only what the fix needs. Don't edit nearby functions unless I ask."
+              ]
+            ],
+            [
+              "gb-agent",
+              {},
+              [
+                "Created a user rule: \"Change only what the fix needs. Don't edit nearby functions unless asked.\" It applies to all your projects. You can find it by opening Customize and clicking the Rules filter."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Notice where she spent her effort: on the question, the request, 1 correction, and the review. The agent handled the search, the edit, and the test run."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Run your own task"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Your task probably touches more than 1 value, so start with a plan. In the mode picker, click Plan and send the request you wrote for your first task. The agent lays out the steps and the files it expects to touch, so you can correct the approach before any code changes. Check that the plan touches the files you expect, follows the patterns your codebase uses, and stays inside the scope you set. You can edit the plan yourself or send a follow-up message. When the plan looks right, clear Plan to return to the default build mode (with no mode selected—or click the plan card's build action if shown) and have the agent build it."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Is your task as small as hers? If you can say what should change and how to check it, skip the plan. Send your prompt to the agent. Either way, stay close enough to steer, and read every change before you accept it."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Once you approve the change, finish it the way you'd finish any other work. Commit it, open a pull request, and let your team review it as usual. If the task feels too big to explain in 2 sentences, split it into smaller tasks and hand them off 1 at a time."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "If the task stalls or drifts, use what you practiced. Stop and steer when the direction changes. Restore a checkpoint when a change goes wrong. Switch to Debug mode when something fails and you don't know why."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Try this"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Open the repository for your first task with a local agent. If you haven't worked in that code before, send an Ask mode question to orient yourself."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "In the mode picker, click Plan, send the request you wrote for your first task, and review the plan. When it looks right, clear Plan to return to the default build mode (or use the plan card's build action if shown), and let Auto choose the model."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Stop and steer if the agent heads somewhere you didn't intend."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Click the Changes tab, read every change, and test the result against your definition of done before you accept the work."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Turn 1 reminder you gave during the task into a rule, then open Customize, click the Rules filter (with the All scope dropdown on the left), and confirm it appears."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Keep the loop going"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "You started with a task you'd been putting off. You've now handed it to an agent, steered it, reviewed every line it changed, and saved what you learned as a rule. That loop works for every task: describe the outcome, let the agent build, and judge the result."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Pick your next task and run it the same way. When you catch yourself waiting on an agent and wishing you could hand it more, you can start directing several agents at once."
+          ]
+        ]
+      ]
+    ]
+  ]
+}

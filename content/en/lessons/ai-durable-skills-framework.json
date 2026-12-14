@@ -1,0 +1,1310 @@
+{
+  "main": [
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Why do durable skills matter?"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "AI tools keep changing. New models, new features, and new ways of working keep showing up in the tools you use every day. If your skills cover only 1 tool, you may have to start over each time that tool changes."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Durable skills go with you. They help you decide what to hand to AI, give it what it needs, check what comes back, and stand behind the result."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "You need 2 kinds of AI skill:"
+          ]
+        ],
+        [
+          "ul",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Durable skill"
+                  ]
+                ],
+                ": An AI skill you use no matter which tool is open."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Tool-specific skill"
+                  ]
+                ],
+                ": An AI skill for getting the most benefit from 1 specific tool."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Use this article to pick the durable skills your role needs, write a task statement for each, and check each skill on real work."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "What does the AI Skills Taxonomy cover?"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "The AI Skills Taxonomy names the skills you need to work with AI tools and agents, and to think clearly when AI is part of the work. It has 2 families:"
+          ]
+        ],
+        [
+          "ul",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "AI Thinking"
+                  ]
+                ],
+                ": Judgment when AI is part of the work, in 3 domains and 12 skills."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "AI Fluency"
+                  ]
+                ],
+                ": Working with AI tools and agents, in 4 domains and 16 skills."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Each family breaks into domains, which use noun names because they name the top-level groupings, such as Delegation and Output Verification. Each domain has a set of skills. Skill names are short verb phrases, such as Evaluate AI output and Calibrate trust in AI. A verb names an observable action, so each skill stays tied to what you do and how someone assesses it."
+          ]
+        ],
+        [
+          "h3",
+          {},
+          [
+            "What are the 7 domains in the taxonomy?"
+          ]
+        ],
+        [
+          "table",
+          {},
+          [
+            [
+              "thead",
+              {},
+              [
+                [
+                  "tr",
+                  {},
+                  [
+                    [
+                      "th",
+                      {},
+                      [
+                        "Family"
+                      ]
+                    ],
+                    [
+                      "th",
+                      {},
+                      [
+                        "Domain"
+                      ]
+                    ],
+                    [
+                      "th",
+                      {},
+                      [
+                        "What it covers"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            [
+              "tbody",
+              {},
+              [
+                [
+                  "tr",
+                  {},
+                  [
+                    [
+                      "td",
+                      {},
+                      [
+                        "AI Thinking"
+                      ]
+                    ],
+                    [
+                      "td",
+                      {},
+                      [
+                        "Critical Reasoning"
+                      ]
+                    ],
+                    [
+                      "td",
+                      {},
+                      [
+                        "Thinking clearly about problems, claims, systems, and bias when AI is part of the work."
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "tr",
+                  {},
+                  [
+                    [
+                      "td",
+                      {},
+                      [
+                        "AI Thinking"
+                      ]
+                    ],
+                    [
+                      "td",
+                      {},
+                      [
+                        "Judgment and Accountability"
+                      ]
+                    ],
+                    [
+                      "td",
+                      {},
+                      [
+                        "Deciding how far to trust AI, keeping human judgment in charge, and owning the results."
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "tr",
+                  {},
+                  [
+                    [
+                      "td",
+                      {},
+                      [
+                        "AI Thinking"
+                      ]
+                    ],
+                    [
+                      "td",
+                      {},
+                      [
+                        "Adaptive Learning"
+                      ]
+                    ],
+                    [
+                      "td",
+                      {},
+                      [
+                        "Keeping skills current and spreading effective practice as AI changes."
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "tr",
+                  {},
+                  [
+                    [
+                      "td",
+                      {},
+                      [
+                        "AI Fluency"
+                      ]
+                    ],
+                    [
+                      "td",
+                      {},
+                      [
+                        "Delegation"
+                      ]
+                    ],
+                    [
+                      "td",
+                      {},
+                      [
+                        "Deciding what work goes to AI, how to break it down, and what a finished result looks like."
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "tr",
+                  {},
+                  [
+                    [
+                      "td",
+                      {},
+                      [
+                        "AI Fluency"
+                      ]
+                    ],
+                    [
+                      "td",
+                      {},
+                      [
+                        "Instruction and Context"
+                      ]
+                    ],
+                    [
+                      "td",
+                      {},
+                      [
+                        "Communicating goals, process, and background so AI produces useful work."
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "tr",
+                  {},
+                  [
+                    [
+                      "td",
+                      {},
+                      [
+                        "AI Fluency"
+                      ]
+                    ],
+                    [
+                      "td",
+                      {},
+                      [
+                        "Output Verification"
+                      ]
+                    ],
+                    [
+                      "td",
+                      {},
+                      [
+                        "Checking AI output, sources, and reasoning before anyone uses the work."
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "tr",
+                  {},
+                  [
+                    [
+                      "td",
+                      {},
+                      [
+                        "AI Fluency"
+                      ]
+                    ],
+                    [
+                      "td",
+                      {},
+                      [
+                        "Agent and Workflow Operations"
+                      ]
+                    ],
+                    [
+                      "td",
+                      {},
+                      [
+                        "Running agents and AI-enabled workflows safely as they take on more of the work."
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "AI Thinking: how do you think about using AI as part of the work?"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "AI Thinking covers the judgment you bring when AI is part of the work. These skills keep you thinking clearly and keep you accountable for the results, no matter how much of the work AI does."
+          ]
+        ],
+        [
+          "h3",
+          {},
+          [
+            "Critical Reasoning"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Thinking clearly about problems, claims, systems, and bias when AI is part of the work."
+          ]
+        ],
+        [
+          "ul",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Frame the problem"
+                  ]
+                ],
+                ": The ability to define the real problem, goal, and constraints before involving AI."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Think critically"
+                  ]
+                ],
+                ": The ability to use logic and evidence to weigh claims, alternatives, and conclusions, including those AI proposes."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Map system-wide effects"
+                  ]
+                ],
+                ": The ability to see how AI-driven changes ripple across people, processes, and downstream work."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Detect bias in AI output"
+                  ]
+                ],
+                ": The ability to recognize how bias in data, models, prompts, and your own assumptions shapes AI output."
+              ]
+            ]
+          ]
+        ],
+        [
+          "h3",
+          {},
+          [
+            "Judgment and Accountability"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Deciding how far to trust AI, keeping human judgment in charge, and owning the results."
+          ]
+        ],
+        [
+          "ul",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Calibrate trust in AI"
+                  ]
+                ],
+                ": The ability to match reliance on AI to its proven reliability for a given task."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Form independent judgments"
+                  ]
+                ],
+                ": The ability to form and defend your own view instead of deferring to AI by default."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Weigh ethical impact"
+                  ]
+                ],
+                ": The ability to weigh fairness, harm, and rights when deciding how to use AI."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Own AI-assisted outcomes"
+                  ]
+                ],
+                ": The practice of owning the results of AI-assisted work as if you produced every part yourself."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Disclose AI use"
+                  ]
+                ],
+                ": The practice of disclosing the role AI played in your work to everyone who needs to know."
+              ]
+            ]
+          ]
+        ],
+        [
+          "h3",
+          {},
+          [
+            "Adaptive Learning"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Keeping skills current and spreading effective practice as AI changes."
+          ]
+        ],
+        [
+          "ul",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Adapt to new AI capabilities"
+                  ]
+                ],
+                ": The ability to update your mental model and methods as AI capabilities change."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Experiment with AI approaches"
+                  ]
+                ],
+                ": The practice of testing new AI approaches on real work and measuring the results."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Share effective AI practices"
+                  ]
+                ],
+                ": The practice of spreading effective AI practices so a team improves together."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "AI Fluency: how do you work with AI tools and agents?"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "AI Fluency covers working with AI tools and agents. Use these skills when you hand work to AI, guide it, check it, and run it as part of your workflow."
+          ]
+        ],
+        [
+          "h3",
+          {},
+          [
+            "Delegation"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Deciding what work goes to AI, how to break it down, and what a finished result looks like."
+          ]
+        ],
+        [
+          "ul",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Break work into tasks"
+                  ]
+                ],
+                ": The ability to break a goal into discrete tasks that a person or an AI system can complete."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Judge what to delegate"
+                  ]
+                ],
+                ": The ability to decide which work stays human, which work goes to AI, and how much autonomy the AI gets."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Select AI tools and models"
+                  ]
+                ],
+                ": The ability to match an AI tool, model, or interaction mode to the demands of a task."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Define acceptance criteria"
+                  ]
+                ],
+                ": The ability to decide how you and the agent will know the work is done before the work starts."
+              ]
+            ]
+          ]
+        ],
+        [
+          "h3",
+          {},
+          [
+            "Instruction and Context"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Communicating goals, process, and background so AI produces useful work."
+          ]
+        ],
+        [
+          "ul",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Write effective prompts"
+                  ]
+                ],
+                ": The ability to write instructions that state the goal, audience, format, and constraints of a request."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Supply relevant context"
+                  ]
+                ],
+                ": The ability to choose, supply, and limit the information an AI system uses."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Refine output through feedback"
+                  ]
+                ],
+                ": The ability to improve AI output through targeted feedback across turns."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Standardize reusable instructions"
+                  ]
+                ],
+                ": The ability to turn effective prompts and context into reusable templates, rules, and skills."
+              ]
+            ]
+          ]
+        ],
+        [
+          "h3",
+          {},
+          [
+            "Output Verification"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Checking AI output, sources, and reasoning before anyone uses the work."
+          ]
+        ],
+        [
+          "ul",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Evaluate AI output"
+                  ]
+                ],
+                ": The ability to judge whether AI output is accurate, relevant, complete, and fit for purpose."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Check sources and facts"
+                  ]
+                ],
+                ": The ability to confirm facts, citations, and data from AI against primary sources."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Review AI reasoning"
+                  ]
+                ],
+                ": The ability to inspect how an AI reached its output and spot flawed logic or skipped steps."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Diagnose AI errors"
+                  ]
+                ],
+                ": The ability to identify why an AI result failed and choose the right fix."
+              ]
+            ]
+          ]
+        ],
+        [
+          "h3",
+          {},
+          [
+            "Agent and Workflow Operations"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Running agents and AI-enabled workflows safely as they take on more of the work."
+          ]
+        ],
+        [
+          "ul",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Orchestrate multiple agents"
+                  ]
+                ],
+                ": The ability to coordinate several AI agents on related work and combine their results."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Integrate AI into workflows"
+                  ]
+                ],
+                ": The ability to redesign a recurring workflow so AI handles defined steps by default."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Intervene on agent drift"
+                  ]
+                ],
+                ": The ability to detect when AI work drifts off track and intervene at the right time."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Protect data and privacy"
+                  ]
+                ],
+                ": The practice of protecting confidential, personal, and customer data whenever AI handles it."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "How do you put the skills to work?"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "You can use the taxonomy on your own or with your team. These 3 steps work either way."
+          ]
+        ],
+        [
+          "h3",
+          {},
+          [
+            "Step 1: Which skills matter most for your work?"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Look across the 7 domains and pick the skills you use most in your work. If you are pressed for time, start with 1 skill from AI Thinking and 1 skill from AI Fluency."
+          ]
+        ],
+        [
+          "h3",
+          {},
+          [
+            "Step 2: How do you write a task statement for your role?"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Each skill has an observable behavior that follows the Jobs to Be Done (JTBD) pattern: verb, object, and context. You can apply an observable behavior to any function by writing a task statement. To write a task statement for your role, keep the verb and swap in your role's object and context."
+          ]
+        ],
+        [
+          "ul",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Skill"
+                  ]
+                ],
+                ": Evaluate AI output."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Observable behavior"
+                  ]
+                ],
+                ": Check an AI output against acceptance criteria for accuracy, relevance, and completeness before using it."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "HR task statement"
+                  ]
+                ],
+                ": Check a policy update draft against the current policy for accuracy before you share it with employees."
+              ]
+            ]
+          ]
+        ],
+        [
+          "h3",
+          {},
+          [
+            "Step 3: How do you check the skill on real work?"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Take a real or realistic task from your job, do it with AI, and look at what you hand back. You have the skill when the work holds up for whoever relies on it next."
+          ]
+        ],
+        [
+          "h4",
+          {},
+          [
+            "HR: hand off a policy update"
+          ]
+        ],
+        [
+          "ul",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Skills"
+                  ]
+                ],
+                ": Define acceptance criteria, Evaluate AI output."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Task"
+                  ]
+                ],
+                ": Hand a bot a scoped update of 1 policy section, then review the draft it returns."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Produces"
+                  ]
+                ],
+                ": The job brief and the draft review."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Good looks like"
+                  ]
+                ],
+                ": The brief says what must not change, the review catches any unintended change in meaning, and the policy owner approves the update before you publish."
+              ]
+            ]
+          ]
+        ],
+        [
+          "h4",
+          {},
+          [
+            "Engineering: fix a reported bug"
+          ]
+        ],
+        [
+          "ul",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Skills"
+                  ]
+                ],
+                ": Review AI reasoning, Diagnose AI errors."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Task"
+                  ]
+                ],
+                ": Fix a reported bug with an agent from 1 issue."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Produces"
+                  ]
+                ],
+                ": The diff and a short note on what you kept or rejected."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Good looks like"
+                  ]
+                ],
+                ": The fix is small, a test covers the bug, and nothing unrelated changed in the diff."
+              ]
+            ]
+          ]
+        ],
+        [
+          "h4",
+          {},
+          [
+            "Finance: catch a wrong figure"
+          ]
+        ],
+        [
+          "ul",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Skills"
+                  ]
+                ],
+                ": Check sources and facts, Evaluate AI output."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Task"
+                  ]
+                ],
+                ": Have a bot draft the weekly forecast summary from the source spreadsheet, then check every figure against the spreadsheet before you send the summary."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Produces"
+                  ]
+                ],
+                ": The checked summary."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Good looks like"
+                  ]
+                ],
+                ": You catch any wrong figure, trace it to the source, and fix it."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Where should you start?"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Pick 1 skill from AI Thinking and 1 skill from AI Fluency. Write a task statement for each, try each skill on 1 real task this week, and check what you hand back."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "These job skills grow with practice and vary by task, so come back to them as your work changes. When the next AI tool shows up, these skills come with you."
+          ]
+        ]
+      ]
+    ],
+    [
+      "footer",
+      {},
+      [
+        [
+          "span",
+          {},
+          [
+            "Grok Academy · AI Durable Skills Framework"
+          ]
+        ]
+      ]
+    ]
+  ]
+}

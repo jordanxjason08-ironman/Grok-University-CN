@@ -1,0 +1,26 @@
+# Local settings and accounts
+.env
+.env.*
+!.env.example
+.private/
+*.sqlite*
+*.db
+*.db-*
+*.pem
+*.key
+*.log
+
+# Generated output and media archives
+node_modules/
+dist/
+encoded/
+output/
+*.wav
+*.mp3
+*.mp4
+!docs/demo/demo.mp4
+.venv*/
+__pycache__/
+*.py[cod]
+.codegraph/
+.DS_Store

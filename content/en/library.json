@@ -1,0 +1,1866 @@
+[
+  {
+    "slug": "ai-adoption-maturity-model",
+    "title": "AI Adoption Maturity Model",
+    "description": "5 levels of working with AI, from inline suggestions to orchestrating a team of agents.",
+    "type": "Article",
+    "kind": "article",
+    "area": "AI Fluency",
+    "cover": "/course-images/2e5f2fa720b4865ee9d6.png",
+    "detailImage": "/course-images/9f2d52ef1c1e4cb96ee4.png",
+    "updatedAt": "2026-12-11T12:07:37.958Z",
+    "rating": 96.51785714285714,
+    "badge": false,
+    "source": "https://learn.grok.com/courses/ai-adoption-maturity-model",
+    "sections": [
+      {
+        "id": "df975a82-e053-4778-acbb-1d3806616980",
+        "title": "Article",
+        "lessons": [
+          {
+            "id": "3d2be87a-3bc8-46e1-9f6f-00caf66fdeef",
+            "slug": "main",
+            "title": "Article",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/article/ai-adoption-maturity-model",
+            "sectionTitle": "Article",
+            "audio": true,
+            "video": false,
+            "kind": "article"
+          }
+        ]
+      }
+    ],
+    "lessonCount": 1
+  },
+  {
+    "slug": "ai-durable-skills-framework",
+    "title": "AI Durable Skills Framework",
+    "description": "The skills you need to work with AI tools and agents, and to think clearly when AI is part of the work.",
+    "type": "Article",
+    "kind": "article",
+    "area": "AI Fluency",
+    "cover": "/course-images/bc2c3caee0836fb1631b.png",
+    "detailImage": "/course-images/5cd1cee5de60529ba887.png",
+    "updatedAt": "2026-12-11T12:13:45.339Z",
+    "rating": 96.27450980392157,
+    "badge": false,
+    "source": "https://learn.grok.com/courses/ai-durable-skills-framework",
+    "sections": [
+      {
+        "id": "c79d2f61-a51c-49da-b346-371bce3db297",
+        "title": "Article",
+        "lessons": [
+          {
+            "id": "e62b8d5c-658b-4392-bac8-ca29b3e2bffa",
+            "slug": "main",
+            "title": "Article",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/article/ai-durable-skills-framework",
+            "sectionTitle": "Article",
+            "audio": false,
+            "video": false,
+            "kind": "article"
+          }
+        ]
+      }
+    ],
+    "lessonCount": 1
+  },
+  {
+    "slug": "ai-foundations",
+    "title": "AI Foundations",
+    "description": "See how an AI model produces a response, then choose models, spot hallucinations, read token costs, manage context, and hand work to agents.",
+    "audience": "Anyone getting started with AI models at work. New users who want a guided path from how a model responds to confident daily use, and existing users who want a structured tour of model choice, hallucinations, tokens, context, tool calling, and agents.",
+    "overview": "AI Foundations is the starting point for anyone bringing AI models into everyday work, especially software work. You'll go from how a response is produced and how to choose a model, through hallucinations, tokens, and context, then on to tool calling and agents. The patterns apply beyond any single product, so you can use them with the tools you already have.",
+    "outcomes": [
+      "Explain how an AI model produces a response, and why the same prompt can come back differently from one run to the next.",
+      "Choose a model for the task, based on intelligence, speed, cost, and the kinds of input it accepts, such as text, images, voice, and video.",
+      "Spot hallucinations, including ones that appear in code, and name the other limits a model still has.",
+      "Read how usage is measured, what a token is, and how input, output, and streaming change the cost.",
+      "Treat context as the model's working memory and decide what belongs in it.",
+      "Describe tool calling, recognize an agent as tools used in a loop, and judge which work is worth handing off."
+    ],
+    "type": "eLearning",
+    "kind": "courseGroup",
+    "area": "AI Fluency",
+    "cover": "/course-images/6b798ad6de0c241a0a29.png",
+    "detailImage": "/course-images/8efe800e6eced130b4dc.png",
+    "updatedAt": "2026-12-08T19:19:12.110Z",
+    "rating": null,
+    "badge": true,
+    "source": "https://learn.grok.com/courses/ai-foundations",
+    "sections": [
+      {
+        "id": "e5b0d171-fe34-4762-8e70-dd2fa52517c4",
+        "title": "Topics",
+        "lessons": [
+          {
+            "id": "442deb22-895c-4591-9d6f-09082de696b5",
+            "slug": "intro-to-ai-models",
+            "title": "Intro to AI Models",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/ai-foundations/topics/intro-to-ai-models",
+            "sectionTitle": "Topics",
+            "audio": false,
+            "video": true,
+            "kind": "lesson"
+          },
+          {
+            "id": "07765ea8-7b5e-446a-8b20-65f26edb8ff4",
+            "slug": "spotting-hallucinations",
+            "title": "Spotting hallucinations",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/ai-foundations/topics/spotting-hallucinations",
+            "sectionTitle": "Topics",
+            "audio": false,
+            "video": true,
+            "kind": "lesson"
+          },
+          {
+            "id": "d3da4a6d-e302-4520-9157-c31cf21c3231",
+            "slug": "how-usage-is-measured",
+            "title": "How usage is measured",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/ai-foundations/topics/how-usage-is-measured",
+            "sectionTitle": "Topics",
+            "audio": false,
+            "video": true,
+            "kind": "lesson"
+          },
+          {
+            "id": "c699ea63-5484-42ee-b0b9-81c851c10c61",
+            "slug": "what-the-model-can-see",
+            "title": "What the model can see",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/ai-foundations/topics/what-the-model-can-see",
+            "sectionTitle": "Topics",
+            "audio": false,
+            "video": true,
+            "kind": "lesson"
+          },
+          {
+            "id": "465dda47-c682-4fb8-a849-f0e570ef4216",
+            "slug": "letting-the-model-act",
+            "title": "Letting the model act",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/ai-foundations/topics/letting-the-model-act",
+            "sectionTitle": "Topics",
+            "audio": false,
+            "video": true,
+            "kind": "lesson"
+          },
+          {
+            "id": "071d9d6e-bec0-4c17-944d-1c8c5105d2ea",
+            "slug": "tools-in-a-loop",
+            "title": "Tools in a loop",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/ai-foundations/topics/tools-in-a-loop",
+            "sectionTitle": "Topics",
+            "audio": false,
+            "video": true,
+            "kind": "lesson"
+          },
+          {
+            "id": "c705d09c-e2cf-4b4a-9cae-256c4b95b9e7",
+            "slug": "quiz",
+            "title": "Quiz",
+            "state": "quiz-unobserved",
+            "source": "https://learn.grok.com/learn/course/ai-foundations/topics/quiz",
+            "sectionTitle": "Topics",
+            "audio": false,
+            "video": false,
+            "kind": "quiz"
+          }
+        ]
+      }
+    ],
+    "lessonCount": 7
+  },
+  {
+    "slug": "cloud-agents-and-automations-building-a-self-driving-codebase",
+    "title": "Cloud Agents and Automations",
+    "description": "Move agent work to the cloud, from running agents in parallel and checking their changes to security agents and automations.",
+    "type": "Recorded webinar",
+    "kind": "courseGroup",
+    "area": "Grok Build",
+    "cover": "/course-images/e5cf1e1da9adb82a84fd.png",
+    "detailImage": "/course-images/caf10895d8a4b91737fa.png",
+    "updatedAt": "2026-12-08T19:19:12.110Z",
+    "rating": null,
+    "badge": false,
+    "source": "https://learn.grok.com/courses/cloud-agents-and-automations-building-a-self-driving-codebase",
+    "sections": [
+      {
+        "id": "7cd25f39-f0e8-4e41-955c-bfb83a85e4da",
+        "title": "Cloud Agents and Automations",
+        "lessons": [
+          {
+            "id": "c35a2178-7a67-448c-b742-496ec7550340",
+            "slug": "watch-the-recording",
+            "title": "Watch the recording",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/cloud-agents-and-automations-building-a-self-driving-codebase/watch-the-recorded-webinar/watch-the-recording",
+            "sectionTitle": "Cloud Agents and Automations",
+            "audio": false,
+            "video": true,
+            "kind": "replay"
+          },
+          {
+            "id": "88dfff27-4703-45c1-bdef-edca8d4d1ff2",
+            "slug": "session-notes",
+            "title": "Session notes",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/cloud-agents-and-automations-building-a-self-driving-codebase/watch-the-recorded-webinar/session-notes",
+            "sectionTitle": "Cloud Agents and Automations",
+            "audio": false,
+            "video": false,
+            "kind": "lesson"
+          }
+        ]
+      }
+    ],
+    "lessonCount": 2,
+    "overview": "A recorded workshop: what a cloud agent is (a virtual machine with your code, dependencies, and secrets), a live demo running three tickets in parallel and checking the work before merge, automations (two built-in security agents, a custom test gap reviewer, and an incident triage automation from alert to fix PR), then environment setup and Q&A. Watch the recording, then review the session notes.",
+    "audience": "Engineers who already work with local agents in the IDE or the Agents Window and want agent work to keep going while they're away. Product managers and designers who launch cloud agents from Slack will also find it useful.",
+    "outcomes": [
+      "Choose which work to hand to cloud agents and how to split it across local and parallel agents.",
+      "Choose how to get reliable validation evidence for a cloud agent's change before you merge it.",
+      "Choose the built-in security agent that meets a security review requirement.",
+      "Configure a custom automation's trigger, instructions, memories, and tools for a workflow.",
+      "Apply the crawl, walk, run approach to a new automation.",
+      "Identify the environment setting that closes a gap between local and cloud agent runs.",
+      "Apply the one-task-per-conversation guidance to a day of agent work."
+    ]
+  },
+  {
+    "slug": "coding-agents",
+    "title": "Coding Agents",
+    "description": "Learn how AI models and coding agents work, from tokens and context to exploring a codebase, building features, fixing bugs, and testing.",
+    "type": "eLearning",
+    "kind": "courseGroup",
+    "area": "Grok Build",
+    "cover": "/course-images/27df786e2ba38afcded3.png",
+    "detailImage": "/course-images/5f18d7ff3462b31338c3.png",
+    "updatedAt": "2026-12-08T19:19:12.110Z",
+    "rating": null,
+    "badge": false,
+    "source": "https://learn.grok.com/courses/coding-agents",
+    "sections": [
+      {
+        "id": "22e2590b-585c-417a-97e7-6a934b47bcb4",
+        "title": "Coding Agents",
+        "lessons": [
+          {
+            "id": "853a704a-90a7-4e3f-8e2b-372ee369b621",
+            "slug": "working-with-agents",
+            "title": "Working with agents",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/coding-agents/coding-agents/working-with-agents",
+            "sectionTitle": "Coding Agents",
+            "audio": false,
+            "video": true,
+            "kind": "lesson"
+          },
+          {
+            "id": "959e8dbd-e28f-4353-b026-d34532184a49",
+            "slug": "understanding-your-codebase",
+            "title": "Understanding your codebase",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/coding-agents/coding-agents/understanding-your-codebase",
+            "sectionTitle": "Coding Agents",
+            "audio": false,
+            "video": true,
+            "kind": "lesson"
+          },
+          {
+            "id": "ea7a02fb-cbd5-4d18-8567-eca9533efb99",
+            "slug": "developing-features",
+            "title": "Developing features",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/coding-agents/coding-agents/developing-features",
+            "sectionTitle": "Coding Agents",
+            "audio": false,
+            "video": true,
+            "kind": "lesson"
+          },
+          {
+            "id": "3cfe63ac-f37c-429c-9cf6-e3df6f1a8ec0",
+            "slug": "finding-and-fixing-bugs",
+            "title": "Finding and fixing bugs",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/coding-agents/coding-agents/finding-and-fixing-bugs",
+            "sectionTitle": "Coding Agents",
+            "audio": false,
+            "video": true,
+            "kind": "lesson"
+          },
+          {
+            "id": "1a2aed99-3c58-445d-9fc2-4ea1665fecd8",
+            "slug": "reviewing-and-testing-code",
+            "title": "Reviewing and testing code",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/coding-agents/coding-agents/reviewing-and-testing-code",
+            "sectionTitle": "Coding Agents",
+            "audio": false,
+            "video": true,
+            "kind": "lesson"
+          },
+          {
+            "id": "2eeb18c3-5dbc-4100-8b23-a28d2f0498fd",
+            "slug": "customizing-agents",
+            "title": "Customizing agents",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/coding-agents/coding-agents/customizing-agents",
+            "sectionTitle": "Coding Agents",
+            "audio": false,
+            "video": true,
+            "kind": "lesson"
+          },
+          {
+            "id": "9f6c32ea-a534-4d08-b004-549691f8e464",
+            "slug": "putting-it-all-together",
+            "title": "Putting it all together",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/coding-agents/coding-agents/putting-it-all-together",
+            "sectionTitle": "Coding Agents",
+            "audio": false,
+            "video": true,
+            "kind": "lesson"
+          }
+        ]
+      }
+    ],
+    "lessonCount": 7,
+    "audience": "Developers who are starting to write code with AI agents and want a clear mental model of how models and agents work, plus practical habits for using them across the whole workflow.",
+    "outcomes": [
+      "Work with an agent by giving it clear tasks and the right context.",
+      "Use an agent to build a mental map of an unfamiliar codebase.",
+      "Break a feature into steps an agent can build and you can check.",
+      "Find and fix bugs with an agent's help.",
+      "Review and test agent-written code so quality stays high.",
+      "Customize agents with rules and skills so they follow your standards."
+    ]
+  },
+  {
+    "slug": "directing-agents",
+    "title": "Directing Agents",
+    "description": "Direct several agents at once in Grok Build, from giving each the right context to sharing rules, connecting tools, and splitting tasks.",
+    "type": "eLearning",
+    "kind": "courseGroup",
+    "area": "Grok Build",
+    "cover": "/course-images/d1b5dbeed4d553b9be7a.png",
+    "detailImage": "/course-images/ac212bc5fa728907f804.png",
+    "updatedAt": "2026-12-08T19:19:12.110Z",
+    "rating": null,
+    "badge": true,
+    "source": "https://learn.grok.com/courses/directing-agents",
+    "sections": [
+      {
+        "id": "16232cac-9feb-424d-8a5b-6a9d3e8a02e5",
+        "title": "Give each agent the right context",
+        "lessons": [
+          {
+            "id": "be5cbeb5-c433-4f35-b641-71b17b2ca6d5",
+            "slug": "choose-the-work-youll-hand-to-your-agents",
+            "title": "Choose the work you'll hand to your agents",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/directing-agents/give-each-agent-the-right-context/choose-the-work-youll-hand-to-your-agents",
+            "sectionTitle": "Give each agent the right context",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "ed3bbdd1-2293-4a11-9052-75ffdc3103b2",
+            "slug": "check-what-fills-your-agents-context-window",
+            "title": "Check what fills your agent's context window",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/directing-agents/give-each-agent-the-right-context/check-what-fills-your-agents-context-window",
+            "sectionTitle": "Give each agent the right context",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "a41c93e7-0931-4707-a441-6140c7d4bbae",
+            "slug": "point-each-agent-at-the-context-it-needs",
+            "title": "Point each agent at the context it needs",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/directing-agents/give-each-agent-the-right-context/point-each-agent-at-the-context-it-needs",
+            "sectionTitle": "Give each agent the right context",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "b4b27097-0639-467b-837c-6690bf281b9b",
+            "slug": "start-a-new-agent-when-context-grows",
+            "title": "Start a new agent when context grows",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/directing-agents/give-each-agent-the-right-context/start-a-new-agent-when-context-grows",
+            "sectionTitle": "Give each agent the right context",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          }
+        ]
+      },
+      {
+        "id": "0dc212bb-b534-483f-9dc0-3f852dc9a464",
+        "title": "Share 1 standard across your team",
+        "lessons": [
+          {
+            "id": "1dd4646a-451a-4189-843e-9d6331287b21",
+            "slug": "choose-between-a-rule-and-a-skill",
+            "title": "Choose between a rule and a skill",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/directing-agents/share-one-standard-across-your-team/choose-between-a-rule-and-a-skill",
+            "sectionTitle": "Share 1 standard across your team",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "ead0a585-e390-44d8-8cc0-8b914d7b8318",
+            "slug": "turn-an-instruction-you-repeat-into-a-skill",
+            "title": "Turn an instruction you repeat into a skill",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/directing-agents/share-one-standard-across-your-team/turn-an-instruction-you-repeat-into-a-skill",
+            "sectionTitle": "Share 1 standard across your team",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "f1396629-b32c-4379-ac50-8f7e4a0d6d70",
+            "slug": "share-a-skill-with-your-team-from-the-repo",
+            "title": "Share a skill with your team from the repo",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/directing-agents/share-one-standard-across-your-team/share-a-skill-with-your-team-from-the-repo",
+            "sectionTitle": "Share 1 standard across your team",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          }
+        ]
+      },
+      {
+        "id": "c83da1a3-404a-45fa-b800-cc0737303ecc",
+        "title": "Connect agents to tools outside your code",
+        "lessons": [
+          {
+            "id": "89126a48-6b5c-4e0f-b92f-5a3eddcfc3d0",
+            "slug": "connect-only-the-mcp-servers-your-workflow-needs",
+            "title": "Connect only the MCP servers your workflow needs",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/directing-agents/connect-agents-to-tools-outside-your-code/connect-only-the-mcp-servers-your-workflow-needs",
+            "sectionTitle": "Connect agents to tools outside your code",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "28103906-4a09-4ddb-8568-aa944ffee3ca",
+            "slug": "package-your-teams-tool-workflow-as-a-plugin",
+            "title": "Package your team's tool workflow as a plugin",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/directing-agents/connect-agents-to-tools-outside-your-code/package-your-teams-tool-workflow-as-a-plugin",
+            "sectionTitle": "Connect agents to tools outside your code",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          }
+        ]
+      },
+      {
+        "id": "fbc14fff-ca02-49ef-892d-bb2f78638834",
+        "title": "Split 1 task across multiple agents",
+        "lessons": [
+          {
+            "id": "338d01ef-e9b0-4343-ac40-ce91aa445a92",
+            "slug": "choose-how-to-split-a-task-across-agents",
+            "title": "Choose how to split a task across agents",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/directing-agents/split-one-task-across-multiple-agents/choose-how-to-split-a-task-across-agents",
+            "sectionTitle": "Split 1 task across multiple agents",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "4fbe33d8-499d-4569-9770-1b016e5a9353",
+            "slug": "set-up-a-plan-and-subagents-before-you-launch",
+            "title": "Set up a plan and subagents before you launch",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/directing-agents/split-one-task-across-multiple-agents/set-up-a-plan-and-subagents-before-you-launch",
+            "sectionTitle": "Split 1 task across multiple agents",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "56e9dc1a-1ea7-4276-893b-e110331e669f",
+            "slug": "run-a-task-with-multitask-and-review-the-result",
+            "title": "Run a task with /multitask and review the result",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/directing-agents/split-one-task-across-multiple-agents/run-a-task-with-multitask-and-review-the-result",
+            "sectionTitle": "Split 1 task across multiple agents",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "8aa91098-8576-4e4b-a85b-a0a5764ea843",
+            "slug": "quiz",
+            "title": "Quiz",
+            "state": "quiz-unobserved",
+            "source": "https://learn.grok.com/learn/course/directing-agents/split-one-task-across-multiple-agents/quiz",
+            "sectionTitle": "Split 1 task across multiple agents",
+            "audio": false,
+            "video": false,
+            "kind": "quiz"
+          }
+        ]
+      }
+    ],
+    "lessonCount": 13,
+    "audience": "This course serves developers who use Grok Build every day. Tech leads and engineering managers get the most from the team practice on shared skills, rules, and plugins.",
+    "outcomes": [
+      "Choose your next agent task from a recent win, so every new habit pays off in your own repository.",
+      "Give each agent only the context it needs, so it finds the right files on the first try.",
+      "Turn an instruction you repeat into a shared project skill and rules, so you stop re-explaining your standards.",
+      "Connect only the MCP servers your workflow needs, so every agent uses your tools the same way.",
+      "Split 1 task across parallel agents and review 1 combined result, so you stop waiting on each step."
+    ]
+  },
+  {
+    "slug": "getting-started-with-grok-bot-in-5-steps",
+    "title": "Getting Started With Grok Bot in 5 Steps",
+    "description": "In 5 steps, your Bot goes from a name to a teammate that saves you time.",
+    "type": "Article",
+    "kind": "article",
+    "area": "Grok Bot",
+    "cover": "/course-images/4ccc22575904dfae9fd4.png",
+    "detailImage": null,
+    "updatedAt": "2026-12-11T02:45:49.056Z",
+    "rating": 99.34426229508196,
+    "badge": false,
+    "source": "https://learn.grok.com/courses/getting-started-with-grok-bot-in-5-steps",
+    "sections": [
+      {
+        "id": "fe12bb91-7c97-4243-acc3-778e2bfdb66d",
+        "title": "Article",
+        "lessons": [
+          {
+            "id": "eba8fdf9-f163-4812-abe5-0d8f7f4f970d",
+            "slug": "main",
+            "title": "Article",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/article/getting-started-with-grok-bot-in-5-steps",
+            "sectionTitle": "Article",
+            "audio": false,
+            "video": false,
+            "kind": "article"
+          }
+        ]
+      }
+    ],
+    "lessonCount": 1
+  },
+  {
+    "slug": "getting-started-with-grok-build",
+    "title": "Getting Started With Grok Build",
+    "description": "Hand real coding work to Grok Build, from picking a mode and using Auto to reviewing changes and setting rules.",
+    "type": "eLearning",
+    "kind": "courseGroup",
+    "area": "Grok Build",
+    "cover": "/course-images/a960339db2e17b00cdb8.png",
+    "detailImage": "/course-images/38867e1373778deaa6dc.png",
+    "updatedAt": "2026-12-08T19:19:12.110Z",
+    "rating": null,
+    "badge": true,
+    "source": "https://learn.grok.com/courses/getting-started-with-grok-build",
+    "sections": [
+      {
+        "id": "347f9132-1f64-4ded-8535-805eaf13e1ce",
+        "title": "Decide where an agent fits your work",
+        "lessons": [
+          {
+            "id": "a78a90ee-a15a-4fbd-ba13-dc942e12b06f",
+            "slug": "what-is-grok-build",
+            "title": "What is Grok Build",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/getting-started-with-grok-build/decide-where-an-agent-fits-your-work/what-is-grok-build",
+            "sectionTitle": "Decide where an agent fits your work",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "1d2796c6-3d82-4485-a876-ebf872a6fe20",
+            "slug": "find-the-work-an-agent-can-do-for-you",
+            "title": "Find the work an agent can do for you",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/getting-started-with-grok-build/decide-where-an-agent-fits-your-work/find-the-work-an-agent-can-do-for-you",
+            "sectionTitle": "Decide where an agent fits your work",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "b04d0618-930b-4464-83ed-956157b362eb",
+            "slug": "open-a-codebase-you-know-in-grok-build",
+            "title": "Open a codebase you know in Grok Build",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/getting-started-with-grok-build/decide-where-an-agent-fits-your-work/open-a-codebase-you-know-in-grok-build",
+            "sectionTitle": "Decide where an agent fits your work",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "1aade812-9c22-472a-89b9-c7c127be4cf0",
+            "slug": "choose-ai-assisted-or-agent-first-work",
+            "title": "Choose AI-assisted or agent-first work",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/getting-started-with-grok-build/decide-where-an-agent-fits-your-work/choose-ai-assisted-or-agent-first-work",
+            "sectionTitle": "Decide where an agent fits your work",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          }
+        ]
+      },
+      {
+        "id": "27233de3-aec4-40b0-803a-b7d6505220ab",
+        "title": "Get work done with an agent",
+        "lessons": [
+          {
+            "id": "c73670e4-0bd0-46e8-985e-fc4a140bc0cb",
+            "slug": "give-the-agent-what-it-needs-to-do-good-work",
+            "title": "Give the agent what it needs to do good work",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/getting-started-with-grok-build/get-work-done-with-an-agent/give-the-agent-what-it-needs-to-do-good-work",
+            "sectionTitle": "Get work done with an agent",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "0e969331-7942-435b-bbaa-f5ba3aad308a",
+            "slug": "match-the-mode-to-the-task",
+            "title": "Match the mode to the task",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/getting-started-with-grok-build/get-work-done-with-an-agent/match-the-mode-to-the-task",
+            "sectionTitle": "Get work done with an agent",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "f69dd81e-91ba-4773-a16f-82bb6baac477",
+            "slug": "review-steer-and-rewind-the-agents-changes",
+            "title": "Review, steer, and rewind the agent's changes",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/getting-started-with-grok-build/get-work-done-with-an-agent/review-steer-and-rewind-the-agents-changes",
+            "sectionTitle": "Get work done with an agent",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "57fa71dd-e7e5-4868-a01c-9c03ca3be3c3",
+            "slug": "let-auto-pick-the-model-for-each-task",
+            "title": "Let Auto pick the model for each task",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/getting-started-with-grok-build/get-work-done-with-an-agent/let-auto-pick-the-model-for-each-task",
+            "sectionTitle": "Get work done with an agent",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          }
+        ]
+      },
+      {
+        "id": "a41b4bc7-259f-4131-b46a-34cdc566df47",
+        "title": "Keep quality consistent",
+        "lessons": [
+          {
+            "id": "9989ad58-318c-46b3-9bde-e9fdd48d7bde",
+            "slug": "set-rules-so-the-agent-follows-your-standards",
+            "title": "Set rules so the agent follows your standards",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/getting-started-with-grok-build/keep-quality-consistent/set-rules-so-the-agent-follows-your-standards",
+            "sectionTitle": "Keep quality consistent",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "a75d33a4-2b0b-4cf0-b15b-9a0177b8be0a",
+            "slug": "connect-tools-with-mcp-and-track-work-in-canvas",
+            "title": "Connect tools with MCP and track work in Canvas",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/getting-started-with-grok-build/keep-quality-consistent/connect-tools-with-mcp-and-track-work-in-canvas",
+            "sectionTitle": "Keep quality consistent",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "8862d558-7cf6-4c7e-b2fb-420977e0da5b",
+            "slug": "work-within-your-organizations-controls",
+            "title": "Work within your organization's controls",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/getting-started-with-grok-build/keep-quality-consistent/work-within-your-organizations-controls",
+            "sectionTitle": "Keep quality consistent",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          }
+        ]
+      },
+      {
+        "id": "8932a128-738e-414d-b970-76ec80afd373",
+        "title": "Finish a real task with an agent",
+        "lessons": [
+          {
+            "id": "3b67e9da-5781-4d59-8c04-cd994a4d70a1",
+            "slug": "complete-a-real-task-from-prompt-to-approved-changes",
+            "title": "Complete a real task from prompt to approved changes",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/getting-started-with-grok-build/finish-a-real-task-with-an-agent/complete-a-real-task-from-prompt-to-approved-changes",
+            "sectionTitle": "Finish a real task with an agent",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "916f9307-c1c6-42ec-b5bd-9368a513ab41",
+            "slug": "quiz",
+            "title": "Quiz",
+            "state": "quiz-unobserved",
+            "source": "https://learn.grok.com/learn/course/getting-started-with-grok-build/finish-a-real-task-with-an-agent/quiz",
+            "sectionTitle": "Finish a real task with an agent",
+            "audio": false,
+            "video": false,
+            "kind": "quiz"
+          }
+        ]
+      }
+    ],
+    "lessonCount": 13,
+    "audience": "This course serves developers and technical leads who are new to Grok Build.",
+    "outcomes": [
+      "Find the work an agent can take off your plate, so you spend more of your day on decisions only you can make.",
+      "Write requests an agent can finish, so the work comes close to what you'd approve on the first try.",
+      "Choose Ask, Plan, Debug, or Multitask mode—or use the default build mode with no mode selected—so the agent does the kind of work the task needs.",
+      "Review, steer, and rewind an agent's changes, so a wrong turn never costs you a full redo.",
+      "Save rules, so the agent follows your standards without reminders.",
+      "Complete a real task in your own project with an agent, so you finish with a reviewed change you trust."
+    ]
+  },
+  {
+    "slug": "grok-bot-best-practices",
+    "title": "Grok Bot Best Practices",
+    "description": "20 practical tips for getting real work done with Grok Bot.",
+    "type": "Article",
+    "kind": "article",
+    "area": "Grok Bot",
+    "cover": "/course-images/48f7c5ebdbcf450a5b92.png",
+    "detailImage": null,
+    "updatedAt": "2026-12-11T02:13:58.703Z",
+    "rating": 97.43589743589743,
+    "badge": false,
+    "source": "https://learn.grok.com/courses/grok-bot-best-practices",
+    "sections": [
+      {
+        "id": "6f82ff07-08e8-49ec-80e0-47803cca1403",
+        "title": "Article",
+        "lessons": [
+          {
+            "id": "2e013362-c812-4685-a8ea-38833c633c98",
+            "slug": "main",
+            "title": "Article",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/article/grok-bot-best-practices",
+            "sectionTitle": "Article",
+            "audio": false,
+            "video": false,
+            "kind": "article"
+          }
+        ]
+      }
+    ],
+    "lessonCount": 1
+  },
+  {
+    "slug": "grok-bot-for-admins",
+    "title": "Grok Bot for Admins",
+    "description": "Roll out Grok Bot safely across your organization, from MCP and network guardrails to cloud VM security, Team Bots, and spend limits.",
+    "type": "Recorded webinar",
+    "kind": "courseGroup",
+    "area": "Grok Bot",
+    "cover": "/course-images/979e0cd901e4b1e733d2.png",
+    "detailImage": "/course-images/04f5657e976a104ad24c.png",
+    "updatedAt": "2026-12-08T19:19:12.110Z",
+    "rating": null,
+    "badge": false,
+    "source": "https://learn.grok.com/courses/grok-bot-for-admins",
+    "sections": [
+      {
+        "id": "6776eba4-d41e-48cd-9a71-b7ca79139390",
+        "title": "Grok Bot for Admins",
+        "lessons": [
+          {
+            "id": "624ca6a7-2b31-4325-95ed-7ca6ea4da0c0",
+            "slug": "watch-the-recording",
+            "title": "Watch the recording",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/grok-bot-for-admins/watch-the-recorded-webinar/watch-the-recording",
+            "sectionTitle": "Grok Bot for Admins",
+            "audio": false,
+            "video": true,
+            "kind": "replay"
+          },
+          {
+            "id": "8704a822-25f1-488d-87a6-86ca72f93c3c",
+            "slug": "session-notes",
+            "title": "Session notes",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/grok-bot-for-admins/watch-the-recorded-webinar/session-notes",
+            "sectionTitle": "Grok Bot for Admins",
+            "audio": false,
+            "video": false,
+            "kind": "lesson"
+          }
+        ]
+      }
+    ],
+    "lessonCount": 2,
+    "overview": "This workshop walks enterprise admins through how Grok Bot works in the cloud and how to roll it out with the right guardrails. It opens with a short look at end-to-end bot workflows, then explains the three parts of the architecture: thin desktop and mobile clients, each user’s isolated Linux virtual machine, and the zero-data-retention agent harness. From there it covers MCP tool permissions, local execution, network allowlists, team rules, Auto-review, Inference Hooks, VM setup scripts for VPN and EDR tools, OpenTelemetry exports, phased rollouts with SCIM groups and default Team Bots, and usage and spend analytics, followed by Q&A. The argument running through it is that setting clear tool, network, and review policies up front lets admins give non-engineering teams shared bots that run real workflows safely.",
+    "audience": "IT administrators, security teams, and workspace owners rolling out or governing Grok Bot for an organization. The presenters focus on enterprise controls, pilot rollouts, and partnering with department leads on shared Team Bots.",
+    "outcomes": [
+      "Identify how Grok Bot splits work across thin clients, per-user cloud VMs, and the agent harness.",
+      "Choose the guardrail (MCP tool controls, local execution, network allowlist, team rules, Auto-review, or Inference Hooks) that enforces a policy.",
+      "Configure cloud VM security and retention with boot setup scripts, bulk VM actions, OpenTelemetry exports, and the Admin API.",
+      "Sequence a team rollout from pilot or SCIM groups to org-wide invites and department-default Team Bots.",
+      "Predict how a Team Bot handles memory and permissions across shared Slack channels and direct messages.",
+      "Select the usage or spend control that tracks automation levels and enforces team, group, or user limits."
+    ]
+  },
+  {
+    "slug": "grok-bot-for-customer-support",
+    "title": "Grok Bot for Customer Support",
+    "description": "Let Grok Bot take on support tickets, from answering and flagging tickets to alerting routines, approved refunds, and help article fixes.",
+    "type": "Recorded webinar",
+    "kind": "courseGroup",
+    "area": "Grok Bot",
+    "cover": "/course-images/913646ae49a83f859799.png",
+    "detailImage": "/course-images/d9bdc0ec099e0b6bad25.png",
+    "updatedAt": "2026-12-08T19:19:12.110Z",
+    "rating": null,
+    "badge": false,
+    "source": "https://learn.grok.com/courses/grok-bot-for-customer-support",
+    "sections": [
+      {
+        "id": "34566aa0-2a00-4357-94ca-333c0e99de2d",
+        "title": "Grok Bot for Customer Support",
+        "lessons": [
+          {
+            "id": "bebc6f48-12a2-471b-96d0-5b947a48e02d",
+            "slug": "watch-the-recording",
+            "title": "Watch the recording",
+            "state": "restricted",
+            "source": "https://learn.grok.com/learn/course/grok-bot-for-customer-support/watch-the-recorded-webinar/watch-the-recording",
+            "sectionTitle": "Grok Bot for Customer Support",
+            "audio": false,
+            "video": true,
+            "kind": "replay"
+          },
+          {
+            "id": "65458fcd-1e58-4342-b13f-c00423258ba7",
+            "slug": "session-notes",
+            "title": "Session notes",
+            "state": "restricted",
+            "source": "https://learn.grok.com/learn/course/grok-bot-for-customer-support/watch-the-recorded-webinar/session-notes",
+            "sectionTitle": "Grok Bot for Customer Support",
+            "audio": false,
+            "video": false,
+            "kind": "guide"
+          }
+        ]
+      }
+    ],
+    "lessonCount": 2,
+    "overview": "This workshop shows how a support team can hand ticket work to Grok Bot, an AI coworker with its own computer that keeps working after you send a message. It opens with why Grok Bot suits support work, then covers four use cases: answering tickets, alerting on tickets that need attention, answering teammates' internal questions, and improving itself. Most of the session is a live demo with a pretend airline. A small team of bots answers tickets from a Notion knowledge base, hands off what it can't answer, issues refunds in Stripe or denies them, alerts in Slack, and adds a missing answer to the knowledge base. The argument running through it is that you can trust a bot with customers gradually: start simple and read-only, keep a person approving the risky steps, and add writes as confidence grows and more bots as the work grows.",
+    "audience": "Support teams who want to try Grok Bot on their ticket queue. David pitches the demo at people who work in a support org and notes that you don't need to be an engineer to use bots well. A short Grok Bot overview at the start covers viewers who missed the earlier livestream sessions.",
+    "outcomes": [
+      "Choose how to fill a missing integration so Grok Bot fits your support stack.",
+      "Select how much control to give a bot that replies to customers or takes actions.",
+      "Configure an alerting routine that keeps your team informed around the clock.",
+      "Predict how a reply bot handles a request, given its knowledge base, its instructions, and who is asking.",
+      "Choose the steps that close a knowledge-base gap and get a waiting ticket answered.",
+      "Choose how many bots to start with and when to split work across specialists.",
+      "Select the change that lowers the cost of answering simple tickets."
+    ]
+  },
+  {
+    "slug": "grok-bot-for-enterprise-teams",
+    "title": "Grok Bot for Enterprise Teams",
+    "description": "Put Grok Bot teammates to work across departments, from teaching browser tasks and routines to voice support calls and code fixes.",
+    "type": "Recorded webinar",
+    "kind": "courseGroup",
+    "area": "Grok Bot",
+    "cover": "/course-images/9e6164cd5af7b2ef630d.png",
+    "detailImage": "/course-images/04f5657e976a104ad24c.png",
+    "updatedAt": "2026-12-08T19:19:12.110Z",
+    "rating": null,
+    "badge": false,
+    "source": "https://learn.grok.com/courses/grok-bot-for-enterprise-teams",
+    "sections": [
+      {
+        "id": "eb9bc50f-da2d-4bd5-b8ff-88cc35d67031",
+        "title": "Grok Bot for Enterprise Teams",
+        "lessons": [
+          {
+            "id": "4d1d20ca-4bcd-4d74-a174-8be9424e5c25",
+            "slug": "watch-the-recording",
+            "title": "Watch the recording",
+            "state": "restricted",
+            "source": "https://learn.grok.com/learn/course/grok-bot-for-enterprise-teams/watch-the-recorded-webinar/watch-the-recording",
+            "sectionTitle": "Grok Bot for Enterprise Teams",
+            "audio": false,
+            "video": true,
+            "kind": "replay"
+          },
+          {
+            "id": "853d6e2d-71c2-4f6e-aa06-166a2abb9763",
+            "slug": "session-notes",
+            "title": "Session notes",
+            "state": "restricted",
+            "source": "https://learn.grok.com/learn/course/grok-bot-for-enterprise-teams/watch-the-recorded-webinar/session-notes",
+            "sectionTitle": "Grok Bot for Enterprise Teams",
+            "audio": false,
+            "video": false,
+            "kind": "guide"
+          }
+        ]
+      }
+    ],
+    "lessonCount": 2,
+    "overview": "This workshop shows how enterprise teams delegate everyday work across departments to Grok Bot. Using a pretend airline, the presenter builds a competitive intelligence bot, promotes it to a director that coordinates three specialist bots, and records a daily fare check on its cloud computer with Teach a task. Next, a Grok Voice support line takes a live call, switches to Spanish, and hands the ticket to a support bot that launches a Grok Build cloud agent to reproduce the checkout bug, add a test, and open a pull request with screenshots. It closes with connected sales tools (Granola, Clay, and Gong), shared bots like Hagglebot, and Q&A. The argument running through it is that bots work best when you hire them for clear roles, let a lead bot filter noise into a scheduled digest, and keep approvals and credentials under your control.",
+    "audience": "Department leads, operations, support, and go-to-market teams, and technical champions rolling out Grok Bot across a company. The presenter notes that the same patterns apply whether you work in a large enterprise, a startup, or a one-person team.",
+    "outcomes": [
+      "Choose which jobs to hand to bots first across inbox triage, operations, support, engineering, and sales.",
+      "Organize a director bot and specialist bots so daily checks roll up into one summary unless something urgent breaks.",
+      "Apply Teach a task and secure sign-in so a bot learns a browser workflow without passwords pasted into chat.",
+      "Configure a routine that adapts a recorded task across changing inputs on a set schedule.",
+      "Connect Grok Voice, webhooks, and Grok Build cloud agents to turn a support call into a tested pull request.",
+      "Select approval and draft settings so new routines and customer replies wait for your sign-off."
+    ]
+  },
+  {
+    "slug": "grok-bot-for-financial-services",
+    "title": "Grok Bot for Financial Services",
+    "description": "Build governed analyst workflows with Grok Bot, from personal research bots to admin-owned Team Bots for exposure, compliance, and IC memos.",
+    "type": "Recorded webinar",
+    "kind": "courseGroup",
+    "area": "Grok Bot",
+    "cover": "/course-images/c4d91120e27ff4717ba5.png",
+    "detailImage": "/course-images/04f5657e976a104ad24c.png",
+    "updatedAt": "2026-12-08T19:19:12.110Z",
+    "rating": null,
+    "badge": false,
+    "source": "https://learn.grok.com/courses/grok-bot-for-financial-services",
+    "sections": [
+      {
+        "id": "c641e69f-e295-48ed-9fdd-7fddb2445893",
+        "title": "Grok Bot for Financial Services",
+        "lessons": [
+          {
+            "id": "cfa1a960-eb49-4139-bc52-95f9006ee723",
+            "slug": "watch-the-recording",
+            "title": "Watch the recording",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/grok-bot-for-financial-services/watch-the-recorded-webinar/watch-the-recording",
+            "sectionTitle": "Grok Bot for Financial Services",
+            "audio": false,
+            "video": true,
+            "kind": "replay"
+          },
+          {
+            "id": "f89bac78-c14a-4cd7-b1a8-7fb38485958f",
+            "slug": "session-notes",
+            "title": "Session notes",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/grok-bot-for-financial-services/watch-the-recorded-webinar/session-notes",
+            "sectionTitle": "Grok Bot for Financial Services",
+            "audio": false,
+            "video": false,
+            "kind": "lesson"
+          }
+        ]
+      }
+    ],
+    "lessonCount": 2,
+    "overview": "This workshop shows how financial services firms build teams of analyst bots in Grok Bot while keeping regulated workflows standardized. It maps use cases across wealth, asset management, banking, insurance, and hedge funds, then draws the line between an individual’s personal bots and admin-owned Team Bots, followed by enterprise controls for regulated firms. Most of the session is a wealth management demo triggered by a bond credit-rating review: a managing director’s personal bots coordinate with governed Team Bots for client exposure and communications policy to draft advisor notes, an investment committee memo, a slide deck, and a daily 7 a.m. routine, closing with Q&A on internal data connections and memory. The argument running through it is that regulated firms scale AI safely when admin-governed Team Bots own official data and compliance rules while personal bots assemble the deliverables.",
+    "audience": "Front-, middle-, and back-office teams, advisors, analysts, and technology or compliance leads at banks, wealth and asset managers, hedge funds, and insurers who want autonomous analyst workflows under firm-wide guardrails.",
+    "outcomes": [
+      "Choose whether a workflow belongs in a personal bot or an admin-governed Team Bot.",
+      "Configure Team Bots for regulated steps such as verified portfolio exposure lookups and compliant client language.",
+      "Apply information barriers across Team Bots so restricted groups do not share context.",
+      "Combine public filings, internal ledgers, and policy checks into a tied-out investment committee memo and deck.",
+      "Configure a scheduled monitoring routine that surfaces client impact only when holdings cross a threshold.",
+      "Apply memory and connector practices that keep bots grounded in authoritative internal systems."
+    ]
+  },
+  {
+    "slug": "grok-bot-for-gtm-from-prospecting-to-customer-calls",
+    "title": "Grok Bot for GTM",
+    "description": "Run your sales week with Grok Bot, from inbox and call prep to prospecting, forecasts, account planning, and teaching bots your workflow.",
+    "type": "Recorded webinar",
+    "kind": "courseGroup",
+    "area": "Grok Bot",
+    "cover": "/course-images/ebd39d57d4fae7e434f2.png",
+    "detailImage": "/course-images/9cfe265696a1c9aaf58f.png",
+    "updatedAt": "2026-12-08T19:19:12.110Z",
+    "rating": null,
+    "badge": false,
+    "source": "https://learn.grok.com/courses/grok-bot-for-gtm-from-prospecting-to-customer-calls",
+    "sections": [
+      {
+        "id": "dbba349a-b48d-437a-9a26-197818caa5f0",
+        "title": "Grok Bot for GTM",
+        "lessons": [
+          {
+            "id": "5e70bafb-581e-45fe-a270-fe887c4c4f62",
+            "slug": "watch-the-recording",
+            "title": "Watch the recording",
+            "state": "restricted",
+            "source": "https://learn.grok.com/learn/course/grok-bot-for-gtm-from-prospecting-to-customer-calls/watch-the-recorded-webinar/watch-the-recording",
+            "sectionTitle": "Grok Bot for GTM",
+            "audio": false,
+            "video": true,
+            "kind": "replay"
+          },
+          {
+            "id": "42acd3a4-df9d-46e5-920e-2c2b30ad66ad",
+            "slug": "session-notes",
+            "title": "Session notes",
+            "state": "restricted",
+            "source": "https://learn.grok.com/learn/course/grok-bot-for-gtm-from-prospecting-to-customer-calls/watch-the-recorded-webinar/session-notes",
+            "sectionTitle": "Grok Bot for GTM",
+            "audio": false,
+            "video": false,
+            "kind": "guide"
+          }
+        ]
+      }
+    ],
+    "lessonCount": 2,
+    "overview": "This workshop shows how one go-to-market (GTM) seller runs her week on Grok Bot. She walks through her set of bots, each with its own job: a chief of staff for inbox and call prep, a prospecting bot, a slides bot, an engineer bot for technical questions, a forecast bot that updates Salesforce, and a customer expert per account. Most of them are shown live. From 19:07 on, the session is mostly Q&A on how to organize bots, what access to give them, how to teach them a workflow, and how often routines should run. The argument running through it is that you should treat each bot like a specialized teammate: give it the tools it needs, show it how you work, and let it work asynchronously while you're on calls or away from your desk.",
+    "audience": "GTM and enterprise sales teams, and other knowledge workers who haven't had the kind of asynchronous agents engineers use with Grok Build. The presenter says those agents \"didn't really feel accessible to people like me or people like you\" before Grok Bot.",
+    "outcomes": [
+      "Choose whether a task goes to the chief of staff or a specialized bot.",
+      "Choose how to automate a recurring task with skills and routines.",
+      "Select how to give a bot access to the tools a task needs.",
+      "Apply demonstration and coaching to improve a bot's skill.",
+      "Choose the specialized GTM bot that fits a sales task.",
+      "Choose how to speed up a bot that is working through a many-part task."
+    ]
+  },
+  {
+    "slug": "grok-bot-for-marketing",
+    "title": "Grok Bot for Marketing",
+    "description": "If you work in marketing and already delegate to one bot, you can split a launch across specialist bots.",
+    "type": "eLearning",
+    "kind": "courseGroup",
+    "area": "Grok Bot",
+    "cover": "/course-images/af0e4ee3126422bb206c.png",
+    "detailImage": "/course-images/80dbd390161f0373436d.png",
+    "updatedAt": "2026-12-08T19:19:12.110Z",
+    "rating": null,
+    "badge": true,
+    "source": "https://learn.grok.com/courses/grok-bot-for-marketing",
+    "sections": [
+      {
+        "id": "b3934232-a8e6-4a8f-a1d7-cb1aca97bdc1",
+        "title": "Plan your bot marketing team",
+        "lessons": [
+          {
+            "id": "bd963c62-f25c-4193-9c7f-1f0ec0898bbc",
+            "slug": "set-up-your-chief-of-staff-first",
+            "title": "Set up your Chief of Staff first",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/grok-bot-for-marketing/plan-your-bot-marketing-team/set-up-your-chief-of-staff-first",
+            "sectionTitle": "Plan your bot marketing team",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "113d1b34-4705-4cd7-b359-ca3c43994b2b",
+            "slug": "split-your-launch-into-bot-jobs",
+            "title": "Split your launch into bot jobs",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/grok-bot-for-marketing/plan-your-bot-marketing-team/split-your-launch-into-bot-jobs",
+            "sectionTitle": "Plan your bot marketing team",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "05770637-417e-4902-9999-137f699387b6",
+            "slug": "connect-your-marketing-stack-to-bots",
+            "title": "Connect your marketing stack to bots",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/grok-bot-for-marketing/plan-your-bot-marketing-team/connect-your-marketing-stack-to-bots",
+            "sectionTitle": "Plan your bot marketing team",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "45da7531-1b99-4809-8795-91a5bb94ab94",
+            "slug": "add-and-customize-1-marketing-template",
+            "title": "Add and customize 1 marketing template",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/grok-bot-for-marketing/plan-your-bot-marketing-team/add-and-customize-1-marketing-template",
+            "sectionTitle": "Plan your bot marketing team",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "36723bd4-e24a-44a1-8abb-9d34f5241d93",
+            "slug": "try-it-start-your-chief-of-staff",
+            "title": "Try it: Start your Chief of Staff",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/grok-bot-for-marketing/plan-your-bot-marketing-team/try-it-start-your-chief-of-staff",
+            "sectionTitle": "Plan your bot marketing team",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          }
+        ]
+      },
+      {
+        "id": "7611f968-85a0-4c20-b84c-7299783e8314",
+        "title": "Run 1 campaign from research to readout",
+        "lessons": [
+          {
+            "id": "2d26c953-493a-48a6-919d-c6f9080e8ac7",
+            "slug": "find-positioning-gaps-against-competitors",
+            "title": "Find positioning gaps against competitors",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/grok-bot-for-marketing/run-1-campaign-from-research-to-readout/find-positioning-gaps-against-competitors",
+            "sectionTitle": "Run 1 campaign from research to readout",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "1522dfad-3039-4952-913e-6f50fdc25c84",
+            "slug": "turn-doc-comments-into-a-revised-brief",
+            "title": "Turn Doc comments into a revised brief",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/grok-bot-for-marketing/run-1-campaign-from-research-to-readout/turn-doc-comments-into-a-revised-brief",
+            "sectionTitle": "Run 1 campaign from research to readout",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "03e0df4f-c52d-4fc3-8911-295489e2e831",
+            "slug": "build-the-page-and-paused-ad-shell",
+            "title": "Build the page and paused ad shell",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/grok-bot-for-marketing/run-1-campaign-from-research-to-readout/build-the-page-and-paused-ad-shell",
+            "sectionTitle": "Run 1 campaign from research to readout",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "bbc61dda-0d33-4071-9cf8-5e000bca3855",
+            "slug": "make-the-call-from-a-campaign-readout",
+            "title": "Make the call from a campaign readout",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/grok-bot-for-marketing/run-1-campaign-from-research-to-readout/make-the-call-from-a-campaign-readout",
+            "sectionTitle": "Run 1 campaign from research to readout",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "25a11462-6344-4adc-9201-999dc3321856",
+            "slug": "try-it-find-your-positioning-gaps",
+            "title": "Try it: Find your positioning gaps",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/grok-bot-for-marketing/run-1-campaign-from-research-to-readout/try-it-find-your-positioning-gaps",
+            "sectionTitle": "Run 1 campaign from research to readout",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "7b08239c-d33c-4fac-8ec1-9be0ca091ab2",
+            "slug": "try-it-revise-a-real-brief",
+            "title": "Try it: Revise a real brief",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/grok-bot-for-marketing/run-1-campaign-from-research-to-readout/try-it-revise-a-real-brief",
+            "sectionTitle": "Run 1 campaign from research to readout",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          }
+        ]
+      },
+      {
+        "id": "90f8be14-6814-45ec-b4b3-483c0bd027cc",
+        "title": "Scale the team and keep control",
+        "lessons": [
+          {
+            "id": "a9d2fccd-4f89-439d-853f-9d8fc5448b8e",
+            "slug": "run-campaigns-through-1-project-manager-bot",
+            "title": "Run campaigns through 1 project manager bot",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/grok-bot-for-marketing/scale-the-team-and-keep-control/run-campaigns-through-1-project-manager-bot",
+            "sectionTitle": "Scale the team and keep control",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "88741f62-a757-46b6-aad9-80120a241e84",
+            "slug": "triage-your-ops-queue-with-bots",
+            "title": "Triage your ops queue with bots",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/grok-bot-for-marketing/scale-the-team-and-keep-control/triage-your-ops-queue-with-bots",
+            "sectionTitle": "Scale the team and keep control",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "61049475-fe5d-4606-9377-dda82544c0f2",
+            "slug": "guard-spend-publishing-and-sends",
+            "title": "Guard spend, publishing, and sends",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/grok-bot-for-marketing/scale-the-team-and-keep-control/guard-spend-publishing-and-sends",
+            "sectionTitle": "Scale the team and keep control",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "316b4f4e-2c41-4eab-a715-208aaacf63ce",
+            "slug": "try-it-hand-off-1-real-campaign",
+            "title": "Try it: Hand off 1 real campaign",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/grok-bot-for-marketing/scale-the-team-and-keep-control/try-it-hand-off-1-real-campaign",
+            "sectionTitle": "Scale the team and keep control",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "b0a9dea9-d741-4189-a124-be2f86c99a8b",
+            "slug": "quiz",
+            "title": "Quiz",
+            "state": "quiz-unobserved",
+            "source": "https://learn.grok.com/learn/course/grok-bot-for-marketing/scale-the-team-and-keep-control/quiz",
+            "sectionTitle": "Scale the team and keep control",
+            "audio": false,
+            "video": false,
+            "kind": "quiz"
+          }
+        ]
+      }
+    ],
+    "lessonCount": 16,
+    "overview": "Let specialist bots carry real campaign work from research to readout while you keep the calls on messaging and spend.",
+    "audience": "Marketers in product marketing, performance marketing, content, web, or marketing operations who already brief and delegate to a single bot. They want specialist bots to carry real campaign work while they keep the calls on messaging and spend.",
+    "outcomes": [
+      "Split your launch across bots, with your Chief of Staff as primary.",
+      "Find positioning gaps and hand them to your product marketing bot.",
+      "Turn Doc comments into a revised brief, landing outline, and sourced ads.",
+      "Ship a landing page and paused ad shell, live only on your yes.",
+      "Make the scale, cut, or test call from a weekly chat readout.",
+      "Run whole campaigns through 1 project manager bot, approval stops intact.",
+      "Clear your ops queue with a draft ready for each real request."
+    ]
+  },
+  {
+    "slug": "grok-build-for-admins",
+    "title": "Grok Build for Admins",
+    "description": "Set up safe agent controls for your company, from sign-in and teams to model and spend limits, agent permissions, and usage data.",
+    "type": "Recorded webinar",
+    "kind": "courseGroup",
+    "area": "Grok Build",
+    "cover": "/course-images/22fa6ce87c152741d535.png",
+    "detailImage": "/course-images/19593fb4ea8dbf85865f.png",
+    "updatedAt": "2026-12-08T19:19:12.110Z",
+    "rating": null,
+    "badge": false,
+    "source": "https://learn.grok.com/courses/grok-build-for-admins",
+    "sections": [
+      {
+        "id": "37df2df0-006c-4411-a5be-cd7c8458b2e8",
+        "title": "Grok Build for Admins",
+        "lessons": [
+          {
+            "id": "a769ab3b-a7bd-46bb-8923-d79b9ff10aac",
+            "slug": "watch-the-recording",
+            "title": "Watch the recording",
+            "state": "restricted",
+            "source": "https://learn.grok.com/learn/course/grok-build-for-admins/watch-the-recorded-webinar/watch-the-recording",
+            "sectionTitle": "Grok Build for Admins",
+            "audio": false,
+            "video": true,
+            "kind": "replay"
+          },
+          {
+            "id": "7f3152e6-213e-41d1-968b-467b4008f90b",
+            "slug": "session-notes",
+            "title": "Session notes",
+            "state": "restricted",
+            "source": "https://learn.grok.com/learn/course/grok-build-for-admins/watch-the-recorded-webinar/session-notes",
+            "sectionTitle": "Grok Build for Admins",
+            "audio": false,
+            "video": false,
+            "kind": "guide"
+          }
+        ]
+      }
+    ],
+    "lessonCount": 2,
+    "overview": "This workshop shows enterprise admins how to govern agent work in Cursor and Grok Bot. It walks through the controls in this order: identity and devices, then how the organization is split into teams and groups, then which models people can use and what they can spend, then what agents are allowed to do locally, in the cloud, and in Grok Bot. It closes with where to find audit and usage data. The argument running through it is that agents need more autonomy as a company matures with AI, and admins can only grant that autonomy once guardrails make it safe.",
+    "audience": "Admins setting up or tightening a Cursor or Grok Bot enterprise account. The presenter frames it for \"current and future admins\" and anyone interested in governance.",
+    "outcomes": [
+      "Choose the baseline control (privacy mode, SSO, SCIM, or MDM allowed team IDs) that meets an identity or device requirement.",
+      "Apply the most-permissive rule to a user's team and group settings.",
+      "Choose the model, variant, router, or spend control that meets a cost requirement.",
+      "Identify which guardrail (run mode, sandbox, MCP controls, or hooks) enforces a given requirement.",
+      "Choose the cloud agent or automation control that meets a network, repo, or billing requirement.",
+      "Choose the Grok Bot admin control that enforces a given policy.",
+      "Select the observability source that answers an admin or security question."
+    ]
+  },
+  {
+    "slug": "introduction-to-grok-bot",
+    "title": "Introduction to Grok Bot",
+    "description": "Put Grok Bot to work on real tasks, from your first focused bot and connected apps to skills, routines, approvals, and safe team habits.",
+    "overview": "A teammate for real multi-step jobs across the tools you already use.",
+    "audience": "Knowledge workers who move work across many apps such as Slack, email, Docs, calendars, and follow-ups. They want a teammate for real multi-step jobs, not only chat answers.",
+    "outcomes": [
+      "Use Grok Bot to help do your job across the tools you already use.",
+      "Decide when to use a focused bot instead of a one-off chat.",
+      "Create a focused bot and connect it to where your work already lives.",
+      "Run a full task from a clear ask to a reviewed deliverable.",
+      "Save preferences, skills, and routines so repeat work does not restart blank.",
+      "Keep jobs moving with connected apps, the shared computer, and mobile.",
+      "Set allow and block rules, review approvals, and share safe habits with your team."
+    ],
+    "type": "eLearning",
+    "kind": "courseGroup",
+    "area": "Grok Bot",
+    "cover": "/course-images/3ab674f6c5c8f581cd15.png",
+    "detailImage": "/course-images/04f5657e976a104ad24c.png",
+    "updatedAt": "2026-12-08T19:19:12.110Z",
+    "rating": null,
+    "badge": true,
+    "source": "https://learn.grok.com/courses/introduction-to-grok-bot",
+    "sections": [
+      {
+        "id": "7fb45442-0272-452a-ad5e-db6d26d603ca",
+        "title": "Meet Grok Bot",
+        "lessons": [
+          {
+            "id": "552775c7-efc8-4569-b8a6-16e9634daf71",
+            "slug": "meet-grok-bot",
+            "title": "Meet Grok Bot",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/introduction-to-grok-bot/meet-grok-bot/meet-grok-bot",
+            "sectionTitle": "Meet Grok Bot",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "e5a65ea7-2f3e-4d39-bea8-6a20288eec0d",
+            "slug": "set-up-your-primary-bot",
+            "title": "Set up your primary bot",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/introduction-to-grok-bot/meet-grok-bot/set-up-your-primary-bot",
+            "sectionTitle": "Meet Grok Bot",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "8620bfc5-5c86-4b0c-b005-5c613459f227",
+            "slug": "decide-when-to-use-a-focused-bot",
+            "title": "Decide when to use a focused bot",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/introduction-to-grok-bot/meet-grok-bot/decide-when-to-use-a-focused-bot",
+            "sectionTitle": "Meet Grok Bot",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "5b31a45d-c0f7-4a4b-885c-057134d37bfe",
+            "slug": "create-a-focused-bot",
+            "title": "Create a focused bot",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/introduction-to-grok-bot/meet-grok-bot/create-a-focused-bot",
+            "sectionTitle": "Meet Grok Bot",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "3084662d-ef3e-49b1-a069-b46c438cf793",
+            "slug": "point-the-bot-at-your-work",
+            "title": "Point the bot at your work",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/introduction-to-grok-bot/meet-grok-bot/point-the-bot-at-your-work",
+            "sectionTitle": "Meet Grok Bot",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "e71ad9c1-7a38-44c2-9f75-3596eadb71f2",
+            "slug": "finish-one-real-task-end-to-end",
+            "title": "Finish one real task end to end",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/introduction-to-grok-bot/meet-grok-bot/finish-one-real-task-end-to-end",
+            "sectionTitle": "Meet Grok Bot",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          }
+        ]
+      },
+      {
+        "id": "73b18c73-8abc-455b-a7b8-5a6c849262d1",
+        "title": "Make Grok Bot yours",
+        "lessons": [
+          {
+            "id": "b95ef42b-fe1a-4303-a6ca-0e93e8f0eca7",
+            "slug": "write-standing-preferences-that-stick",
+            "title": "Write standing preferences that stick",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/introduction-to-grok-bot/make-grok-bot-yours/write-standing-preferences-that-stick",
+            "sectionTitle": "Make Grok Bot yours",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "ca65d415-8747-44d0-bcc5-086806b151f3",
+            "slug": "turn-a-workflow-into-a-skill",
+            "title": "Turn a workflow into a skill",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/introduction-to-grok-bot/make-grok-bot-yours/turn-a-workflow-into-a-skill",
+            "sectionTitle": "Make Grok Bot yours",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "8b7636e7-edfd-4144-bc0b-03da4c64e856",
+            "slug": "create-a-routine-that-runs-alone",
+            "title": "Create a routine that runs alone",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/introduction-to-grok-bot/make-grok-bot-yours/create-a-routine-that-runs-alone",
+            "sectionTitle": "Make Grok Bot yours",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "1d502d1d-ad8f-4fd1-8faf-1498720c9c24",
+            "slug": "build-a-small-specialist-roster",
+            "title": "Build a small specialist roster",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/introduction-to-grok-bot/make-grok-bot-yours/build-a-small-specialist-roster",
+            "sectionTitle": "Make Grok Bot yours",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          }
+        ]
+      },
+      {
+        "id": "9aa53db5-eb5d-4fd3-9865-4487a5cef5be",
+        "title": "Use Grok Bot where you work",
+        "lessons": [
+          {
+            "id": "fe3ee25e-c87e-4c46-b8c0-439108e6d8e6",
+            "slug": "add-connected-apps-and-accounts",
+            "title": "Add connected apps and accounts",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/introduction-to-grok-bot/use-grok-bot-where-you-work/add-connected-apps-and-accounts",
+            "sectionTitle": "Use Grok Bot where you work",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "63bed0bf-022e-48ad-a41c-3226334a69f9",
+            "slug": "finish-jobs-without-a-connected-app",
+            "title": "Finish jobs without a connected app",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/introduction-to-grok-bot/use-grok-bot-where-you-work/finish-jobs-without-a-connected-app",
+            "sectionTitle": "Use Grok Bot where you work",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "69a8d270-577d-4884-925c-7b5b9ba1645f",
+            "slug": "keep-work-moving-from-mobile",
+            "title": "Keep work moving from mobile",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/introduction-to-grok-bot/use-grok-bot-where-you-work/keep-work-moving-from-mobile",
+            "sectionTitle": "Use Grok Bot where you work",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          }
+        ]
+      },
+      {
+        "id": "5d1f3470-6f80-4b0c-a6ac-69273df13bf5",
+        "title": "Stay safe and share what works",
+        "lessons": [
+          {
+            "id": "372307e5-0212-444f-8b95-f90a11db2e6b",
+            "slug": "set-allow-and-ask-rules",
+            "title": "Set allow and ask rules",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/introduction-to-grok-bot/stay-safe-and-share-what-works/set-allow-and-ask-rules",
+            "sectionTitle": "Stay safe and share what works",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "ab7d5aef-66ec-4d69-8ffa-c561810b89ed",
+            "slug": "test-a-workflow-before-you-trust-it",
+            "title": "Test a workflow before you trust it",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/introduction-to-grok-bot/stay-safe-and-share-what-works/test-a-workflow-before-you-trust-it",
+            "sectionTitle": "Stay safe and share what works",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "3bbf1529-63a5-4bf4-8a97-828c300b1ace",
+            "slug": "share-a-bot-with-your-team",
+            "title": "Share a Bot with your team",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/introduction-to-grok-bot/stay-safe-and-share-what-works/share-a-bot-with-your-team",
+            "sectionTitle": "Stay safe and share what works",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "c1edad26-f49d-4d2d-8c23-40aa9fc96ece",
+            "slug": "quiz",
+            "title": "Quiz",
+            "state": "quiz-unobserved",
+            "source": "https://learn.grok.com/learn/course/introduction-to-grok-bot/stay-safe-and-share-what-works/quiz",
+            "sectionTitle": "Stay safe and share what works",
+            "audio": false,
+            "video": false,
+            "kind": "quiz"
+          }
+        ]
+      }
+    ],
+    "lessonCount": 17
+  },
+  {
+    "slug": "meet-grok-bot-your-team-of-ai-agents",
+    "title": "Meet Grok Bot: Your Team of AI Agents",
+    "description": "Learn to work with a team of Grok Bot agents, from routing work and adding skills to routines, action settings, and engineering personas.",
+    "type": "Recorded webinar",
+    "kind": "courseGroup",
+    "area": "Grok Bot",
+    "cover": "/course-images/d56f536e28491ad2cb41.png",
+    "detailImage": "/course-images/51780875f049dc86b8f7.png",
+    "updatedAt": "2026-12-08T19:19:12.110Z",
+    "rating": null,
+    "badge": false,
+    "source": "https://learn.grok.com/courses/meet-grok-bot-your-team-of-ai-agents",
+    "sections": [
+      {
+        "id": "2106f415-7f03-4fcf-8bb7-d16c96720e7d",
+        "title": "Meet Grok Bot: Your Team of AI Agents",
+        "lessons": [
+          {
+            "id": "a7454ce1-fcb2-4c03-a4cb-297fb0d6aa29",
+            "slug": "watch-the-recording",
+            "title": "Watch the recording",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/meet-grok-bot-your-team-of-ai-agents/watch-the-recorded-webinar/watch-the-recording",
+            "sectionTitle": "Meet Grok Bot: Your Team of AI Agents",
+            "audio": false,
+            "video": true,
+            "kind": "replay"
+          },
+          {
+            "id": "887c4187-5a38-4fe1-9d6e-c696331192e5",
+            "slug": "session-notes",
+            "title": "Session notes",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/meet-grok-bot-your-team-of-ai-agents/watch-the-recorded-webinar/session-notes",
+            "sectionTitle": "Meet Grok Bot: Your Team of AI Agents",
+            "audio": false,
+            "video": false,
+            "kind": "lesson"
+          }
+        ]
+      }
+    ],
+    "lessonCount": 2,
+    "overview": "This workshop introduces Grok Bot, a team of always-on agents that work for you, through two live demos. The first builds a personal chief of staff bot that delegates to inbox, calendar, and to-do bots. The second runs an engineering team of persona bots (tech lead, backend, frontend, quality assurance or QA, and on-call) that start a feature together; a finished pull request from an earlier run shows the end result. Along the way it shows plugins, skills, Teach a task, routines, and the action settings that decide when a bot must ask first. The argument running through it is a shift from asking an agent to do tasks to delegating to persona bots that act like colleagues. In her framing, each bot has persistent memory, access to your tools, and its own computer, so work continues after you close your laptop.",
+    "audience": "Anyone starting with Grok Bot. The presenter frames the first demo as how \"anybody could use\" Grok Bot and the second as engineering, product, and development focused. She invites people who already have it installed to follow along.",
+    "outcomes": [
+      "Choose how to route work through a team of bots.",
+      "Choose a plugin, a skill, or Teach a task to give a bot a capability it lacks.",
+      "Configure a routine with the trigger that fits the job.",
+      "Predict how a bot carries a correction into its later work.",
+      "Configure action settings so a bot asks before a specific sensitive action.",
+      "Apply the persona model when assigning work to engineering bots.",
+      "Choose where to follow a bot's code changes as it works."
+    ]
+  },
+  {
+    "slug": "model-selection-token-efficiency",
+    "title": "Model Selection and Token Efficiency",
+    "description": "Spend less on each agent run, from what drives token cost to choosing models, effort levels, Auto, and grounded prompts.",
+    "audience": "Developers who use Cursor every day and want to cut spend without slowing down, plus admins who set model defaults for a team. The presenter frames it around two groups hitting limits: enterprises burning through AI budgets and independent developers building with agents.",
+    "overview": "This workshop explains what you pay for when an agent runs in Cursor and how to get more out of each run. It starts with how tokens, the agent harness, context growth, and caching drive cost. It then compares models and the three settings you control beyond the model: effort level, fast or standard, and the Cursor router. Most of the session is about prompting and context: plan before you build, ground each prompt, and keep each chat focused. A demo in tldraw takes a feature from ask mode to a plan to a build; the plan and build runs were recorded earlier and shown. The argument running through it is that a vague prompt on an expensive model is where money goes, and that grounded context on the right model is both cheaper and faster.",
+    "outcomes": [
+      "Identify what drives token cost in an agent run: fresh input, cached input, and output including reasoning, as opposed to harness tool actions.",
+      "Choose when a task is worth a heavier model and when a lighter one does the job.",
+      "Select the effort level or router setting that fits a task or a group.",
+      "Apply the plan-your-shot rule: when steering a vague request stops working, start over with a grounded prompt.",
+      "Predict what an agent's context carries forward after compaction or through an @-mentioned chat.",
+      "Choose between a rule and a skill for standing instructions so each turn carries less context."
+    ],
+    "type": "Recorded webinar",
+    "kind": "courseGroup",
+    "area": "Grok Build",
+    "cover": "/course-images/8b25411397fcdb93edd9.png",
+    "detailImage": "/course-images/30ec55374250dad9bba5.png",
+    "updatedAt": "2026-12-08T19:19:12.110Z",
+    "rating": null,
+    "badge": false,
+    "source": "https://learn.grok.com/courses/model-selection-token-efficiency",
+    "sections": [
+      {
+        "id": "d93c1672-fe33-475c-9a88-13a23122f71e",
+        "title": "Model Selection and Token Efficiency",
+        "lessons": [
+          {
+            "id": "a0a3edfd-2989-4378-8d0a-b951adbf400d",
+            "slug": "watch-the-recording",
+            "title": "Watch the recording",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/model-selection-token-efficiency/watch-the-recorded-webinar/watch-the-recording",
+            "sectionTitle": "Model Selection and Token Efficiency",
+            "audio": false,
+            "video": true,
+            "kind": "replay"
+          },
+          {
+            "id": "1380f5d2-1482-4f2d-9702-eb63dd66b2db",
+            "slug": "session-notes",
+            "title": "Session notes",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/model-selection-token-efficiency/watch-the-recorded-webinar/session-notes",
+            "sectionTitle": "Model Selection and Token Efficiency",
+            "audio": false,
+            "video": false,
+            "kind": "lesson"
+          }
+        ]
+      }
+    ],
+    "lessonCount": 2
+  },
+  {
+    "slug": "rules-skills-and-mcps",
+    "title": "Rules, Skills, and MCPs",
+    "description": "Steer what agents produce, from choosing where a rule belongs to writing rules, managing skills, and connecting Model Context Protocol servers.",
+    "type": "Recorded webinar",
+    "kind": "courseGroup",
+    "area": "Grok Build",
+    "cover": "/course-images/a8c77a508ca41d6eff79.png",
+    "detailImage": "/course-images/a5f253d998d5b77b5a50.png",
+    "updatedAt": "2026-12-08T19:19:12.110Z",
+    "rating": null,
+    "badge": false,
+    "source": "https://learn.grok.com/courses/rules-skills-and-mcps",
+    "sections": [
+      {
+        "id": "e55b6bea-a744-47cb-bf89-14e600d6c5da",
+        "title": "Rules, Skills, and MCPs",
+        "lessons": [
+          {
+            "id": "a08b72e8-f392-429d-b9de-1890844f7cd3",
+            "slug": "watch-the-recording",
+            "title": "Watch the recording",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/rules-skills-and-mcps/watch-the-recorded-webinar/watch-the-recording",
+            "sectionTitle": "Rules, Skills, and MCPs",
+            "audio": false,
+            "video": true,
+            "kind": "replay"
+          },
+          {
+            "id": "1705597d-7e0c-497a-ae32-8a5511c29698",
+            "slug": "session-notes",
+            "title": "Session notes",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/rules-skills-and-mcps/watch-the-recorded-webinar/session-notes",
+            "sectionTitle": "Rules, Skills, and MCPs",
+            "audio": false,
+            "video": false,
+            "kind": "lesson"
+          }
+        ]
+      }
+    ],
+    "lessonCount": 2,
+    "overview": "This workshop shows how to shape what Cursor agents produce with four kinds of customization: rules, skills, hooks, and Model Context Protocol (MCP) servers. The presenter explains each one and the team, project, and user levels where rules apply. He then builds a SvelteKit to-do app live in plan mode, so you can watch his own rules, skills, and hooks steer the result, and checks it against a screenshot from an earlier run. The argument running through it is that agents are non-deterministic, so you put your standards into rules, skills, hooks, and connected tools once, and every run, and every agent you scale to, starts from them.",
+    "audience": "Developers who use Cursor agents and want more predictable results, and admins who set team-wide rules. The presenter frames it as \"how you can get the most out of your AI agents.\"",
+    "outcomes": [
+      "Choose the level (team, project, or user) where a rule belongs.",
+      "Choose whether a rule, skill, hook, or MCP server meets a given requirement.",
+      "Apply the session's rule-writing guidance to revise a project rule.",
+      "Choose how to manage a repo's skills so the agent loads the right ones.",
+      "Choose how to keep a long agent build running without your input."
+    ]
+  },
+  {
+    "slug": "ship-code-at-scale-with-grok-bot-and-cursor",
+    "title": "Ship Code at Scale with Grok Bot and Cursor",
+    "description": "Move from slow engineering handoffs to multiplayer threads, from shared repro Team Bots and cloud environments to code-defined BDK bots.",
+    "type": "Recorded webinar",
+    "kind": "courseGroup",
+    "area": "Grok Bot",
+    "cover": "/course-images/37a35c7d4ebb7ec11e0a.png",
+    "detailImage": "/course-images/04f5657e976a104ad24c.png",
+    "updatedAt": "2026-12-08T19:19:12.110Z",
+    "rating": null,
+    "badge": false,
+    "source": "https://learn.grok.com/courses/ship-code-at-scale-with-grok-bot-and-cursor",
+    "sections": [
+      {
+        "id": "971eb065-f248-4bb7-8be3-b58807885c61",
+        "title": "Ship Code at Scale with Grok Bot and Cursor",
+        "lessons": [
+          {
+            "id": "1ad2e5d2-f0de-47e4-93f7-2f2c7bb7b15f",
+            "slug": "watch-the-recording",
+            "title": "Watch the recording",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/ship-code-at-scale-with-grok-bot-and-cursor/watch-the-recorded-webinar/watch-the-recording",
+            "sectionTitle": "Ship Code at Scale with Grok Bot and Cursor",
+            "audio": false,
+            "video": true,
+            "kind": "replay"
+          },
+          {
+            "id": "bac6a028-b8f8-4d5e-b88c-afc534818cfd",
+            "slug": "session-notes",
+            "title": "Session notes",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/ship-code-at-scale-with-grok-bot-and-cursor/watch-the-recorded-webinar/session-notes",
+            "sectionTitle": "Ship Code at Scale with Grok Bot and Cursor",
+            "audio": false,
+            "video": false,
+            "kind": "lesson"
+          }
+        ]
+      }
+    ],
+    "lessonCount": 2,
+    "overview": "This workshop shows how engineering teams replace linear ticket handoffs with engineers, designers, Grok Bots, and Cursor cloud agents collaborating in one Slack thread. It opens with a real UI bug that went from report to merged pull request in 90 minutes, then walks a three-stage trust curve: exploring in a personal bot, sharing a Team Bot, and codifying deterministic bots in the Bot Development Kit (BDK). In a live multi-repo Grafana demo, the presenter steers a reproduction bot with plain-English skills and a prewarmed cloud agent environment, shares it with the team, and compares it side by side with code-defined BDK bots backed by routing evals and trace logs. The argument running through it is that flexible Grok Bots fit open-ended reproduction and exploration on a virtual machine, while code-defined BDK bots fit high-volume routing and workflows that need evals and predictable behavior.",
+    "audience": "Software engineers, platform teams, and engineering leaders who already use coding agents in single repositories and want to scale triage, bug reproduction, and review workflows across many repositories and teammates.",
+    "outcomes": [
+      "Replace linear ticket relays with multiplayer threads where triage bots, repro bots, designers, and engineers iterate together.",
+      "Apply plain-English skills and cloud agent environments so a bot reproduces issues locally instead of hitting public endpoints.",
+      "Choose when to promote a personal bot into a shared Team Bot for your engineering org.",
+      "Choose between a Grok Bot and a code-defined BDK bot based on whether a workflow needs open-ended exploration or eval-tested precision.",
+      "Configure eval suites and trace observability for a multi-repo routing bot in the BDK.",
+      "Select the enterprise admin controls that govern local execution, template sharing, network egress, and MCP allowlists."
+    ]
+  },
+  {
+    "slug": "spacexsi-for-higher-education",
+    "title": "SpaceXSI for Higher Education",
+    "description": "Use Grok Bot, Grok Voice, and Grok Build across campus, from student inbox triage and phone intake to ADA audits and website fixes.",
+    "type": "Recorded webinar",
+    "kind": "courseGroup",
+    "area": "Grok Bot",
+    "cover": "/course-images/6f590c14b92fe2ed6021.png",
+    "detailImage": "/course-images/04f5657e976a104ad24c.png",
+    "updatedAt": "2026-12-08T19:19:12.110Z",
+    "rating": null,
+    "badge": false,
+    "source": "https://learn.grok.com/courses/spacexsi-for-higher-education",
+    "sections": [
+      {
+        "id": "60fc8246-fc88-4ff8-a3eb-a15ef0738b85",
+        "title": "SpaceXSI for Higher Education",
+        "lessons": [
+          {
+            "id": "2668232e-b4ab-444e-9553-e164ff7debce",
+            "slug": "watch-the-recording",
+            "title": "Watch the recording",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/spacexsi-for-higher-education/watch-the-recorded-webinar/watch-the-recording",
+            "sectionTitle": "SpaceXSI for Higher Education",
+            "audio": false,
+            "video": true,
+            "kind": "replay"
+          },
+          {
+            "id": "5cc4e60f-3c1f-42f2-bfac-68afe52af20d",
+            "slug": "session-notes",
+            "title": "Session notes",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/spacexsi-for-higher-education/watch-the-recorded-webinar/session-notes",
+            "sectionTitle": "SpaceXSI for Higher Education",
+            "audio": false,
+            "video": false,
+            "kind": "lesson"
+          }
+        ]
+      }
+    ],
+    "lessonCount": 2,
+    "overview": "This workshop shows how campus teams use Grok models, Grok Bot, the Grok Voice API, and Grok Build together across university departments. After a brief tour of the SpaceXSI platform, the presenter works inside a sample university portal with a student services manager bot that triages parent and student emails and delegates in parallel to financial aid, admissions, accessibility, and grant bots. Live demos walk through a visual and code-level ADA website audit, a monthly grant report, a help-desk webhook, a housing repair phone call handled in English and Spanish by Grok Voice, and Grok Build cloud agents that return screenshots of website fixes. The argument running through it is that giving bots their own computers and connected campus tools lets small university teams keep up with student support and recurring compliance work without extra headcount.",
+    "audience": "University and college staff, administrators, student services teams, and campus IT leaders looking to save time across departments. The presenter notes that students following along can apply the same bot workflows to their own projects and studies.",
+    "outcomes": [
+      "Choose where Grok, Grok Bot, Grok Build, and the Grok Voice API fit across campus departments.",
+      "Organize a manager bot that delegates parallel work to financial aid, accessibility, and grant-reporting bots.",
+      "Configure approval rules on sensitive replies so messages about financial aid or student records require staff review.",
+      "Configure a recurring compliance routine that inspects both rendered pages and front-end code for ADA issues.",
+      "Apply remote desktop control or Teach a task when a bot needs to learn an internal campus portal.",
+      "Connect web forms and Grok Voice calls to Grok Build cloud agents so reported website issues come back as reviewed pull requests."
+    ]
+  }
+]

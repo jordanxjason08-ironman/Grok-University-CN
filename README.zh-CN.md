@@ -1,0 +1,75 @@
+# Grok 大学中文版
+
+[English](README.md) · **简体中文**　|　[开始学习](https://grok.51winwin.com/?lang=zh) · [英文站](https://grok.51winwin.com/?lang=en) · [原版课程](https://learn.grok.com/catalog)
+
+### 我让 Grok 大学说起了中文。🔊
+
+我用 AI 给 **11 个多小时的英文课程配上了普通话**。视频看到一半，也可以随时切回英语原声，从同一秒接着看。
+
+[![在《循环使用工具》一课中从英语原声切换到普通话配音。点击打开 15 秒有声演示。](docs/demo/preview.webp)](https://github.com/jordanxjason08-ironman/Grok-University-CN/raw/refs/heads/main/docs/demo/demo.mp4)
+
+**[15 秒有声演示](https://github.com/jordanxjason08-ironman/Grok-University-CN/raw/refs/heads/main/docs/demo/demo.mp4)** · [中文字幕](docs/demo/demo.zh-CN.vtt) · [English captions](docs/demo/demo.en.vtt)
+
+想自己试一下？打开[《循环使用工具》](https://grok.51winwin.com/learn/ai-foundations/tools-in-a-loop?lang=zh)，播放后点「配音」，就能在「中文」和「英文原声」之间切换。15 秒短片经过剪辑，第 4.75 秒切到中文。
+
+## 为什么做这个项目
+
+我是 [Jason Wang](https://x.com/Jasonjordanxxx)，一个 2008 年出生的 AI 原住民。国内有些同学打不开 Grok 大学。即使能打开，跟着老师写代码时，眼睛也得在字幕和代码之间来回跑。
+
+我想让大家盯着屏幕上的操作，耳朵就能听懂老师在讲什么。于是我做了这个免费的独立中文站，也把建站和配音用到的代码分享出来。
+
+## 能学到什么
+
+[课程目录](https://grok.51winwin.com/catalog?lang=zh)涵盖 AI 基础能力、Grok Bot 和 Grok Build，共有 6 门自学课、12 场讲座回放和 4 篇文章。
+
+- 配音和字幕可以分开选。想看英文术语，可以听中文、开英文字幕。55 节课和 1 篇文章还提供中英文朗读。
+- 我为中文站补充了 5 套自测和 4 份导读。看课、阅读和做题都不用注册。
+- 登录后，可以在手机和电脑之间接着学，也可以直接在每节课下面提问、回答和讨论。
+
+## 怎么让中文跟上画面
+
+同一句话，换成中文可能要多说两秒。为了让老师点下按钮时，你刚好听到这一步的讲解，我保留了原视频的时间轴，再逐段调整中文配音的停顿和语速。
+
+我优先使用原字幕，缺字幕时用 Whisper 转写，对着课程画面校订译文，再用剪映「阳光少年」合成 **3,726 段普通话配音**。用 FFmpeg 合成双语母版后，我核对了原画、英语原声的数据包和时间戳。
+
+默认播放列表总长 **11 小时 43 分钟**，包括 25 个有声视频和 2 段无声演示。第 21 讲只计入带完整问答的版本。
+
+| 你可以用这些工具做什么 | 需要准备什么 |
+| --- | --- |
+| [制作双音轨、双字幕 MP4](tools/video/README.md) | 英文原片、校对过的双语字幕和中文录音 |
+| [整理中文朗读稿](tools/narration/README.md) | JSON 格式的课文。脚本会处理技术名词的读法并按标点分段。 |
+
+这两套工具都在本地运行。语音转写、翻译和语音合成需要另外完成。
+
+## 在本地运行
+
+网站使用 React、Vite、Node.js 24 和 SQLite。安装 Node.js 24 和 npm 后，执行以下命令。
+
+```sh
+git clone https://github.com/jordanxjason08-ironman/Grok-University-CN.git
+cd Grok-University-CN
+npm ci
+npm run dev
+```
+
+打开[本地课程站](http://127.0.0.1:4189/?lang=zh)。如需运行测试并预览构建版本，先停止开发服务，再执行以下命令。
+
+```sh
+npm test
+npm run build
+npm start
+```
+
+仓库包含中英文图文、插图、自测、讨论功能源码和演示短片。完整课程音视频保留在[线上站点](https://grok.51winwin.com/?lang=zh)。本地课节会提供对应的在线播放链接。本地账号和进度保存在独立的 SQLite 数据库里。
+
+已有匹配的媒体库时，可参考[配置示例](.env.example)。如果另行部署，请调整 [pages.mjs](tools/seo/pages.mjs) 中的规范域名，并检查 [reader.jsx](site/src/reader.jsx) 的音视频链接。
+
+## 致谢
+
+感谢 Elon Musk、[Agrim Singh](https://x.com/agrimsingh) 和 [SpaceXSI](https://x.com/SpaceXSI) 团队免费开放 [Grok University](https://learn.grok.com/) 的课程。特别感谢每一位讲师、课程设计者和工程师。你们把工具怎么用、为什么这么用，一步一步演示给了大家。
+
+这是独立维护的非营利项目，与官方没有隶属关系，也不颁发 Grok 官方证书。[MIT 许可](LICENSE)适用于我的原创代码。[课程、译文、插图、演示视频和第三方素材](NOTICE.md)不在这份许可范围内。
+
+听到念错的术语，或者发现配音没对上画面？欢迎[提交 Issue](https://github.com/jordanxjason08-ironman/Grok-University-CN/issues/new)，附上课节链接、时间点和建议改法。
+
+_P.S. Elon，中国校区还缺个校长吗？😂_

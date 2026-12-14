@@ -1,0 +1,259 @@
+[
+  {
+    "id": "01",
+    "lesson": "442deb22-895c-4591-9d6f-09082de696b5",
+    "slot": "main",
+    "origin": "course",
+    "durationMs": 382443,
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "id": "02",
+    "lesson": "07765ea8-7b5e-446a-8b20-65f26edb8ff4",
+    "slot": "main",
+    "origin": "course",
+    "durationMs": 401547,
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "id": "03",
+    "lesson": "d3da4a6d-e302-4520-9157-c31cf21c3231",
+    "slot": "main",
+    "origin": "course",
+    "durationMs": 212309,
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "id": "04",
+    "lesson": "c699ea63-5484-42ee-b0b9-81c851c10c61",
+    "slot": "main",
+    "origin": "course",
+    "durationMs": 327211,
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "id": "05",
+    "lesson": "465dda47-c682-4fb8-a849-f0e570ef4216",
+    "slot": "main",
+    "origin": "course",
+    "durationMs": 356992,
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "id": "06",
+    "lesson": "071d9d6e-bec0-4c17-944d-1c8c5105d2ea",
+    "slot": "main",
+    "origin": "course",
+    "durationMs": 307029,
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "id": "07",
+    "lesson": "853a704a-90a7-4e3f-8e2b-372ee369b621",
+    "slot": "main",
+    "origin": "course",
+    "durationMs": 194091,
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "id": "08",
+    "lesson": "959e8dbd-e28f-4353-b026-d34532184a49",
+    "slot": "main",
+    "origin": "course",
+    "durationMs": 265115,
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "id": "09",
+    "lesson": "959e8dbd-e28f-4353-b026-d34532184a49",
+    "slot": "clip",
+    "origin": "course",
+    "durationMs": 7567,
+    "width": 2804,
+    "height": 2160
+  },
+  {
+    "id": "10",
+    "lesson": "ea7a02fb-cbd5-4d18-8567-eca9533efb99",
+    "slot": "main",
+    "origin": "course",
+    "durationMs": 412096,
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "id": "11",
+    "lesson": "3cfe63ac-f37c-429c-9cf6-e3df6f1a8ec0",
+    "slot": "main",
+    "origin": "course",
+    "durationMs": 290098,
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "id": "12",
+    "lesson": "1a2aed99-3c58-445d-9fc2-4ea1665fecd8",
+    "slot": "main",
+    "origin": "course",
+    "durationMs": 415851,
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "id": "13",
+    "lesson": "1a2aed99-3c58-445d-9fc2-4ea1665fecd8",
+    "slot": "clip",
+    "origin": "course",
+    "durationMs": 6133,
+    "width": 2980,
+    "height": 2160
+  },
+  {
+    "id": "14",
+    "lesson": "2eeb18c3-5dbc-4100-8b23-a28d2f0498fd",
+    "slot": "main",
+    "origin": "course",
+    "durationMs": 204715,
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "id": "15",
+    "lesson": "9f6c32ea-a534-4d08-b004-549691f8e464",
+    "slot": "main",
+    "origin": "course",
+    "durationMs": 200133,
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "id": "16",
+    "lesson": "c35a2178-7a67-448c-b742-496ec7550340",
+    "slot": "main",
+    "origin": "course",
+    "durationMs": 3520840,
+    "width": 1280,
+    "height": 686
+  },
+  {
+    "id": "17",
+    "lesson": "624ca6a7-2b31-4325-95ed-7ca6ea4da0c0",
+    "slot": "main",
+    "origin": "course",
+    "durationMs": 1774920,
+    "width": 1920,
+    "height": 1118
+  },
+  {
+    "id": "18",
+    "lesson": "cfa1a960-eb49-4139-bc52-95f9006ee723",
+    "slot": "main",
+    "origin": "course",
+    "durationMs": 3511000,
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "id": "19",
+    "lesson": "a7454ce1-fcb2-4c03-a4cb-297fb0d6aa29",
+    "slot": "main",
+    "origin": "course",
+    "durationMs": 3923840,
+    "width": 960,
+    "height": 622,
+    "hd": 720
+  },
+  {
+    "id": "20",
+    "lesson": "a0a3edfd-2989-4378-8d0a-b951adbf400d",
+    "slot": "main",
+    "origin": "course",
+    "durationMs": 3461360,
+    "width": 1280,
+    "height": 776
+  },
+  {
+    "id": "21",
+    "lesson": "a08b72e8-f392-429d-b9de-1890844f7cd3",
+    "slot": "main",
+    "origin": "course",
+    "durationMs": 1620000,
+    "width": 1280,
+    "height": 686
+  },
+  {
+    "id": "21B",
+    "lesson": "a08b72e8-f392-429d-b9de-1890844f7cd3",
+    "slot": "main",
+    "origin": "extended",
+    "durationMs": 3313232,
+    "width": 1280,
+    "height": 686
+  },
+  {
+    "id": "22",
+    "lesson": "1ad2e5d2-f0de-47e4-93f7-2f2c7bb7b15f",
+    "slot": "main",
+    "origin": "course",
+    "durationMs": 3434640,
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "id": "23",
+    "lesson": "2668232e-b4ab-444e-9553-e164ff7debce",
+    "slot": "main",
+    "origin": "course",
+    "durationMs": 3507880,
+    "width": 1280,
+    "height": 800,
+    "hd": 1080
+  },
+  {
+    "id": "24",
+    "lesson": "bebc6f48-12a2-471b-96d0-5b947a48e02d",
+    "slot": "main",
+    "origin": "course",
+    "durationMs": 1884294,
+    "width": 1920,
+    "height": 1080,
+    "av1": true
+  },
+  {
+    "id": "25",
+    "lesson": "4d1d20ca-4bcd-4d74-a174-8be9424e5c25",
+    "slot": "main",
+    "origin": "course",
+    "durationMs": 3315740,
+    "width": 1728,
+    "height": 1080
+  },
+  {
+    "id": "26",
+    "lesson": "5e70bafb-581e-45fe-a270-fe887c4c4f62",
+    "slot": "main",
+    "origin": "course",
+    "durationMs": 3182016,
+    "width": 1256,
+    "height": 720,
+    "av1": true
+  },
+  {
+    "id": "27",
+    "lesson": "a769ab3b-a7bd-46bb-8923-d79b9ff10aac",
+    "slot": "main",
+    "origin": "course",
+    "durationMs": 3383403,
+    "width": 1280,
+    "height": 686,
+    "av1": true
+  }
+]

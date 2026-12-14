@@ -1,0 +1,37 @@
+{
+  "ai-foundations": [
+    ["Why can the same question produce different answers?", ["The model must go online every time", "The model uses context and probabilities to select the next tokens", "The user must upload the sources again"], 1, "The model predicts what follows from patterns in training and the current input. Several continuations can be plausible."],
+    ["The model cites a specific publication you don't recognize. What should you do next?", ["Read the original and verify the author and source", "Cite it because the title sounds precise", "Accept it if the same model repeats it"], 0, "A detailed, confident answer may still be wrong. Check the citation against an independent source."],
+    ["A long chat starts mixing up earlier requirements. What helps most?", ["Paste the full chat history again", "Ask the model to pay more attention", "Summarize key constraints and evidence and start a new chat"], 2, "Context windows are finite. Keeping the facts relevant to the current task reduces distractions."],
+    ["What should you check when estimating token costs?", ["Only the number of English words", "Input, output and cached token counts and their respective prices", "Only the time it took to generate an answer"], 1, "Tokens are units of text the model processes. Input, output and cached tokens can have different prices."],
+    ["An agent needs to research a topic and edit a document. How does a tool call work?", ["The model requests a call, the application runs the tool and returns the result", "Naming a tool changes the document", "Generating a plan completes the task"], 0, "An agent can make several calls and use feedback along the way. Verify the actual result at the end."]
+  ],
+  "directing-agents": [
+    ["What should you give an agent investigating a billing error?", ["Every past conversation", "Instructions for another project", "The failing input, expected amount, relevant files and tests"], 2, "Useful context provides direct evidence for the decision at hand."],
+    ["Your team requires every change to keep monetary values in integer cents. Where should this go?", ["A reminder in every chat", "A project rule", "Only a personal skill"], 1, "A project rule applies across relevant changes. A skill provides a procedure to run when needed."],
+    ["Two subtasks need to edit the same interface file. How should you coordinate them?", ["Agree on the interface and file owner, then merge in dependency order", "Have both overwrite it at once", "Assign more agents to the same file"], 0, "Parallel work needs clear ownership. Assign one owner to a shared file or isolate changes and review them before merging."],
+    ["A task only needs to read a ticket. Which MCP tools should you connect?", ["All write tools", "Only approved tools needed to read the ticket", "Put access credentials in the prompt"], 1, "A small set of necessary tools saves context and limits accidental actions."],
+    ["Several agents report that their work is done. What should the coordinator do?", ["Check only the fastest task", "Publish the results immediately", "Review the merged changes and run acceptance tests across the whole task"], 2, "Individual tests can pass even when the pieces fail to work together."]
+  ],
+  "getting-started-with-grok-build": [
+    ["Which mode should you start with to understand an unfamiliar project?", ["Ask", "Debug", "Edit every file immediately"], 0, "Ask is useful for questions, code exploration and explanations."],
+    ["Which task description makes success easiest to verify?", ["Make this better", "Fix rounding in the pricing module only and pass the supplied tests", "Make the project more professional"], 1, "A clear goal, scope, context and acceptance criteria let you judge whether the work is complete."],
+    ["The agent is making changes outside the agreed scope. What should you do?", ["Wait until it finishes everything", "Add unrelated context", "Pause, review the changes, clarify limits and restore a checkpoint if needed"], 2, "Correcting course early limits extra work. Check the actual files after a rollback."],
+    ["Which mode lets you review a plan before a change that spans modules?", ["Plan", "Request a one-line answer in Ask", "Deploy first and plan later"], 0, "Plan helps identify dependencies, scope and verification steps before editing."],
+    ["A bug appears only for certain inputs. What helps Debug most?", ["Omit steps to reproduce it", "Provide reproduction steps, logs and the expected result", "Keep asking for a complete rewrite"], 1, "Runtime evidence helps test hypotheses and identify the cause."]
+  ],
+  "grok-bot-for-marketing": [
+    ["Who should handle a quick rewrite of a line of copy?", ["A new project team", "Your main bot or Chief of Staff", "The person approving ad spend"], 1, "Your main bot handles quick requests. Ongoing work with its own sources suits a dedicated bot."],
+    ["What should you check first in a competitive analysis from a research bot?", ["The color palette", "The number of pages", "Whether you can trace conclusions to screenshots and primary sources"], 2, "Verify differences in positioning and the evidence before handing the work to a bot writing launch copy."],
+    ["How can two production assistants use the same positioning?", ["Share the approved brief and define each deliverable", "Ask each to guess the objective", "Share only the final budget"], 0, "A single approved brief keeps messaging consistent across channels."],
+    ["Which campaign actions most need human approval?", ["Counting words in a draft", "Publishing a page and spending money on ads", "Sorting drafts by date"], 1, "Public releases and spending require clear authorization."],
+    ["Every Monday you review last week's results. How should you set this up?", ["Recreate every bot", "Let the bot adjust the budget automatically", "Verify a sample report, schedule a routine and keep decisions with a person"], 2, "Confirm sources and metric definitions before automating the weekly report."]
+  ],
+  "introduction-to-grok-bot": [
+    ["Which task best suits a dedicated bot?", ["Preparing a weekly brief for the same client", "Looking up a word once", "Rewriting a short message"], 0, "Repeated work that needs its own context, sources and memory suits a dedicated bot."],
+    ["How should you ask a bot to gather information and write a summary?", ["Give it only a product name", "Specify the goal, sources, format and where to save it", "Grant access to every app"], 1, "Clear instructions tell the bot when it is done and make the result easier to check."],
+    ["A process worked well the first time. How can you reuse the steps?", ["Delete the process record", "Change the bot's picture", "Save the verified process as a skill"], 2, "A skill captures how to do the work. A routine determines when it runs."],
+    ["A connected bot is ready to email a client. What should you set up?", ["Require approval before sending and check the recipient and content", "Allow all outbound messages by default", "Put the account password in chat"], 0, "Let the bot draft the email and have a person check it before sending."],
+    ["A workflow should start only when a new form arrives. Which trigger should you use?", ["Run every minute", "Trigger on a new form submission", "Run once daily at a fixed time"], 1, "An event trigger starts work when the data arrives and avoids unnecessary checks."]
+  ]
+}

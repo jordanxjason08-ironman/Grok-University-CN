@@ -1,0 +1,687 @@
+{
+  "01": {
+    "assets": {
+      "zh.mp4": {
+        "path": "02-中文视频/01 AI 基础 · 认识 AI 模型.mp4",
+        "bytes": 275486298,
+        "sha256": "eb37f3d265b9cbd0564aca9c03e17cf9fc4d3d26a6bfeaf7059eef4ccfbe8cd4"
+      },
+      "en.mp4": {
+        "path": "01-原片/01 AI 基础 · 认识 AI 模型.mp4",
+        "bytes": 270521541,
+        "sha256": "4759ef709d819f91df0a7858589f99dcd33c86c5db16403b15969987bc7269f7"
+      },
+      "en.vtt": {
+        "path": "03-字幕与对照/01 AI 基础 · 认识 AI 模型/01 AI 基础 · 认识 AI 模型.en.srt",
+        "bytes": 10594,
+        "sha256": "72a5a142efea6d1a64256475287ef275843dbdafb012d5c4c695f6a228745f89"
+      },
+      "zh.vtt": {
+        "path": "03-字幕与对照/01 AI 基础 · 认识 AI 模型/01 AI 基础 · 认识 AI 模型.zh-CN.srt",
+        "bytes": 11654,
+        "sha256": "1dba94884a47d93695ce98042796a30b1cb72bfa0112096158164751ef9f7f82"
+      }
+    }
+  },
+  "02": {
+    "assets": {
+      "zh.mp4": {
+        "path": "02-中文视频/02 AI 基础 · 识别模型幻觉.mp4",
+        "bytes": 140362586,
+        "sha256": "df0184f0ec11af73aba85e3b51b69673af7c4b136fcebd20e56dc90b247e3723"
+      },
+      "en.mp4": {
+        "path": "01-原片/02 AI 基础 · 识别模型幻觉.mp4",
+        "bytes": 135124576,
+        "sha256": "8fb3c2e888f6a874934649dabcf8520b637ad9a2e209d740de5d8beaac27bb60"
+      },
+      "en.vtt": {
+        "path": "03-字幕与对照/02 AI 基础 · 识别模型幻觉/02 AI 基础 · 识别模型幻觉.en.srt",
+        "bytes": 11324,
+        "sha256": "91ab4752a32a934ef55fbf8cc309df130a949a2cfb370031c5c78424563e6c16"
+      },
+      "zh.vtt": {
+        "path": "03-字幕与对照/02 AI 基础 · 识别模型幻觉/02 AI 基础 · 识别模型幻觉.zh-CN.srt",
+        "bytes": 12483,
+        "sha256": "bb1738653c63acf5901c87eb793a8d2f4e762f259a7a2ddea181f3fc0f9dfbe3"
+      }
+    }
+  },
+  "03": {
+    "assets": {
+      "zh.mp4": {
+        "path": "02-中文视频/03 AI 基础 · 如何计算用量.mp4",
+        "bytes": 139294775,
+        "sha256": "fc1d6ed00b98423048f2d11587fd1ed350b144a3e7402e88463896b7f4c0487d"
+      },
+      "en.mp4": {
+        "path": "01-原片/03 AI 基础 · 如何计算用量.mp4",
+        "bytes": 136497152,
+        "sha256": "6cfc95357cd329782565bbb613adc435526a3fcc08317b544cc32224d0ab1643"
+      },
+      "en.vtt": {
+        "path": "03-字幕与对照/03 AI 基础 · 如何计算用量/03 AI 基础 · 如何计算用量.en.srt",
+        "bytes": 5648,
+        "sha256": "88de3d2c562024ff8d27bddbf784a7e036c167d8efc5d279973daa2c1bc11e4f"
+      },
+      "zh.vtt": {
+        "path": "03-字幕与对照/03 AI 基础 · 如何计算用量/03 AI 基础 · 如何计算用量.zh-CN.srt",
+        "bytes": 6346,
+        "sha256": "b99900772e3f3c57836e69a9498b8656e05e8c7a54cdea6fa8813f2052556392"
+      }
+    }
+  },
+  "04": {
+    "assets": {
+      "zh.mp4": {
+        "path": "02-中文视频/04 AI 基础 · 模型能看到哪些信息.mp4",
+        "bytes": 218040576,
+        "sha256": "0816e1fb4734684bebf17a213d9e492f7c14ff7e83a352b9557cdd23fedb463e"
+      },
+      "en.mp4": {
+        "path": "01-原片/04 AI 基础 · 模型能看到哪些信息.mp4",
+        "bytes": 213867602,
+        "sha256": "03f5278485f007aaa4a5df966021caa3b93151b275e6affa8c1b5f015e5ff0d6"
+      },
+      "en.vtt": {
+        "path": "03-字幕与对照/04 AI 基础 · 模型能看到哪些信息/04 AI 基础 · 模型能看到哪些信息.en.srt",
+        "bytes": 9257,
+        "sha256": "a506e1d87322636e3a4644b741145802443d79d9973f965e3852fc6ab2d5ae78"
+      },
+      "zh.vtt": {
+        "path": "03-字幕与对照/04 AI 基础 · 模型能看到哪些信息/04 AI 基础 · 模型能看到哪些信息.zh-CN.srt",
+        "bytes": 9417,
+        "sha256": "b28577701ec398df5d725cce33c36606ae4992dddc0ee3804ac6a1bc5fce4f76"
+      }
+    }
+  },
+  "05": {
+    "assets": {
+      "zh.mp4": {
+        "path": "02-中文视频/05 AI 基础 · 让模型采取行动.mp4",
+        "bytes": 222761808,
+        "sha256": "a631888087260d4f9f3e23f1c07840eae7e1100fa6c1049675aa112784a3b662"
+      },
+      "en.mp4": {
+        "path": "01-原片/05 AI 基础 · 让模型采取行动.mp4",
+        "bytes": 218201935,
+        "sha256": "75d421c0f2fbd5a9b920606f56cee681485059e6527600b8ac87932d475583ee"
+      },
+      "en.vtt": {
+        "path": "03-字幕与对照/05 AI 基础 · 让模型采取行动/05 AI 基础 · 让模型采取行动.en.srt",
+        "bytes": 9467,
+        "sha256": "5ed0fa2fa4ea9b8062022ae02332f3ceb0c94de103458e7c21a200598afa6544"
+      },
+      "zh.vtt": {
+        "path": "03-字幕与对照/05 AI 基础 · 让模型采取行动/05 AI 基础 · 让模型采取行动.zh-CN.srt",
+        "bytes": 10266,
+        "sha256": "2af8e3719aa4a6591ce5b5565931b166a14c963cd4e3f5a26dd5aba4af7d9ae1"
+      }
+    }
+  },
+  "06": {
+    "assets": {
+      "zh.mp4": {
+        "path": "02-中文视频/06 AI 基础 · 循环使用工具.mp4",
+        "bytes": 185064238,
+        "sha256": "452d220b9652938b4e2aa3447d08e798d3dfe3327f52ca86173f33d394f1e1aa"
+      },
+      "en.mp4": {
+        "path": "01-原片/06 AI 基础 · 循环使用工具.mp4",
+        "bytes": 181087349,
+        "sha256": "53df38d0ea6c35d611fcfec261082361984337e43c8591738e23a446d03dc474"
+      },
+      "en.vtt": {
+        "path": "03-字幕与对照/06 AI 基础 · 循环使用工具/06 AI 基础 · 循环使用工具.en.srt",
+        "bytes": 8528,
+        "sha256": "7c3945afa5260dbab04cd5d746ccd1c66336e44688dcf1333ee468ef469bb13a"
+      },
+      "zh.vtt": {
+        "path": "03-字幕与对照/06 AI 基础 · 循环使用工具/06 AI 基础 · 循环使用工具.zh-CN.srt",
+        "bytes": 9244,
+        "sha256": "6b89a73d553e0d388b69a9e0b6cfb6a05da8b56e8995506a7bed04b043819497"
+      }
+    }
+  },
+  "07": {
+    "assets": {
+      "zh.mp4": {
+        "path": "02-中文视频/07 编程智能体 · 与智能体协作.mp4",
+        "bytes": 75968357,
+        "sha256": "cb1d57e8a8a8921b56aca00bee0fea86f33cbdde22f9b8476aad27dc464ff633"
+      },
+      "en.mp4": {
+        "path": "01-原片/07 编程智能体 · 与智能体协作.mp4",
+        "bytes": 73399249,
+        "sha256": "8b4e77d459a92dd502fb206ed70249b56df1e201a755b946a9313764d9f179ad"
+      },
+      "en.vtt": {
+        "path": "03-字幕与对照/07 编程智能体 · 与智能体协作/07 编程智能体 · 与智能体协作.en.srt",
+        "bytes": 6088,
+        "sha256": "994647be62601ba578cd3c8725d33462015ce4ff9e10b647bf9ce3c37c6d63ab"
+      },
+      "zh.vtt": {
+        "path": "03-字幕与对照/07 编程智能体 · 与智能体协作/07 编程智能体 · 与智能体协作.zh-CN.srt",
+        "bytes": 5576,
+        "sha256": "0c21a3ba7ce4bedffc1e45fa8106e449145abf8b0622ac6c265689d0d2aabbb4"
+      }
+    }
+  },
+  "08": {
+    "assets": {
+      "zh.mp4": {
+        "path": "02-中文视频/08 编程智能体 · 理解你的代码库.mp4",
+        "bytes": 103461810,
+        "sha256": "01a6769455490c156362fa9ea8332fe7a35c6ac3f32d926c9a1fc994ee5c048f"
+      },
+      "en.mp4": {
+        "path": "01-原片/08 编程智能体 · 理解你的代码库.mp4",
+        "bytes": 100116738,
+        "sha256": "c070b3e33a3785234b80321a83e0937e55a8067ef0e5885bc18888db495acc89"
+      },
+      "en.vtt": {
+        "path": "03-字幕与对照/08 编程智能体 · 理解你的代码库/08 编程智能体 · 理解你的代码库.en.srt",
+        "bytes": 8274,
+        "sha256": "feaf6358d4b73298d49aa7c272a2ae090ce3d53d24c4fe1a0e6c55fc1ab7b235"
+      },
+      "zh.vtt": {
+        "path": "03-字幕与对照/08 编程智能体 · 理解你的代码库/08 编程智能体 · 理解你的代码库.zh-CN.srt",
+        "bytes": 7675,
+        "sha256": "545908a39fd9e6e4f073edf949a96e93269ab5384e5a3a1545cf469d9dcc3372"
+      }
+    }
+  },
+  "09": {
+    "assets": {
+      "zh.mp4": {
+        "path": "02-中文视频/09 编程智能体 · 理解你的代码库（内嵌演示）.mp4",
+        "bytes": 632409,
+        "sha256": "24f3cce1b9b153d7140428e02161a4bb1581ec3216f82864866100b3c4568370"
+      },
+      "en.vtt": {
+        "path": "03-字幕与对照/09 编程智能体 · 理解你的代码库（内嵌演示）/09 编程智能体 · 理解你的代码库（内嵌演示）.en.srt",
+        "bytes": 230,
+        "sha256": "de2229f5f386f344d75362d2cf38f319352a78b1f98f54a4aeae3483cf46c2fb"
+      },
+      "zh.vtt": {
+        "path": "03-字幕与对照/09 编程智能体 · 理解你的代码库（内嵌演示）/09 编程智能体 · 理解你的代码库（内嵌演示）.zh-CN.srt",
+        "bytes": 210,
+        "sha256": "7d4efa23e26bb9cf09458718f016d7ad61b6023a7a9661b8c970b5199e80922b"
+      }
+    }
+  },
+  "10": {
+    "assets": {
+      "zh.mp4": {
+        "path": "02-中文视频/10 编程智能体 · 开发功能.mp4",
+        "bytes": 128260790,
+        "sha256": "d68472bb46c7503b70710415d2180c71f198739bbb9966173910ec695fd94577"
+      },
+      "en.mp4": {
+        "path": "01-原片/10 编程智能体 · 开发功能.mp4",
+        "bytes": 122815243,
+        "sha256": "e5b8e3386bb7f72ebe3b1ed69dadc74a63962c82693ece7a51c79c6ce9cbef14"
+      },
+      "en.vtt": {
+        "path": "03-字幕与对照/10 编程智能体 · 开发功能/10 编程智能体 · 开发功能.en.srt",
+        "bytes": 12012,
+        "sha256": "c33e6663594f7c8889591b9c9c8b92b4ff8e9dd47819e1ef32343afde7074f17"
+      },
+      "zh.vtt": {
+        "path": "03-字幕与对照/10 编程智能体 · 开发功能/10 编程智能体 · 开发功能.zh-CN.srt",
+        "bytes": 12843,
+        "sha256": "83bb40662e8a96fc5b27f2e31bcc889baf5006005649dbca8b8c0484c1cec63e"
+      }
+    }
+  },
+  "11": {
+    "assets": {
+      "zh.mp4": {
+        "path": "02-中文视频/11 编程智能体 · 定位并修复问题.mp4",
+        "bytes": 103416421,
+        "sha256": "6d098402f8ed6b824362c601858af7d9baa4ea849696e82e82ccea5ef9921b04"
+      },
+      "en.mp4": {
+        "path": "01-原片/11 编程智能体 · 定位并修复问题.mp4",
+        "bytes": 99498299,
+        "sha256": "75a1866b42500e7bee837cb7fdc59eda50b76939fa2a72a31beb6d0d5f5adbcb"
+      },
+      "en.vtt": {
+        "path": "03-字幕与对照/11 编程智能体 · 定位并修复问题/11 编程智能体 · 定位并修复问题.en.srt",
+        "bytes": 8960,
+        "sha256": "496a9f527f16f23aff747c13b469b9970f4759336c180c6878a1cbf45ebcb133"
+      },
+      "zh.vtt": {
+        "path": "03-字幕与对照/11 编程智能体 · 定位并修复问题/11 编程智能体 · 定位并修复问题.zh-CN.srt",
+        "bytes": 8995,
+        "sha256": "772cb22172234bab43171459961170e2497f04f54b589cd2b4c3a1c3b6829225"
+      }
+    }
+  },
+  "12": {
+    "assets": {
+      "zh.mp4": {
+        "path": "02-中文视频/12 编程智能体 · 审查与测试代码.mp4",
+        "bytes": 138610148,
+        "sha256": "3421c4b9a1b55b1fd1f83d84a854e0124aa5fc17090f75a5e81dca55eed91f12"
+      },
+      "en.mp4": {
+        "path": "01-原片/12 编程智能体 · 审查与测试代码.mp4",
+        "bytes": 133020885,
+        "sha256": "80b88a5fdd9e7762fee29f64a01a5f134f8ab88a02ac7319563f20292e937675"
+      },
+      "en.vtt": {
+        "path": "03-字幕与对照/12 编程智能体 · 审查与测试代码/12 编程智能体 · 审查与测试代码.en.srt",
+        "bytes": 12538,
+        "sha256": "a43f535d24872f7d9a9cf39208a5c0a781a9fe1172e04a2c49501091d243f28d"
+      },
+      "zh.vtt": {
+        "path": "03-字幕与对照/12 编程智能体 · 审查与测试代码/12 编程智能体 · 审查与测试代码.zh-CN.srt",
+        "bytes": 13135,
+        "sha256": "ee65f677268ba7baafc2d4f95cd89cb7a441e8d90a273672f0df1fa4de8ddb97"
+      }
+    }
+  },
+  "13": {
+    "assets": {
+      "zh.mp4": {
+        "path": "02-中文视频/13 编程智能体 · 审查与测试代码（内嵌演示）.mp4",
+        "bytes": 1227558,
+        "sha256": "2e64ac369b50ed2baa7e86bae0f13c9d49ac927bc10dcd69dfc625970b0c39ea"
+      },
+      "en.vtt": {
+        "path": "03-字幕与对照/13 编程智能体 · 审查与测试代码（内嵌演示）/13 编程智能体 · 审查与测试代码（内嵌演示）.en.srt",
+        "bytes": 170,
+        "sha256": "2c940a65b50be52d702796c7136d42bc4dd14ba3b9c1d8d4d14b92a5cf5af0f2"
+      },
+      "zh.vtt": {
+        "path": "03-字幕与对照/13 编程智能体 · 审查与测试代码（内嵌演示）/13 编程智能体 · 审查与测试代码（内嵌演示）.zh-CN.srt",
+        "bytes": 189,
+        "sha256": "32805a318f5888017f874c767aaebf084fa33126780f60be7740b1005cde5098"
+      }
+    }
+  },
+  "14": {
+    "assets": {
+      "zh.mp4": {
+        "path": "02-中文视频/14 编程智能体 · 定制智能体.mp4",
+        "bytes": 80495556,
+        "sha256": "d0f8fc6fd2390b9733dcc64ebfeae2871635fd0d63237e629a782b7e4918ed45"
+      },
+      "en.mp4": {
+        "path": "01-原片/14 编程智能体 · 定制智能体.mp4",
+        "bytes": 77768603,
+        "sha256": "8f9796287a18277543a867584f83892997c3da09566f45489cf6161f8a9b5d3d"
+      },
+      "en.vtt": {
+        "path": "03-字幕与对照/14 编程智能体 · 定制智能体/14 编程智能体 · 定制智能体.en.srt",
+        "bytes": 5968,
+        "sha256": "7e46b84b6a0e5868a22d2223346137e808d17c3db556da4f30d6beaeb4322461"
+      },
+      "zh.vtt": {
+        "path": "03-字幕与对照/14 编程智能体 · 定制智能体/14 编程智能体 · 定制智能体.zh-CN.srt",
+        "bytes": 6166,
+        "sha256": "7ed92b34fe8bb8e5278604e3901f6b6871a1f7707c2955db5f04c0ded855b143"
+      }
+    }
+  },
+  "15": {
+    "assets": {
+      "zh.mp4": {
+        "path": "02-中文视频/15 编程智能体 · 综合实践.mp4",
+        "bytes": 81721194,
+        "sha256": "11e5a7540e211a749afbca42884f3ad5a8df516293b83f533765068d1e67ad3e"
+      },
+      "en.mp4": {
+        "path": "01-原片/15 编程智能体 · 综合实践.mp4",
+        "bytes": 79050567,
+        "sha256": "daa13d2ef39b3e975c545668c26c2bb743b50e00830389258f80d5f612a56a3b"
+      },
+      "en.vtt": {
+        "path": "03-字幕与对照/15 编程智能体 · 综合实践/15 编程智能体 · 综合实践.en.srt",
+        "bytes": 6063,
+        "sha256": "675468571a7dbf06c6c400880de236e86d99c63fd207e5dfd5cf34b1295ca3aa"
+      },
+      "zh.vtt": {
+        "path": "03-字幕与对照/15 编程智能体 · 综合实践/15 编程智能体 · 综合实践.zh-CN.srt",
+        "bytes": 6051,
+        "sha256": "ea2f8b55a24279763710c4f7ce772976a6d7fff3e969c672ba3e1fda78716c86"
+      }
+    }
+  },
+  "16": {
+    "assets": {
+      "zh.mp4": {
+        "path": "02-中文视频/16 云端智能体与自动化.mp4",
+        "bytes": 239836717,
+        "sha256": "801811276ef764c9116aa18cf19529ea22b341de8d13eb26e4f394e75634c013"
+      },
+      "en.mp4": {
+        "path": "01-原片/16 云端智能体与自动化.mp4",
+        "bytes": 201510943,
+        "sha256": "e4bd37ab88ea6262888fb5ae9b20a72a0c023be3ef519fd1e0f509d5a906f3d7"
+      },
+      "en.vtt": {
+        "path": "03-字幕与对照/16 云端智能体与自动化/16 云端智能体与自动化.en.srt",
+        "bytes": 70529,
+        "sha256": "0bcc512958b9426e71ffb0824465cceaeca82bbcca377ff8b37277935317e797"
+      },
+      "zh.vtt": {
+        "path": "03-字幕与对照/16 云端智能体与自动化/16 云端智能体与自动化.zh-CN.srt",
+        "bytes": 88060,
+        "sha256": "1166a51bb75e676a9c9c405c8dc8e0c7cb093a731b6b50a15fccc929119e89dc"
+      }
+    }
+  },
+  "17": {
+    "assets": {
+      "zh.mp4": {
+        "path": "02-中文视频/17 Grok Bot 管理员课程.mp4",
+        "bytes": 128075527,
+        "sha256": "9552c057bdaf8e6087228c2e08486b43258e1cfc26b67bbddce36ed4a3cdee9b"
+      },
+      "en.mp4": {
+        "path": "01-原片/17 Grok Bot 管理员课程.mp4",
+        "bytes": 106447576,
+        "sha256": "32f02bd1e57ff4a655f3f46ec7b8135a6c187000a5ad71e5cb9fcac4a8dad38e"
+      },
+      "en.vtt": {
+        "path": "03-字幕与对照/17 Grok Bot 管理员课程/17 Grok Bot 管理员课程.en.srt",
+        "bytes": 45814,
+        "sha256": "9ade2c9c82c54d9c631404e53e60a8f2942cbcc5009ca0c195ee21e347d0b131"
+      },
+      "zh.vtt": {
+        "path": "03-字幕与对照/17 Grok Bot 管理员课程/17 Grok Bot 管理员课程.zh-CN.srt",
+        "bytes": 50397,
+        "sha256": "1a87e8c68256457027f22ae94a9dfcb3135be69ad3a4b087be65154181659097"
+      }
+    }
+  },
+  "18": {
+    "assets": {
+      "zh.mp4": {
+        "path": "02-中文视频/18 Grok Bot 金融服务课程.mp4",
+        "bytes": 438404452,
+        "sha256": "2565362796adf76d90c1477029b2e50b13e4ac71d0dc6fac396cbcb138e48df8"
+      },
+      "en.mp4": {
+        "path": "01-原片/18 Grok Bot 金融服务课程.mp4",
+        "bytes": 394058867,
+        "sha256": "53a45127c7bab6daa8d8241fa44e160d2cc9762fd4dee3bc1d2cd198dbc6282f"
+      },
+      "en.vtt": {
+        "path": "03-字幕与对照/18 Grok Bot 金融服务课程/18 Grok Bot 金融服务课程.en.srt",
+        "bytes": 111723,
+        "sha256": "d6fd2c7911a6ca4fc13b4b947cc5edd80dab2cdf03b1345c634167e1e3e749be"
+      },
+      "zh.vtt": {
+        "path": "03-字幕与对照/18 Grok Bot 金融服务课程/18 Grok Bot 金融服务课程.zh-CN.srt",
+        "bytes": 102961,
+        "sha256": "3b0639f6f5b51521dc4d15dedafca84d40a53ac9f55843a3232eaff75af9129e"
+      }
+    }
+  },
+  "19": {
+    "assets": {
+      "zh.mp4": {
+        "path": "02-中文视频/19 认识 Grok Bot：你的 AI 智能体团队.mp4",
+        "bytes": 260613070,
+        "sha256": "1e89a982bcd2af10f7499934c2a8d7d555ed149d9f38b5e9eaff2a07e622aa2b"
+      },
+      "en.mp4": {
+        "path": "01-原片/19 认识 Grok Bot：你的 AI 智能体团队.mp4",
+        "bytes": 212006000,
+        "sha256": "0891b3dee7fa1e79cfad51d82da9cc9b89f159bdde48e3386f25887cb5eb7852"
+      },
+      "zh-hd.mp4": {
+        "path": "06-高清版/02-中文视频/19 认识 Grok Bot：你的 AI 智能体团队.mp4",
+        "bytes": 207629492,
+        "sha256": "5d551f0d1286cddbbd7148791eda36f3bf8f17b56b7dc38812322e972974a0ac"
+      },
+      "en-hd.mp4": {
+        "path": "06-高清版/01-原片/19 认识 Grok Bot：你的 AI 智能体团队.mp4",
+        "bytes": 159027156,
+        "sha256": "179eaae6645b190b7e80ca98ef02a46c6ba9a87a681ff58e2525c85c3812f81d"
+      },
+      "en.vtt": {
+        "path": "03-字幕与对照/19 认识 Grok Bot：你的 AI 智能体团队/19 认识 Grok Bot：你的 AI 智能体团队.en.srt",
+        "bytes": 117604,
+        "sha256": "3aac1705b0df808dd7653e7f23ddcd6c09a742d716b9cd1057b40590aec285e9"
+      },
+      "zh.vtt": {
+        "path": "03-字幕与对照/19 认识 Grok Bot：你的 AI 智能体团队/19 认识 Grok Bot：你的 AI 智能体团队.zh-CN.srt",
+        "bytes": 115714,
+        "sha256": "55dfea229d0e8aad724b33d49f89750dd06fd809e97779c353f07b1f7d65660c"
+      }
+    }
+  },
+  "20": {
+    "assets": {
+      "zh.mp4": {
+        "path": "02-中文视频/20 模型选择与 Token 效率.mp4",
+        "bytes": 195231781,
+        "sha256": "68f5734b925c3b68a3cb124b411457ee0ee3cb2cba06730183128f1be26e7d66"
+      },
+      "en.mp4": {
+        "path": "01-原片/20 模型选择与 Token 效率.mp4",
+        "bytes": 153539234,
+        "sha256": "14c2141473c2c0aa6152a7ed3191132363f8ebfcf0a86c83662b6f3ff8f199ae"
+      },
+      "en.vtt": {
+        "path": "03-字幕与对照/20 模型选择与 Token 效率/20 模型选择与 Token 效率.en.srt",
+        "bytes": 85706,
+        "sha256": "0d189d3c69035b7653837b7350c1c4c212bc6f66ca3b515312acaf32542025a1"
+      },
+      "zh.vtt": {
+        "path": "03-字幕与对照/20 模型选择与 Token 效率/20 模型选择与 Token 效率.zh-CN.srt",
+        "bytes": 95651,
+        "sha256": "498d9e77515a17d32a5bb68d5455761dfc6b2c9ad72b583057c855e1b8516ac0"
+      }
+    }
+  },
+  "21": {
+    "assets": {
+      "zh.mp4": {
+        "path": "02-中文视频/21 规则、技能与 MCP.mp4",
+        "bytes": 90298652,
+        "sha256": "7a449b3a6938ca84b3e0aa6501becb61f6f80c78cfcd06270c9722cebf394a6d"
+      },
+      "en.mp4": {
+        "path": "01-原片/21 规则、技能与 MCP.mp4",
+        "bytes": 71597395,
+        "sha256": "5f0adbf85daf6b3f8a4dddd0b93c954ee13915d381efb854710a710818b51701"
+      },
+      "en.vtt": {
+        "path": "03-字幕与对照/21 规则、技能与 MCP/21 规则、技能与 MCP.en.srt",
+        "bytes": 44213,
+        "sha256": "e71bba75a9006c59786d9423501181065095c9cac88500ce0704732149933ab9"
+      },
+      "zh.vtt": {
+        "path": "03-字幕与对照/21 规则、技能与 MCP/21 规则、技能与 MCP.zh-CN.srt",
+        "bytes": 42053,
+        "sha256": "23024559d41b82795bd5fc7377d0b6c2617ded036db85230c0184e5bb181e97f"
+      }
+    }
+  },
+  "21B": {
+    "assets": {
+      "zh.mp4": {
+        "path": "05-补充回放/02-中文视频/21B 规则、技能与 MCP（含完整问答）.mp4",
+        "bytes": 148797925,
+        "sha256": "00c8338c1138bdefd9df6ed1a215bf6993a7c27b08a9293852ee706bd40316d9"
+      },
+      "en.mp4": {
+        "path": "05-补充回放/01-原片/21B 规则、技能与 MCP（含完整问答）.mp4",
+        "bytes": 110992277,
+        "sha256": "fdb84f85339751f5b69c59588a614e1d52874a797f8703f952edd0bac6ae4eab"
+      },
+      "en.vtt": {
+        "path": "05-补充回放/03-字幕与对照/21B 规则、技能与 MCP（含完整问答）/21B 规则、技能与 MCP（含完整问答）.en.srt",
+        "bytes": 88402,
+        "sha256": "e6768fc13141e0f6d29b7995bdcd3dbb6162af6931ce072e917c627bb886c813"
+      },
+      "zh.vtt": {
+        "path": "05-补充回放/03-字幕与对照/21B 规则、技能与 MCP（含完整问答）/21B 规则、技能与 MCP（含完整问答）.zh-CN.srt",
+        "bytes": 85123,
+        "sha256": "9cb685762f20123cc4669263d3db9aad127465dc4ebfee7a96eafd63b70b9604"
+      }
+    }
+  },
+  "22": {
+    "assets": {
+      "zh.mp4": {
+        "path": "02-中文视频/22 用 Grok Bot 与 Cursor 规模化交付代码.mp4",
+        "bytes": 408847178,
+        "sha256": "d5782313fd7e476db6677c54afca1df6ff23da827dab7e33455cd916c9a20a62"
+      },
+      "en.mp4": {
+        "path": "01-原片/22 用 Grok Bot 与 Cursor 规模化交付代码.mp4",
+        "bytes": 368496512,
+        "sha256": "34da1fd593653b0961aca000671fc1861a932fcfcb635b88ddc333141dbc0e30"
+      },
+      "en.vtt": {
+        "path": "03-字幕与对照/22 用 Grok Bot 与 Cursor 规模化交付代码/22 用 Grok Bot 与 Cursor 规模化交付代码.en.srt",
+        "bytes": 89269,
+        "sha256": "80a03e187e5a0906c934a73869f3583b176fc7167e4928987e3578b96466a4db"
+      },
+      "zh.vtt": {
+        "path": "03-字幕与对照/22 用 Grok Bot 与 Cursor 规模化交付代码/22 用 Grok Bot 与 Cursor 规模化交付代码.zh-CN.srt",
+        "bytes": 93824,
+        "sha256": "8f163c80ece319b47da50904f49b8b69eb6454ac8dc5cb58e7bca461c07781f0"
+      }
+    }
+  },
+  "23": {
+    "assets": {
+      "zh.mp4": {
+        "path": "02-中文视频/23 SpaceXSI 高等教育课程.mp4",
+        "bytes": 256057205,
+        "sha256": "2c8558467cab18db7a3e68a823b053ff4fc88a59a7b070a8ab7a2bd474a6a132"
+      },
+      "en.mp4": {
+        "path": "01-原片/23 SpaceXSI 高等教育课程.mp4",
+        "bytes": 214190035,
+        "sha256": "6103ab7b0ee56eb763a27815e26ea1d33be83e3f829b28558d7a2ea5b931b452"
+      },
+      "zh-hd.mp4": {
+        "path": "06-高清版/02-中文视频/23 SpaceXSI 高等教育课程.mp4",
+        "bytes": 214718813,
+        "sha256": "6879001756575f208d0f8a696a2275111d5c60c7764763d8175bf21569d89b9f"
+      },
+      "en-hd.mp4": {
+        "path": "06-高清版/01-原片/23 SpaceXSI 高等教育课程.mp4",
+        "bytes": 172855725,
+        "sha256": "a00b6c974e64a2202ef21f636bd35a2dabb26b11e11cf7c2417586a9b9dd3ffd"
+      },
+      "en.vtt": {
+        "path": "03-字幕与对照/23 SpaceXSI 高等教育课程/23 SpaceXSI 高等教育课程.en.srt",
+        "bytes": 88487,
+        "sha256": "195f71f7e0a9804c3f61096330b8d9d1e935856c08a10b3c601cd14d8de12ed9"
+      },
+      "zh.vtt": {
+        "path": "03-字幕与对照/23 SpaceXSI 高等教育课程/23 SpaceXSI 高等教育课程.zh-CN.srt",
+        "bytes": 96561,
+        "sha256": "1c506ec449ed9a81c86ce51843e82afadbaccddc7a783ba268be19f949447012"
+      }
+    }
+  },
+  "24": {
+    "assets": {
+      "zh.mp4": {
+        "path": "02-中文视频/24 Grok Bot 客户支持课程.mp4",
+        "bytes": 107416868,
+        "sha256": "d4eb0c2adfc1eb213426f92fc9ff31898d09e182e45835abad36f7a2ca06a3c8"
+      },
+      "en.mp4": {
+        "path": "01-原片/24 Grok Bot 客户支持课程.mp4",
+        "bytes": 87943936,
+        "sha256": "a4b7cc03096a8a488b3e695439abeecb1cc0168c3db3fcc3f9ee5cef122b5287"
+      },
+      "en.vtt": {
+        "path": "03-字幕与对照/24 Grok Bot 客户支持课程/24 Grok Bot 客户支持课程.en.srt",
+        "bytes": 37867,
+        "sha256": "ef2e3861e15b8197c9eba2d936085082a2fb05f8164671a87040c9bd7e5d48e0"
+      },
+      "zh.vtt": {
+        "path": "03-字幕与对照/24 Grok Bot 客户支持课程/24 Grok Bot 客户支持课程.zh-CN.srt",
+        "bytes": 44488,
+        "sha256": "cd6d0bfcdbff002ff405fa210bbefbb00674e5d8e111ae4c9a12542b531b2814"
+      }
+    },
+    "av1": true
+  },
+  "25": {
+    "assets": {
+      "zh.mp4": {
+        "path": "02-中文视频/25 Grok Bot 企业团队课程.mp4",
+        "bytes": 190647854,
+        "sha256": "8c6dd598f831f54012d64d75789673a1490d435a9d17692550cd624552d0d86e"
+      },
+      "en.mp4": {
+        "path": "01-原片/25 Grok Bot 企业团队课程.mp4",
+        "bytes": 150667885,
+        "sha256": "8b4e27b6fbbec62004a732ef937f7ccc55e1fb61a8eaabca639f238dbb63cfea"
+      },
+      "en.vtt": {
+        "path": "03-字幕与对照/25 Grok Bot 企业团队课程/25 Grok Bot 企业团队课程.en.srt",
+        "bytes": 83400,
+        "sha256": "58c6bae7386f9dc649fe830a0b5aeaf052dc18d6e5d2b75caa94dc4ea4c18db4"
+      },
+      "zh.vtt": {
+        "path": "03-字幕与对照/25 Grok Bot 企业团队课程/25 Grok Bot 企业团队课程.zh-CN.srt",
+        "bytes": 92333,
+        "sha256": "cb68446c630912796d5935a11011a4a3b1d87671f91b654a6ebb992374a190da"
+      }
+    }
+  },
+  "26": {
+    "assets": {
+      "zh.mp4": {
+        "path": "02-中文视频/26 Grok Bot 销售与市场拓展课程.mp4",
+        "bytes": 142247988,
+        "sha256": "b3bfa07d9a0f6a33cbd37d1f5343292e6a9791d53996a98464c5623c15a1997c"
+      },
+      "en.mp4": {
+        "path": "01-原片/26 Grok Bot 销售与市场拓展课程.mp4",
+        "bytes": 103747408,
+        "sha256": "c9cc12ee7ae02d2cb6984a016dbfdbf2e3e6aedbbbdac2fddee8316972c4ea15"
+      },
+      "en.vtt": {
+        "path": "03-字幕与对照/26 Grok Bot 销售与市场拓展课程/26 Grok Bot 销售与市场拓展课程.en.srt",
+        "bytes": 77169,
+        "sha256": "b6d939ec41652c7b9184deef4584879cd53a2a363b26a378f54fd5da18905d31"
+      },
+      "zh.vtt": {
+        "path": "03-字幕与对照/26 Grok Bot 销售与市场拓展课程/26 Grok Bot 销售与市场拓展课程.zh-CN.srt",
+        "bytes": 88728,
+        "sha256": "ea651dd08ca8daa909f05d3b65e0e705b9e4afb9d68f4e89051d841d642b910c"
+      }
+    },
+    "av1": true
+  },
+  "27": {
+    "assets": {
+      "zh.mp4": {
+        "path": "02-中文视频/27 Grok Build 管理员课程.mp4",
+        "bytes": 141535927,
+        "sha256": "672aa6f0276da3a5a49c852c8b8e63812773f6fab37e5045cd4c0ced271c8760"
+      },
+      "en.mp4": {
+        "path": "01-原片/27 Grok Build 管理员课程.mp4",
+        "bytes": 103536863,
+        "sha256": "b5f2c092c600dbcccb7d9634e44efc7c490d30ea2d16b72b7afd6c7498e5c244"
+      },
+      "en.vtt": {
+        "path": "03-字幕与对照/27 Grok Build 管理员课程/27 Grok Build 管理员课程.en.srt",
+        "bytes": 68525,
+        "sha256": "5f15b36197b767380443ddd95a1ca79721d976048ed296b5b19c0e15550aab7c"
+      },
+      "zh.vtt": {
+        "path": "03-字幕与对照/27 Grok Build 管理员课程/27 Grok Build 管理员课程.zh-CN.srt",
+        "bytes": 87078,
+        "sha256": "33ff38d173dc23d2f47916a4859dc223265509c080d111d9eb37c0cddf6a895a"
+      }
+    },
+    "av1": true
+  }
+}

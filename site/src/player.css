@@ -1,0 +1,58 @@
+@layer learning {
+  .course-movie { width:100%; font-variant-numeric:tabular-nums; line-height:1.55; }
+  .course-movie[data-clip] { margin:28px 0; }
+  .clip-heading,.movie-toolbar,.movie-versions,.movie-status,.player-select { display:flex; align-items:center; }
+  .clip-heading { gap:8px; font-size:14px; font-weight:600; margin-bottom:10px; }
+  .clip-heading span { font-weight:400; color:var(--muted); }
+  .movie-frame { position:relative; background:#080808; color:white; border-radius:var(--radius); overflow:hidden; }
+  .movie-frame video { display:block; width:100%; max-height:68vh; max-height:68svh; object-fit:contain; }
+  .movie-frame video:focus-visible { outline-color:white; outline-offset:-4px; }
+  .movie-frame video:fullscreen { max-height:none; }
+  .movie-frame video::cue { font:500 min(3.8vh,3vw) var(--font); }
+  .movie-captions { padding:0 10px 3px; min-height:48px; display:grid; place-items:center; font-size:21px; font-weight:500; }
+  .movie-captions span { white-space:nowrap; }
+  .movie-toolbar { gap:6px 22px; flex-wrap:wrap; margin-top:8px; font-size:14px; }
+  .player-select { gap:5px; position:relative; line-height:1.5; }
+  .player-select span,.movie-status,.movie-versions>span,.movie-note,.movie-warning { color:var(--muted); }
+  .player-select select { appearance:none; background:transparent; padding:8px 22px 8px 2px; border:0; min-height:42px;
+    border-radius:4px; field-sizing:content; font-weight:500; font-variant-numeric:tabular-nums; }
+  .player-select svg { position:absolute; pointer-events:none; width:16px; height:16px; right:1px; }
+  .player-select:hover select { text-decoration:underline; text-underline-offset:4px; }
+  .movie-status { margin-inline-start:auto; gap:12px; font-size:13px; }
+  .movie-status:empty { display:none; }
+  .movie-status button { color:var(--text); min-height:40px; }
+  .movie-versions { justify-content:space-between; flex-wrap:wrap; gap:4px 16px; margin:0 0 16px; font-size:14px; }
+  .movie-versions>span,.movie-note,.movie-warning { font-size:13px; line-height:1.7; }
+  .movie-note strong { font-weight:600; color:var(--text); margin-right:12px; }
+  .movie-error { position:absolute; inset:0; background:#111; display:flex; flex-direction:column; gap:14px;
+    align-items:center; justify-content:center; text-align:center; padding:16px; font-size:14px; }
+  .movie-error .button { color:var(--text); }
+  @media(min-width:801px) and (max-height:920px) {
+    .reader-page.watching { padding-top:20px; }
+    .watching .lesson-heading { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:4px 18px; margin-bottom:12px; }
+    .watching .lesson-breadcrumb { grid-column:1/-1; margin:0; }
+    .watching .lesson-position { margin:0; }
+    .watching .position-track { min-width:clamp(44px,10vw,154px); }
+    .watching .reading-tabs { margin-bottom:16px; }
+    .watching .reading-tabs button { padding-block:8px; }
+    .watching video:not(:fullscreen) { max-height:max(320px,calc(100svh - 320px)); }
+  }
+  @media(min-width:801px) and (max-width:1000px) and (max-height:920px) {
+    .watching .lesson-heading h1 { font-size:22px; }
+    .watching .lesson-position { gap:8px; }
+    .watching .position-track { min-width:42px; }
+  }
+  @media(max-width:800px) {
+    .movie-frame { border-radius:8px; }
+    .movie-toolbar { gap:2px 18px; margin-top:4px; }
+    .movie-status { width:100%; margin:0; min-height:32px; }
+    .movie-captions { font-size:clamp(15px,4.3vw,19px); min-height:38px; }
+    .player-select select { min-height:44px; }
+    .movie-versions { gap:0; margin-bottom:12px; }
+    .movie-frame video { max-height:none; }
+  }
+  @media(max-width:390px) {
+    .movie-toolbar { column-gap:12px; font-size:13px; }
+    .player-select { gap:2px; }
+  }
+}

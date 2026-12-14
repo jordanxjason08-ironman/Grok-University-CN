@@ -1,0 +1,1983 @@
+{
+  "main": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "Picture this. You wake up to a brief on today's meetings, with replies already drafted. Every customer request sits in a single sheet, researched, with a reply drafted. A second Bot researches customers, and your Bot brings you the brief. This article shows you how to set that up in 5 steps."
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Step 1: Create your primary Bot and give it a first job"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Your primary Bot is your main contact. It checks in with you on its own and coordinates your other Bots. You set it up once and hand it a real task."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "A chat answers a question and stops. A Bot finishes work in your real tools. Your Bots share a single computer in the cloud, and each has its own screen. So the work keeps going while your laptop is closed."
+          ]
+        ],
+        [
+          "section",
+          {
+            "className": "prac"
+          },
+          [
+            [
+              "h3",
+              {},
+              [
+                "Create your primary Bot"
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                "Create your primary Bot and give it a name. You pick a shape and color for its picture. With no primary Bot yet, Grok Bot shows Introducing your primary Bot. You get a teammate with its own name and face."
+              ]
+            ],
+            [
+              "ol",
+              {},
+              [
+                [
+                  "li",
+                  {},
+                  [
+                    "Open Grok Bot."
+                  ]
+                ],
+                [
+                  "li",
+                  {},
+                  [
+                    "Click ",
+                    [
+                      "strong",
+                      {},
+                      [
+                        "Create primary Bot"
+                      ]
+                    ],
+                    "."
+                  ]
+                ],
+                [
+                  "li",
+                  {},
+                  [
+                    "Enter a name for your Bot."
+                  ]
+                ],
+                [
+                  "li",
+                  {},
+                  [
+                    "Pick a shape and color for its picture."
+                  ]
+                ],
+                [
+                  "li",
+                  {},
+                  [
+                    "Click ",
+                    [
+                      "strong",
+                      {},
+                      [
+                        "Create"
+                      ]
+                    ],
+                    "."
+                  ]
+                ]
+              ]
+            ],
+            [
+              "figure",
+              {
+                "className": "photo"
+              },
+              [
+                [
+                  "img",
+                  {
+                    "src": "/course-images/cddfb05b526bc0ce95f8.png",
+                    "width": 444,
+                    "height": 584,
+                    "labels": [],
+                    "alt": "Create New Bot dialog with the name Grok Bot entered, a grid of picture shapes, a row of colors with blue selected, and Cancel and Create buttons"
+                  },
+                  []
+                ],
+                [
+                  "figcaption",
+                  {},
+                  [
+                    "The Create New Bot dialog, with a name entered."
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "section",
+          {
+            "className": "prac"
+          },
+          [
+            [
+              "h3",
+              {},
+              [
+                "Give your Bot its first job"
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                "Your first message sets your Bot's job and limits. The task comes from your own week. A clear finish line tells your Bot when it's done. You start from a draft, not a blank page."
+              ]
+            ],
+            [
+              "ol",
+              {},
+              [
+                [
+                  "li",
+                  {},
+                  [
+                    "In the chat with your Bot, enter ",
+                    [
+                      "em",
+                      {},
+                      [
+                        "You help me run my week. Ask before you send or post anything."
+                      ]
+                    ],
+                    " ",
+                    [
+                      "em",
+                      {},
+                      [
+                        "Remember this."
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "li",
+                  {},
+                  [
+                    "Enter a first task, such as ",
+                    [
+                      "em",
+                      {},
+                      [
+                        "Outline my weekly team update."
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            [
+              "figure",
+              {
+                "className": "photo"
+              },
+              [
+                [
+                  "img",
+                  {
+                    "src": "/course-images/afe08728b5abcb8857f9.png",
+                    "width": 990,
+                    "height": 705,
+                    "labels": [],
+                    "alt": "Chat with the prompt You help me run my week. Ask before you send or post anything. Remember this., then Outline my weekly team update., and the reply with an outline of highlights, per-project notes, and asks"
+                  },
+                  []
+                ],
+                [
+                  "figcaption",
+                  {},
+                  [
+                    "The chat with your Bot, with the outline of your weekly team update."
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "section",
+          {
+            "className": "prac"
+          },
+          [
+            [
+              "h3",
+              {},
+              [
+                "Make your Bot easy to spot"
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                "A picture and a color make your Bot easy to find. Describe a picture, and your Bot makes it. Or upload your own image. Its color then shows on its messages."
+              ]
+            ],
+            [
+              "ol",
+              {},
+              [
+                [
+                  "li",
+                  {},
+                  [
+                    "Click your Bot's name at the top of the chat to open its details."
+                  ]
+                ],
+                [
+                  "li",
+                  {},
+                  [
+                    "Click its picture to open the picture options."
+                  ]
+                ],
+                [
+                  "li",
+                  {},
+                  [
+                    "Click ",
+                    [
+                      "strong",
+                      {},
+                      [
+                        "Generate"
+                      ]
+                    ],
+                    "."
+                  ]
+                ],
+                [
+                  "li",
+                  {},
+                  [
+                    "Describe the picture, such as ",
+                    [
+                      "em",
+                      {},
+                      [
+                        "a paper airplane over a city"
+                      ]
+                    ],
+                    "."
+                  ]
+                ],
+                [
+                  "li",
+                  {},
+                  [
+                    "Click ",
+                    [
+                      "strong",
+                      {},
+                      [
+                        "Generate"
+                      ]
+                    ],
+                    ", then click ",
+                    [
+                      "strong",
+                      {},
+                      [
+                        "Set avatar"
+                      ]
+                    ],
+                    "."
+                  ]
+                ]
+              ]
+            ],
+            [
+              "figure",
+              {
+                "className": "photo"
+              },
+              [
+                [
+                  "img",
+                  {
+                    "src": "/course-images/74ab512226b4b185cc77.png",
+                    "width": 307,
+                    "height": 295,
+                    "labels": [],
+                    "alt": "Generate tab showing a white paper airplane over a dark city skyline, with Restart and Set avatar buttons"
+                  },
+                  []
+                ],
+                [
+                  "figcaption",
+                  {},
+                  [
+                    "The Generate tab, with a paper airplane over a city."
+                  ]
+                ]
+              ]
+            ],
+            [
+              "figure",
+              {
+                "className": "photo"
+              },
+              [
+                [
+                  "figcaption",
+                  {},
+                  [
+                    "Video placeholder V1: Your Bot generates a paper airplane over a city, then Set avatar puts it on the chat header."
+                  ]
+                ]
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                "Prefer a photo of your own? The Upload tab takes your own image."
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                "To show your Bot's color on its messages:"
+              ]
+            ],
+            [
+              "ol",
+              {},
+              [
+                [
+                  "li",
+                  {},
+                  [
+                    "Open the chat with your Bot."
+                  ]
+                ],
+                [
+                  "li",
+                  {},
+                  [
+                    "Enter ",
+                    [
+                      "em",
+                      {},
+                      [
+                        "Set my accent to Bot color."
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                "The setting also lives in Settings, under Appearance, in the Accent menu."
+              ]
+            ],
+            [
+              "figure",
+              {
+                "className": "photo"
+              },
+              [
+                [
+                  "img",
+                  {
+                    "src": "/course-images/9062bdbcb6019cbfd8af.png",
+                    "width": 510,
+                    "height": 71,
+                    "labels": [],
+                    "alt": "The right end of the message box, with a black send button beside the microphone button"
+                  },
+                  []
+                ],
+                [
+                  "figcaption",
+                  {},
+                  [
+                    "Before: the send button at the right end of the message box is black."
+                  ]
+                ]
+              ]
+            ],
+            [
+              "figure",
+              {
+                "className": "photo"
+              },
+              [
+                [
+                  "img",
+                  {
+                    "src": "/course-images/3310d3a7c5ba4e1e9298.png",
+                    "width": 510,
+                    "height": 71,
+                    "labels": [],
+                    "alt": "The right end of the message box, with the send button now blue beside the microphone button"
+                  },
+                  []
+                ],
+                [
+                  "figcaption",
+                  {},
+                  [
+                    "After: with Bot color on, the send button turns the Bot's blue."
+                  ]
+                ]
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                "Your Bot now has a name, a face, and a first finished task."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Step 2: Connect your apps and get a morning brief"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Connect your work apps first. Your Bot needs them for briefs, drafts, and routines. Then it can read your inbox and calendar and tell you what needs you."
+          ]
+        ],
+        [
+          "section",
+          {
+            "className": "prac"
+          },
+          [
+            [
+              "h3",
+              {},
+              [
+                "Connect your apps"
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                "Connect your email, calendar, Slack, Drive, and Google Sheets. Each connection uses your own account, and you approve it. Your Bot can do only what that account can do. An app connection is more reliable than clicking through a website."
+              ]
+            ],
+            [
+              "ol",
+              {},
+              [
+                [
+                  "li",
+                  {},
+                  [
+                    "Open the chat with your Bot."
+                  ]
+                ],
+                [
+                  "li",
+                  {},
+                  [
+                    "Enter ",
+                    [
+                      "em",
+                      {},
+                      [
+                        "Connect my email, calendar, Slack, Drive, and Google Sheets."
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "li",
+                  {},
+                  [
+                    "On each Connect card, sign in and approve access."
+                  ]
+                ]
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                "You can also connect apps from Connect apps in the sidebar. Never paste passwords or API keys into chat."
+              ]
+            ],
+            [
+              "figure",
+              {
+                "className": "photo"
+              },
+              [
+                [
+                  "img",
+                  {
+                    "src": "/course-images/651347bb088d1a2fd547.png",
+                    "width": 986,
+                    "height": 483,
+                    "labels": [],
+                    "alt": "The prompt Connect my email, calendar, Slack, Drive, and Google Sheets, followed by Connect cards for Slack, Google Calendar, and Gmail"
+                  },
+                  []
+                ],
+                [
+                  "figcaption",
+                  {},
+                  [
+                    "Connect cards in the chat for Slack, Google Calendar, and Gmail."
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "section",
+          {
+            "className": "prac"
+          },
+          [
+            [
+              "h3",
+              {},
+              [
+                "Get a morning brief with drafted replies"
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                "Ask your Bot for a morning brief. It lists today's meetings from your calendar. It flags emails that need you and drafts the replies. Each draft waits for you to review and send. You start the day with a plan."
+              ]
+            ],
+            [
+              "ol",
+              {},
+              [
+                [
+                  "li",
+                  {},
+                  [
+                    "Open the chat with your Bot."
+                  ]
+                ],
+                [
+                  "li",
+                  {},
+                  [
+                    "Enter ",
+                    [
+                      "em",
+                      {},
+                      [
+                        "Brief me on today's meetings. Draft replies to emails that need me."
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "li",
+                  {},
+                  [
+                    "Ask for a change, such as ",
+                    [
+                      "em",
+                      {},
+                      [
+                        "Add who's in each meeting."
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            [
+              "figure",
+              {
+                "className": "photo"
+              },
+              [
+                [
+                  "img",
+                  {
+                    "src": "/course-images/4178abd4a834077462d2.png",
+                    "width": 982,
+                    "height": 996,
+                    "labels": [],
+                    "alt": "A drafted email reply marked 1 of 2 with Discard and Send buttons, a summary of both drafts, and a list of 3 meetings with their attendees. Email addresses are blurred."
+                  },
+                  []
+                ],
+                [
+                  "figcaption",
+                  {},
+                  [
+                    "The morning brief, with today's meetings and 2 drafted replies."
+                  ]
+                ]
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                "Your inbox and calendar now come to you as a single list."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Step 3: Teach your Bot your voice and your rules"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Your Bot keeps 2 kinds of knowledge. Memory holds facts and preferences, such as how you like updates. A skill holds a repeatable way to do a task, like your writing style. Memory belongs to each Bot. Skills are shared by all your Bots."
+          ]
+        ],
+        [
+          "section",
+          {
+            "className": "prac"
+          },
+          [
+            [
+              "h3",
+              {},
+              [
+                "Tell your Bot what to remember"
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                "Tell your Bot a fact or a preference to keep. It uses this memory in every chat. The facts come from you, in plain words. You tell it once instead of every time."
+              ]
+            ],
+            [
+              "ol",
+              {},
+              [
+                [
+                  "li",
+                  {},
+                  [
+                    "Open the chat with your Bot."
+                  ]
+                ],
+                [
+                  "li",
+                  {},
+                  [
+                    "Enter a preference, such as ",
+                    [
+                      "em",
+                      {},
+                      [
+                        "I like updates as short bullets. Remember this."
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "li",
+                  {},
+                  [
+                    "Enter ",
+                    [
+                      "em",
+                      {},
+                      [
+                        "What do you remember about me?"
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "li",
+                  {},
+                  [
+                    "To fix a memory, tell your Bot, such as ",
+                    [
+                      "em",
+                      {},
+                      [
+                        "Use bullets only in briefs."
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            [
+              "figure",
+              {
+                "className": "photo"
+              },
+              [
+                [
+                  "img",
+                  {
+                    "src": "/course-images/ed1802057823b89b9fc8.png",
+                    "width": 994,
+                    "height": 356,
+                    "labels": [],
+                    "alt": "The prompt I like updates as short bullets. Remember this. and the question What do you remember about me?, with the reply listing 3 saved memories, including You like updates as short bullets"
+                  },
+                  []
+                ],
+                [
+                  "figcaption",
+                  {},
+                  [
+                    "The memory list, with ",
+                    [
+                      "em",
+                      {},
+                      [
+                        "I like updates as short bullets"
+                      ]
+                    ],
+                    "."
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "section",
+          {
+            "className": "prac"
+          },
+          [
+            [
+              "h3",
+              {},
+              [
+                "Save your writing style as a skill"
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                "Save a skill called ",
+                [
+                  "em",
+                  {},
+                  [
+                    "my writing style"
+                  ]
+                ],
+                ". Your Bot builds it from your own sent emails and Slack messages. It reads them through your connected Gmail and Slack apps. Then you add a pointer or two on top. Every Bot you have can use the skill."
+              ]
+            ],
+            [
+              "ol",
+              {},
+              [
+                [
+                  "li",
+                  {},
+                  [
+                    "Open the chat with your Bot."
+                  ]
+                ],
+                [
+                  "li",
+                  {},
+                  [
+                    "Enter ",
+                    [
+                      "em",
+                      {},
+                      [
+                        "Read my last 20 sent emails and my Slack messages in [channel]. Describe how I write. Then save it as a skill called my writing style."
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "li",
+                  {},
+                  [
+                    "Add a pointer, such as ",
+                    [
+                      "em",
+                      {},
+                      [
+                        "Add to the skill: short paragraphs in team updates."
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "li",
+                  {},
+                  [
+                    "Enter ",
+                    [
+                      "em",
+                      {},
+                      [
+                        "Always use this skill for emails and Slack messages."
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "li",
+                  {},
+                  [
+                    "Enter ",
+                    [
+                      "em",
+                      {},
+                      [
+                        "Draft my weekly team update."
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            [
+              "figure",
+              {
+                "className": "photo"
+              },
+              [
+                [
+                  "img",
+                  {
+                    "src": "/course-images/68474ed2d5eb5cba57ca.png",
+                    "width": 990,
+                    "height": 516,
+                    "labels": [],
+                    "alt": "The prompt to read 20 sent emails and Slack messages in Updates, and the reply confirming the my writing style skill is saved, with bullets that describe the writing style"
+                  },
+                  []
+                ],
+                [
+                  "figcaption",
+                  {},
+                  [
+                    "Your Bot saves the ",
+                    [
+                      "em",
+                      {},
+                      [
+                        "my writing style"
+                      ]
+                    ],
+                    " skill from your sent messages."
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "section",
+          {
+            "className": "prac"
+          },
+          [
+            [
+              "h3",
+              {},
+              [
+                "Show your Bot a task instead of describing it"
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                "Some tasks are easier to show than to explain. Record a task on your Bot's computer, like checking orders on a customer portal. The portal is a website with no app connection. When you finish, your Bot turns the recording into a skill. You never write the steps out."
+              ]
+            ],
+            [
+              "ol",
+              {},
+              [
+                [
+                  "li",
+                  {},
+                  [
+                    "Open the chat with your Bot."
+                  ]
+                ],
+                [
+                  "li",
+                  {},
+                  [
+                    "Click ",
+                    [
+                      "strong",
+                      {},
+                      [
+                        "+"
+                      ]
+                    ],
+                    " at the left edge of the message box."
+                  ]
+                ],
+                [
+                  "li",
+                  {},
+                  [
+                    "Click ",
+                    [
+                      "strong",
+                      {},
+                      [
+                        "Teach a task"
+                      ]
+                    ],
+                    "."
+                  ]
+                ],
+                [
+                  "li",
+                  {},
+                  [
+                    "Do the task once on your Bot's computer while it records."
+                  ]
+                ],
+                [
+                  "li",
+                  {},
+                  [
+                    "When you finish, review the skill your Bot creates."
+                  ]
+                ],
+                [
+                  "li",
+                  {},
+                  [
+                    "Add rules the recording can't see, such as ",
+                    [
+                      "em",
+                      {},
+                      [
+                        "Ask me before you submit anything."
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            [
+              "figure",
+              {
+                "className": "photo"
+              },
+              [
+                [
+                  "img",
+                  {
+                    "src": "/course-images/94de4fda13d2827e275d.png",
+                    "width": 990,
+                    "height": 126,
+                    "labels": [],
+                    "alt": "The + menu open above the message box, listing Attach files and Teach a task"
+                  },
+                  []
+                ],
+                [
+                  "figcaption",
+                  {},
+                  [
+                    "The + menu by the message box, with Teach a task."
+                  ]
+                ]
+              ]
+            ],
+            [
+              "figure",
+              {
+                "className": "photo"
+              },
+              [
+                [
+                  "figcaption",
+                  {},
+                  [
+                    "Video placeholder V2: Teach a task records you checking orders on a customer portal, then your Bot turns the recording into a skill."
+                  ]
+                ]
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                "Teach a task is hidden in some chats, such as group chats."
+              ]
+            ]
+          ]
+        ],
+        [
+          "section",
+          {
+            "className": "prac"
+          },
+          [
+            [
+              "h3",
+              {},
+              [
+                "Add a rule for public Slack posts"
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                "Have your Bot add a rule that holds public Slack posts for your OK. A Custom rule names an action in plain words. It then says Allow automatically or Ask first. Without a rule, a post you ask for can go out without a card. An Ask first rule always stops a matching action with an approval card."
+              ]
+            ],
+            [
+              "ol",
+              {},
+              [
+                [
+                  "li",
+                  {},
+                  [
+                    "Open the chat with your Bot."
+                  ]
+                ],
+                [
+                  "li",
+                  {},
+                  [
+                    "Enter ",
+                    [
+                      "em",
+                      {},
+                      [
+                        "Add a rule: Always ask me before you post in a public Slack channel."
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "li",
+                  {},
+                  [
+                    "Enter ",
+                    [
+                      "em",
+                      {},
+                      [
+                        "Show my Custom rules."
+                      ]
+                    ],
+                    " Check that the new rule says Ask first."
+                  ]
+                ]
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                "Your rules also live in Settings > General > Custom rules."
+              ]
+            ],
+            [
+              "figure",
+              {
+                "className": "photo"
+              },
+              [
+                [
+                  "img",
+                  {
+                    "src": "/course-images/7129f180bd7006e687ca.png",
+                    "width": 990,
+                    "height": 417,
+                    "labels": [],
+                    "alt": "The prompt Add a rule: Always ask me before you post in a public Slack channel., an Add custom rule card marked Added, and the reply to Show my Custom rules. listing the new Ask first rule"
+                  },
+                  []
+                ],
+                [
+                  "figcaption",
+                  {},
+                  [
+                    "The chat with your Bot, with the new public Slack post rule."
+                  ]
+                ]
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                "Now your drafts sound like you, and nothing goes public without your OK."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Step 4: Let your Bot work while you're away"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "A routine tells your Bot when to run a task. A schedule runs it at set times, like your morning brief. An event runs it the moment an email or Slack message arrives. Event routines work on their own, any time of day. Routines run in the cloud, even while your laptop is closed. Get the task working in chat first. Then name a skill in the prompt, and the routine uses it."
+          ]
+        ],
+        [
+          "section",
+          {
+            "className": "prac"
+          },
+          [
+            [
+              "h3",
+              {},
+              [
+                "Schedule your morning brief"
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                "Schedule your morning brief for every weekday. Your Bot briefs you on each meeting. It also drafts replies to emails that need you. A new schedule waits for its next run time."
+              ]
+            ],
+            [
+              "ol",
+              {},
+              [
+                [
+                  "li",
+                  {},
+                  [
+                    "Open the chat with your Bot."
+                  ]
+                ],
+                [
+                  "li",
+                  {},
+                  [
+                    "Enter ",
+                    [
+                      "em",
+                      {},
+                      [
+                        "Each weekday morning, brief me on meetings. Draft replies to emails that need me in my writing style."
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "li",
+                  {},
+                  [
+                    "Check the schedule your Bot confirms in its reply."
+                  ]
+                ]
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                "Your routines also live on the Details tab of your Bot's details. Check or edit them there anytime."
+              ]
+            ],
+            [
+              "figure",
+              {
+                "className": "photo"
+              },
+              [
+                [
+                  "img",
+                  {
+                    "src": "/course-images/80276bbabfc8c879a016.png",
+                    "width": 990,
+                    "height": 334,
+                    "labels": [],
+                    "alt": "The prompt to brief me each weekday morning and draft replies in my writing style, a Created routine line for Weekday morning brief and reply drafts, and the reply that the brief runs every weekday around 8 AM ET"
+                  },
+                  []
+                ],
+                [
+                  "figcaption",
+                  {},
+                  [
+                    "Your Bot confirming the morning brief routine for every weekday morning."
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "section",
+          {
+            "className": "prac"
+          },
+          [
+            [
+              "h3",
+              {},
+              [
+                "Catch every customer request in a single sheet"
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                "Create routines that act the moment a customer request arrives. Requests come from email or Slack. They come straight from a customer or through a teammate. Each request gets a row in a single sheet, labeled External or Internal. Your Bot also researches the customer and drafts a reply in your writing style. The draft waits for your review, so nothing goes out without you."
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                "Email and Slack each need their own routine. They catch new requests only, not older ones."
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                "Set up the sheet:"
+              ]
+            ],
+            [
+              "ol",
+              {},
+              [
+                [
+                  "li",
+                  {},
+                  [
+                    "Open the chat with your Bot."
+                  ]
+                ],
+                [
+                  "li",
+                  {},
+                  [
+                    "Enter ",
+                    [
+                      "em",
+                      {},
+                      [
+                        "Create a Google Sheet named Customer requests. Add the columns Date, From, Request, Source, and Label."
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                "Set up the email routine:"
+              ]
+            ],
+            [
+              "ol",
+              {},
+              [
+                [
+                  "li",
+                  {},
+                  [
+                    "Open the chat with your Bot."
+                  ]
+                ],
+                [
+                  "li",
+                  {},
+                  [
+                    "Enter ",
+                    [
+                      "em",
+                      {},
+                      [
+                        "When a customer email arrives, add the request to [Customer requests sheet]. Label it External if the sender is outside [your domain], or Internal if not. Research the customer and draft a reply in my writing style. Save it as a draft."
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "li",
+                  {},
+                  [
+                    "Check the trigger your Bot confirms in its reply."
+                  ]
+                ]
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                "Set up the Slack routine:"
+              ]
+            ],
+            [
+              "ol",
+              {},
+              [
+                [
+                  "li",
+                  {},
+                  [
+                    "In Slack, invite the Cursor app to ",
+                    [
+                      "em",
+                      {},
+                      [
+                        "[channel name]"
+                      ]
+                    ],
+                    "."
+                  ]
+                ],
+                [
+                  "li",
+                  {},
+                  [
+                    "Open the chat with your Bot."
+                  ]
+                ],
+                [
+                  "li",
+                  {},
+                  [
+                    "Enter ",
+                    [
+                      "em",
+                      {},
+                      [
+                        "Watch [channel name] for ticket emoji reactions. Add each marked message to [Customer requests sheet]. Label it Internal if a teammate posted it, or External if not. Research the customer and draft a reply in my writing style. Save it for my review."
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "li",
+                  {},
+                  [
+                    "Check the trigger your Bot confirms in its reply."
+                  ]
+                ]
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                "Check or edit both routines anytime on the Details tab of your Bot's details."
+              ]
+            ],
+            [
+              "figure",
+              {
+                "className": "photo"
+              },
+              [
+                [
+                  "img",
+                  {
+                    "src": "/course-images/f63686c9392011a88670.png",
+                    "width": 672,
+                    "height": 130,
+                    "labels": [],
+                    "alt": "Customer requests sheet with the columns Date, From, Request, Source, and Label, and 4 sample rows: 2 External email requests and 2 Internal Slack requests"
+                  },
+                  []
+                ],
+                [
+                  "figcaption",
+                  {},
+                  [
+                    "The Customer requests sheet, with External email and Internal Slack rows."
+                  ]
+                ]
+              ]
+            ],
+            [
+              "figure",
+              {
+                "className": "photo"
+              },
+              [
+                [
+                  "figcaption",
+                  {},
+                  [
+                    "Video placeholder V3: A customer email arrives, and an External row lands in the Customer requests sheet with a drafted reply. Then a ticket emoji on a Slack message adds an Internal row."
+                  ]
+                ]
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                "Keep each trigger narrow, such as a single channel or sender. A busy stream then doesn't wake your Bot for every message. Now each request arrives with research and a draft reply for you."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Step 5: Add a second Bot and hand off work"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Ask your primary Bot to set up a second Bot for customer research. The new Bot researches each customer before your calls. It sends you a brief. Your primary Bot hands off the job and brings the result back. All your Bots share a single computer. So a site login a Bot uses works for the others. Always set up new Bots through your primary Bot."
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Open the chat with your primary Bot."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Enter ",
+                [
+                  "em",
+                  {},
+                  [
+                    "Create a Bot called Customer research. It researches each customer before my calls and sends me a brief."
+                  ]
+                ]
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Review what your primary Bot sets up, and approve any card it shows."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Enter ",
+                [
+                  "em",
+                  {},
+                  [
+                    "Ask Customer research to brief me on [customer name] before my next call."
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "figure",
+          {
+            "className": "photo"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/63344e7df41feebb0b4f.png",
+                "width": 990,
+                "height": 294,
+                "labels": [],
+                "alt": "The prompt Create a Bot called Customer research. It researches each customer before my calls and sends me a brief., and the reply that Customer research is ready"
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "Your primary Bot sets up the Customer research Bot."
+              ]
+            ]
+          ]
+        ],
+        [
+          "figure",
+          {
+            "className": "photo"
+          },
+          [
+            [
+              "p",
+              {
+                "className": "shot-placeholder"
+              },
+              [
+                "Screenshot coming soon"
+              ]
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "Your primary Bot hands the Flylo brief request to Customer research."
+              ]
+            ]
+          ]
+        ],
+        [
+          "figure",
+          {
+            "className": "photo"
+          },
+          [
+            [
+              "p",
+              {
+                "className": "shot-placeholder"
+              },
+              [
+                "Screenshot coming soon"
+              ]
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "Customer research posts the Flylo call brief in its own chat."
+              ]
+            ]
+          ]
+        ],
+        [
+          "figure",
+          {
+            "className": "photo"
+          },
+          [
+            [
+              "figcaption",
+              {},
+              [
+                "Video placeholder V4: Your primary Bot sets up the Customer research Bot and hands it the request, then Customer research posts the brief in its own chat."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Before your next call, a customer brief is waiting for you."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "What your Bot does for you now"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "You started with a name and a picture. Now your Bot does all of this for you:"
+          ]
+        ],
+        [
+          "ul",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Briefs you each weekday morning and drafts your replies."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Remembers your preferences, like short bullets in updates."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Writes drafts and team updates in your voice."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Repeats a task you showed it once."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Asks you before it posts in a public Slack channel."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Logs each customer email and Slack request, labeled External or Internal."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Researches each customer and drafts a reply for your review."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Hands customer research to a second Bot and brings the brief back."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Shares a single computer with your other Bots, so a login works for all."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "That's time back every day, and a teammate that knows how you work."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Try it"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Try it with your own work."
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Create your primary Bot and give it a picture."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Ask it to outline your weekly team update."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Connect your email and calendar."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Ask your Bot for a morning brief with drafted replies."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Save your writing style as a skill."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Set up the customer request routines for email and Slack."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Sources"
+          ]
+        ],
+        [
+          "ul",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                [
+                  "a",
+                  {
+                    "href": "https://docs.grok.com/grok-bot/bots"
+                  },
+                  [
+                    "Create and manage Bots"
+                  ]
+                ]
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "a",
+                  {
+                    "href": "https://docs.grok.com/grok-bot/how-grok-bot-works"
+                  },
+                  [
+                    "How Grok Bot works"
+                  ]
+                ]
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "a",
+                  {
+                    "href": "https://docs.grok.com/grok-bot/computer-and-apps"
+                  },
+                  [
+                    "Use the computer and apps"
+                  ]
+                ]
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "a",
+                  {
+                    "href": "https://docs.grok.com/grok-bot/skills-routines-and-automations"
+                  },
+                  [
+                    "Skills and routines"
+                  ]
+                ]
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "a",
+                  {
+                    "href": "https://docs.grok.com/grok-bot/routine-triggers"
+                  },
+                  [
+                    "Routine triggers"
+                  ]
+                ]
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "a",
+                  {
+                    "href": "https://docs.grok.com/grok-bot/approvals-security-and-privacy"
+                  },
+                  [
+                    "Approvals and privacy"
+                  ]
+                ]
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "a",
+                  {
+                    "href": "https://docs.grok.com/grok-bot/settings-and-notifications"
+                  },
+                  [
+                    "Settings and notifications"
+                  ]
+                ]
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "a",
+                  {
+                    "href": "https://docs.grok.com/grok-bot/initiative"
+                  },
+                  [
+                    "When your Bot takes initiative"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ]
+}

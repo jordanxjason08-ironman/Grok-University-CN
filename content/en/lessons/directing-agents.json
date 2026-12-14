@@ -1,0 +1,6993 @@
+{
+  "choose-the-work-youll-hand-to-your-agents": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "Picture a typical morning with Grok Build. You pick up a card from the backlog, open a new agent, and paste the user story and acceptance criteria into the prompt. Then you tell the agent where to look, watch each step, and approve and review the work as it goes. Your teammates do the same with their own agents, and everyone explains the same standards again and again."
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "That routine gets work done, but it keeps you in the middle of every task, 1 agent at a time. Agents can do more when they already know how your team works, where to find information, and how to share a big task among several of them. Before you change how you work, choose the real work you want to improve, so every new habit pays off in your own repository."
+      ]
+    ],
+    [
+      "p",
+      {
+        "className": "note"
+      },
+      [
+        [
+          "strong",
+          {},
+          [
+            [
+              "a",
+              {
+                "href": "https://grok.com/news/cursor-is-now-grok-build"
+              },
+              [
+                "Cursor is now Grok Build."
+              ]
+            ]
+          ]
+        ],
+        " The core app experience works as before, and everything in this course applies directly to Grok Build. If you see Cursor in an older screenshot, recording, or link, it refers to Grok Build, and configuration paths such as ",
+        [
+          "code",
+          {},
+          [
+            ".cursor/"
+          ]
+        ],
+        " still work as written."
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Name a recent win"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Think of 1 thing you built or fixed with Grok Build that saved you real time. Maybe the agent found a bug you'd chased without luck, or it wrote the tests you kept postponing. Name what made it work: a clear prompt, the right files, a standard the agent followed, or a check you ran at the end."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "For instance, your win might read like this: The agent fixed a date bug on the first try because I pointed it at the 2 files that format dates. The context made it work. The agent didn't have to search, so it went straight to the problem."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "That win shows you what already works, and every new habit grows from it. If you work on a team, ask 1 or 2 teammates what they built. A teammate's real result often teaches more than a polished example, because it comes from the same code and the same constraints you face."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Find what you keep re-explaining"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Next, look for the instructions you give agents again and again. These often sound like a reminder to follow the repo standards when the agent creates an API, or to use your team's error format in every handler."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Each repeat costs you time. It costs your agents too, because a new agent starts without the instructions you gave the last one. Instructions you repeat make strong candidates for skills and rules, which you write once and share with your team."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "A rule is a short instruction the agent always follows, such as \"Use the shared error format in every handler.\" A skill is a set of steps for a specific task, such as how your team creates a new API. You may also remind every agent to name test files after the file they test."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Find a task in your backlog"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Look through your backlog for a tedious task you keep putting off. For example, you fix a bug. Then you update the issue tracker by hand with notes and a root cause."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Pick a task with 3 traits:"
+          ]
+        ],
+        [
+          "ul",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "More than 1 part."
+                  ]
+                ],
+                " It touches at least 2 separate areas, such as a data change, a route, and a UI screen."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "A tool outside your code."
+                  ]
+                ],
+                " It needs an update in an issue tracker, doc, or changelog."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "A clear finish line."
+                  ]
+                ],
+                " You can verify the result with tests or a short checklist."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Skip a 1-line tweak that's too small to split. Skip an open-ended design spike with unanswered questions. A well-scoped task lets you test context, Model Context Protocol (MCP) servers, and parallel subagents."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Try this"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Write 1 sentence that names a win you've had with Grok Build and what made it work."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "List 2 or 3 instructions you've given an agent more than once in the past week, and mark the one you repeat most."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Pick 1 backlog task that also needs work in a tool outside your code, such as a bug fix that also needs an issue tracker update."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Check that the instruction you marked applies to more than 1 task. If it applies to only 1, mark another instruction from your list."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Check that your backlog task has at least 2 parts you can describe separately, such as the code fix and the issue tracker update. If it has only 1 part, pick a bigger one."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Save your notes."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "check-what-fills-your-agents-context-window": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "You ask an agent about a bug, and it reads the wrong files, misses the one that matters, or loses track of a decision you made earlier in the chat. Often the agent didn't pull in the right context for the problem. When you can see what fills an agent's context, you can tell why an answer went wrong and fix the input instead of rewriting the prompt again and again."
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Check what your agent holds in context"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Every agent has its own context window. The context window sets the maximum number of tokens a large language model can process during an interaction. A token covers a small piece of text, often part of a word, so a long file uses many tokens."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Everything the agent works with during a session takes up space in that window. The context breakdown splits that space into the system prompt, tool definitions, rules, skills, MCP and dynamic tools, subagent definitions, and the conversation. MCP stands for Model Context Protocol. A subagent is an agent that another agent starts to handle part of a task."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "You open the context breakdown by clicking the context ring next to the prompt input. The system prompt holds the standing instructions Grok Build gives every agent. Tools are the definitions of the actions the agent can take, such as reading a file or running a command. MCP covers the instructions and tool catalog from your connected servers. In a long session, the conversation usually grows the most, because it holds your messages, the agent's replies, and tool results such as the files the agent reads."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Keep context small to keep answers sharp"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "More context doesn't always help. Too much context hurts how well the agent reasons. Unrelated files, logs, and old tasks force the agent to sort extra noise. Its answers then drift from what you asked."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Watch for 3 signs that a chat carries too much noise:"
+          ]
+        ],
+        [
+          "ul",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "The agent contradicts a decision you already agreed on earlier in the thread."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "It repeats a fix or command you already ruled out."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "It edits files outside the part of the codebase you asked about."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Rewording your prompt rarely fixes this. Stale files and old logs still sit in the window. Choose context with care from the start. The agent answers better from 3 right files than from the whole repository."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Let Grok Build compact context for you"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Grok Build helps you manage the window. When it gets close to full, Grok Build compresses older turns into a summary. That frees up room."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Compaction keeps key decisions, goals, and outcomes from earlier turns. It drops verbose details like full files, long stack traces, and raw terminal output. Need an exact line of code or error log next? Mention that file or terminal again."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Compaction keeps a long session open while you finish an active task. It can't know which files a new task needs. You still decide 2 things: when to start a new agent, and which files to mention."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Read the context ring"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "The context ring next to the prompt input shows how full the window is. Click the ",
+            [
+              "strong",
+              {},
+              [
+                "context ring"
+              ]
+            ],
+            " to open Context Usage. It shows total tokens by category so you know what to trim."
+          ]
+        ],
+        [
+          "figure",
+          {},
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/a2895cf7d6be1e032dc2.png",
+                "width": 900,
+                "height": 600,
+                "labels": [],
+                "alt": "Context Usage popover opened from the context ring in Grok Build showing token usage broken down by system prompt, tool definitions, rules, skills, MCP and dynamic tools, subagent definitions, and conversation."
+              },
+              []
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Match what you see in Context Usage to the right fix:"
+          ]
+        ],
+        [
+          "ul",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Model Context Protocol (MCP) is large before your first prompt. Open Customize, click ",
+                [
+                  "strong",
+                  {},
+                  [
+                    "MCPs"
+                  ]
+                ],
+                ", and turn off servers this task doesn't need."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Conversation jumped after 1 or 2 questions. A broad question sent the agent scanning across the repository. Narrow your next prompt by mentioning specific files with ",
+                [
+                  "code",
+                  {},
+                  [
+                    "@"
+                  ]
+                ],
+                "."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "The ring is nearly full mid-task. The agent has less room to reason about your next question. Finish the current step, or open a new agent and carry forward only what matters."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Try this"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Open the repository for your backlog task, and click New Chat. Run /rename-chat before you switch to Ask mode — it's disabled in Ask mode — or rename the chat from its menu in the left panel, so you can mention this chat later:"
+              ]
+            ]
+          ]
+        ],
+        [
+          "gb-prompt-demo",
+          {
+            "title": "Rename the chat"
+          },
+          [
+            [
+              "gb-user",
+              {},
+              [
+                "/rename-chat Agent1"
+              ]
+            ],
+            [
+              "gb-agent",
+              {},
+              [
+                "Renamed this chat to Agent1, so you can mention it later as @Agent1."
+              ]
+            ]
+          ]
+        ],
+        [
+          "ol",
+          {
+            "start": "2"
+          },
+          [
+            [
+              "li",
+              {},
+              [
+                "Switch to Ask mode, and enter a broad question about the whole codebase, such as the one below:"
+              ]
+            ]
+          ]
+        ],
+        [
+          "gb-prompt-demo",
+          {
+            "title": "Ask a broad question about the codebase",
+            "mode": "Ask"
+          },
+          [
+            [
+              "gb-user",
+              {},
+              [
+                "What is the domain-driven design of this application?"
+              ]
+            ],
+            [
+              "gb-agent",
+              {},
+              [
+                "Ledgerly is a single-workspace app. The domain is a Prisma schema plus a few pure rules in ",
+                [
+                  "code",
+                  {},
+                  [
+                    "lib/"
+                  ]
+                ],
+                ", not a set of aggregate classes. Money is always integer cents, formatted only at the edge.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "strong",
+                  {},
+                  [
+                    "Workspace"
+                  ]
+                ],
+                " is the tenant. It owns customers, invoices, and disputes, and there is no user or auth model.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "strong",
+                  {},
+                  [
+                    "Catalog"
+                  ]
+                ],
+                " is a value, not a table. ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "lib/plans.ts"
+                  ]
+                ],
+                " freezes 3 plans.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "strong",
+                  {},
+                  [
+                    "Accounts"
+                  ]
+                ],
+                " are ",
+                [
+                  "code",
+                  {},
+                  [
+                    "Customer"
+                  ]
+                ],
+                " records with a name, contact, email, and plan.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "strong",
+                  {},
+                  [
+                    "Billing"
+                  ]
+                ],
+                " has ",
+                [
+                  "code",
+                  {},
+                  [
+                    "Invoice"
+                  ]
+                ],
+                " as the aggregate root, with ",
+                [
+                  "code",
+                  {},
+                  [
+                    "InvoiceLine"
+                  ]
+                ],
+                " rows that belong to it.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "strong",
+                  {},
+                  [
+                    "Disputes"
+                  ]
+                ],
+                " are each about 1 invoice and keep the claim separate from the suggested credit.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "strong",
+                  {},
+                  [
+                    "Collections"
+                  ]
+                ],
+                " is a past-due note on the invoice.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "strong",
+                  {},
+                  [
+                    "Ledger"
+                  ]
+                ],
+                " is a read model. ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "lib/dashboard.ts"
+                  ]
+                ],
+                " derives the dashboard totals from invoices and disputes."
+              ]
+            ]
+          ]
+        ],
+        [
+          "ol",
+          {
+            "start": "3"
+          },
+          [
+            [
+              "li",
+              {},
+              [
+                "When the agent finishes, click the context ring, and note the total tokens used and the largest category. Keep this chat open and hold on to the number, because you compare it with a targeted question later in this section."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "point-each-agent-at-the-context-it-needs": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "A broad question sends an agent across the whole codebase to find the answer. That search fills the context window and takes time, even when you already know where the answer lives. Use @-mentions to hand the agent exactly the files, terminal output, and past chats a task needs, so it works on the problem instead of searching for context."
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Add context with mentions"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "You can mention many kinds of sources, not only files:"
+          ]
+        ],
+        [
+          "ul",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Files and folders:"
+                  ]
+                ],
+                " ",
+                [
+                  "code",
+                  {},
+                  [
+                    "@",
+                    [
+                      "em",
+                      {},
+                      [
+                        "[path]"
+                      ]
+                    ]
+                  ]
+                ],
+                ". Enter ",
+                [
+                  "code",
+                  {},
+                  [
+                    "@"
+                  ]
+                ],
+                " and the start of a file or folder path, such as ",
+                [
+                  "code",
+                  {},
+                  [
+                    "@components/invoice-table.tsx"
+                  ]
+                ],
+                " or ",
+                [
+                  "code",
+                  {},
+                  [
+                    "@lib/disputes/"
+                  ]
+                ],
+                ". Pick it from the list. Example: ",
+                [
+                  "em",
+                  {},
+                  [
+                    "What status rules live in ",
+                    [
+                      "code",
+                      {},
+                      [
+                        "@components/invoice-table.tsx"
+                      ]
+                    ],
+                    "?"
+                  ]
+                ]
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Terminals:"
+                  ]
+                ],
+                " ",
+                [
+                  "code",
+                  {},
+                  [
+                    "@Terminals"
+                  ]
+                ],
+                ". Attach recent command output and stack traces from an open terminal. Example: ",
+                [
+                  "em",
+                  {},
+                  [
+                    [
+                      "code",
+                      {},
+                      [
+                        "@Terminals"
+                      ]
+                    ],
+                    " Why did this test fail?"
+                  ]
+                ]
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Chats:"
+                  ]
+                ],
+                " ",
+                [
+                  "code",
+                  {},
+                  [
+                    "@",
+                    [
+                      "em",
+                      {},
+                      [
+                        "[chat-name]"
+                      ]
+                    ]
+                  ]
+                ],
+                " or Chats in the ",
+                [
+                  "code",
+                  {},
+                  [
+                    "@"
+                  ]
+                ],
+                " menu. Pull in findings from another agent chat, such as ",
+                [
+                  "code",
+                  {},
+                  [
+                    "@Agent1"
+                  ]
+                ],
+                " or ",
+                [
+                  "code",
+                  {},
+                  [
+                    "@CreditBug"
+                  ]
+                ],
+                ". Example: ",
+                [
+                  "em",
+                  {},
+                  [
+                    "Using ",
+                    [
+                      "code",
+                      {},
+                      [
+                        "@Agent1"
+                      ]
+                    ],
+                    ", which screens call ",
+                    [
+                      "code",
+                      {},
+                      [
+                        "@invoice-table.tsx"
+                      ]
+                    ],
+                    "?"
+                  ]
+                ]
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Canvas:"
+                  ]
+                ],
+                " ",
+                [
+                  "code",
+                  {},
+                  [
+                    "@Canvas"
+                  ]
+                ],
+                " or ",
+                [
+                  "code",
+                  {},
+                  [
+                    "@",
+                    [
+                      "em",
+                      {},
+                      [
+                        "[canvas-name]"
+                      ]
+                    ]
+                  ]
+                ],
+                ". Attach a saved canvas, such as a task tracker or spec board. Example: ",
+                "Check ",
+                [
+                  "code",
+                  {},
+                  [
+                    "@Dispute resolution progress"
+                  ]
+                ],
+                " and list which parts still need tests."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Branch, Diff with Main:"
+                  ]
+                ],
+                " ",
+                [
+                  "code",
+                  {},
+                  [
+                    "@Branch"
+                  ]
+                ],
+                ". Attach every change on your branch compared with ",
+                [
+                  "code",
+                  {},
+                  [
+                    "main"
+                  ]
+                ],
+                ". Example: ",
+                [
+                  "code",
+                  {},
+                  [
+                    "@Branch"
+                  ]
+                ],
+                " Summarize what changed and flag anything risky."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Browser:"
+                  ]
+                ],
+                " ",
+                [
+                  "code",
+                  {},
+                  [
+                    "@Browser"
+                  ]
+                ],
+                ". Attach page, URL, and console output from the built-in Grok Build browser. Example: ",
+                [
+                  "code",
+                  {},
+                  [
+                    "@Browser"
+                  ]
+                ],
+                " Why does clicking Overdue on ",
+                [
+                  "code",
+                  {},
+                  [
+                    "/invoices"
+                  ]
+                ],
+                " still show every row?"
+              ]
+            ]
+          ]
+        ],
+        [
+          "figure",
+          {
+            "width": "100%"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/492a4ed66409371f186a.png",
+                "width": 1640,
+                "height": 920,
+                "labels": [],
+                "alt": "Diagram showing 6 @ mentions feeding focused context into a Grok Build agent prompt: @<path> for specific files or folders, @Terminals for command output and errors, @<chat-name> for a prior conversation, @Canvas for current Canvas state, @Branch for the branch diff, and @Browser for live page state."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "Use any of the 6 @ mention sources to pass focused context directly into a Grok Build prompt."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "A mention tells the agent where to look, so it can skip the search. To mention a file, enter @ and the start of the file's path, such as ",
+            [
+              "code",
+              {},
+              [
+                "@components/invoice-t"
+              ]
+            ],
+            " for ",
+            [
+              "code",
+              {},
+              [
+                "components/invoice-table.tsx"
+              ]
+            ],
+            ". Then click the file in the list."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Every source works the same way. For instance, suppose a test just failed on your branch, and the branch has 1 small commit. In Ask mode, mention the terminal and the branch in the same prompt:"
+          ]
+        ],
+        [
+          "gb-prompt-demo",
+          {
+            "title": "Mention the terminal and the branch",
+            "mode": "Ask"
+          },
+          [
+            [
+              "gb-user",
+              {},
+              [
+                "@Terminals @Branch This test failed on my branch. Did my branch change cause it, and is anything in the diff risky?"
+              ]
+            ],
+            [
+              "gb-agent",
+              {},
+              [
+                "The test failed because the suggested-credit client still builds a v1 path, and the test requires v2. The branch change did not cause it.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "code",
+                  {},
+                  [
+                    "SUGGESTED_CREDIT_API_VERSION"
+                  ]
+                ],
+                " is still ",
+                [
+                  "code",
+                  {},
+                  [
+                    "\"v1\""
+                  ]
+                ],
+                ", so the actual path is ",
+                [
+                  "code",
+                  {},
+                  [
+                    "/api/v1/disputes/dsp_1043/suggested-credit"
+                  ]
+                ],
+                ". The rest of the suite passed: ",
+                [
+                  "strong",
+                  {},
+                  [
+                    "1 failed / 32 passed"
+                  ]
+                ],
+                ".",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                "There is one commit, ",
+                [
+                  "code",
+                  {},
+                  [
+                    "Document suggestedCreditPath"
+                  ]
+                ],
+                ". It adds a single JSDoc line above ",
+                [
+                  "code",
+                  {},
+                  [
+                    "suggestedCreditPath"
+                  ]
+                ],
+                ". Nothing is behaviorally risky."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Add what helps, not everything you have"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Targeted context helps the agent focus on what matters most for the task. Adding the files a task needs works better than loading every file that might be related. Start small. If the agent asks for more, or its answer shows a gap, add the next mention then."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "A gap often looks like a guess. The agent may describe what a function probably does instead of what it does, because it never read the file. Start with the 1 file you know the agent needs. If the first reply guesses at a helper in another file, mention that file in your next message."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Mentions also cut repeat work. If you know a bug lives in 1 folder, mention that folder and the failing terminal output. The agent starts from the evidence instead of rediscovering it."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Reuse another agent's work with Chats"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "When 1 agent has already done a big piece of research, a second agent doesn't need to repeat it. Mention the first agent's chat, and the second agent can draw on that work."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "In this example, the chat you renamed Agent1 mapped every domain in the codebase, which used a large share of its window. A new agent only needs to know whether changing 1 component affects the rest of the application. Instead of asking the new agent to scan everything again, you click New Chat, switch to Ask mode, and mention the Agent1 chat:"
+          ]
+        ],
+        [
+          "gb-prompt-demo",
+          {
+            "title": "Reuse another agent's domain map",
+            "mode": "Ask"
+          },
+          [
+            [
+              "gb-user",
+              {},
+              [
+                "Using the domain map in @Agent1, does refactoring @invoice-table.tsx change anything across the rest of the application?"
+              ]
+            ],
+            [
+              "gb-agent",
+              {},
+              [
+                "Refactoring ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "components/invoice-table.tsx"
+                  ]
+                ],
+                " changes only the two screens that render it. Agent1 split the app into Catalog, Accounts, Invoicing, Disputes, Collections, Revenue, and Signals. The table is a read-side view of ",
+                [
+                  "strong",
+                  {},
+                  [
+                    "Invoicing"
+                  ]
+                ],
+                ".",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "code",
+                  {},
+                  [
+                    "InvoiceTable"
+                  ]
+                ],
+                " has two call sites. ",
+                [
+                  "code",
+                  {},
+                  [
+                    "/"
+                  ]
+                ],
+                " passes the five most recent invoices from ",
+                [
+                  "code",
+                  {},
+                  [
+                    "getDashboard()"
+                  ]
+                ],
+                ", and ",
+                [
+                  "code",
+                  {},
+                  [
+                    "/invoices"
+                  ]
+                ],
+                " passes the filtered list from ",
+                [
+                  "code",
+                  {},
+                  [
+                    "getInvoices()"
+                  ]
+                ],
+                ".",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                "The only cross-context behavior in the file is ",
+                [
+                  "code",
+                  {},
+                  [
+                    "displayInvoiceStatus"
+                  ]
+                ],
+                ". It shows ",
+                [
+                  "code",
+                  {},
+                  [
+                    "DISPUTED"
+                  ]
+                ],
+                " when a row has an ",
+                [
+                  "code",
+                  {},
+                  [
+                    "OPEN"
+                  ]
+                ],
+                " or ",
+                [
+                  "code",
+                  {},
+                  [
+                    "NEEDS_REVIEW"
+                  ]
+                ],
+                " dispute, and that label is local to this table.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                "The rest of the map stays put: plan prices in ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "lib/plans.ts"
+                  ]
+                ],
+                ", suggested credit, the collection note, MRR and receivables in ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "lib/dashboard.ts"
+                  ]
+                ],
+                ", and the mock nudge and pulse routes."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "The new agent uses the map from the Agent1 chat and keeps its own window focused on the component. The difference in context usage may look small in a small repository. In a large one, the gap grows."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Try this"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Click New Chat. Run /rename-chat before you switch to Ask mode — it's disabled in Ask mode — or rename the chat from its menu in the left panel:"
+              ]
+            ]
+          ]
+        ],
+        [
+          "gb-prompt-demo",
+          {
+            "title": "Rename the second chat"
+          },
+          [
+            [
+              "gb-user",
+              {},
+              [
+                "/rename-chat Agent2"
+              ]
+            ],
+            [
+              "gb-agent",
+              {},
+              [
+                "Renamed this chat to Agent2, so you can mention it later as @Agent2."
+              ]
+            ]
+          ]
+        ],
+        [
+          "ol",
+          {
+            "start": "2"
+          },
+          [
+            [
+              "li",
+              {},
+              [
+                "Switch to Ask mode, and ask the same question you asked Agent 1, but mention 1 file or folder your backlog task touches. Enter the prompt below, with your own file in place of ",
+                [
+                  "code",
+                  {},
+                  [
+                    "invoice-table.tsx"
+                  ]
+                ],
+                ":"
+              ]
+            ]
+          ]
+        ],
+        [
+          "gb-prompt-demo",
+          {
+            "title": "Ask a targeted question",
+            "mode": "Ask"
+          },
+          [
+            [
+              "gb-user",
+              {},
+              [
+                "What is the domain-driven design of @invoice-table.tsx?"
+              ]
+            ],
+            [
+              "gb-agent",
+              {},
+              [
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "components/invoice-table.tsx"
+                  ]
+                ],
+                " is a read model over the invoice aggregate. It renders a list of invoices and applies one display rule where an open dispute overlays the stored invoice status. It does not own billing, catalog prices, or dispute resolution.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "code",
+                  {},
+                  [
+                    "displayInvoiceStatus"
+                  ]
+                ],
+                " is the only domain policy in the file. It is a presentation rule, not a stored status."
+              ]
+            ]
+          ]
+        ],
+        [
+          "ol",
+          {
+            "start": "3"
+          },
+          [
+            [
+              "li",
+              {},
+              [
+                "Click the context ring and compare the total tokens used with your Agent 1 number. Agent 2 should use less. The difference may look small in a small repository. If it uses more, read the breakdown, because the file may import much of the codebase."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Ask a follow-up that mentions the Agent1 chat, such as the prompt below, with your own file in place of ",
+                [
+                  "code",
+                  {},
+                  [
+                    "invoice-table.tsx"
+                  ]
+                ],
+                ":"
+              ]
+            ]
+          ]
+        ],
+        [
+          "gb-prompt-demo",
+          {
+            "title": "Ask a follow-up that uses Agent 1",
+            "mode": "Ask"
+          },
+          [
+            [
+              "gb-user",
+              {},
+              [
+                "Using the domain map in @Agent1, does changing @invoice-table.tsx affect anything across the rest of the application?"
+              ]
+            ],
+            [
+              "gb-agent",
+              {},
+              [
+                "Yes, but only on the two screens that render it. Changing ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "components/invoice-table.tsx"
+                  ]
+                ],
+                " does not change any other context on the Agent1 domain map.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "code",
+                  {},
+                  [
+                    "InvoiceTable"
+                  ]
+                ],
+                " is a Billing read model. Those callers are the invoice queue in ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "app/invoices/page.tsx"
+                  ]
+                ],
+                " and recent invoices on the home page in ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "app/page.tsx"
+                  ]
+                ],
+                ".",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                "The rest of the map stays where it is."
+              ]
+            ]
+          ]
+        ],
+        [
+          "ol",
+          {
+            "start": "5"
+          },
+          [
+            [
+              "li",
+              {},
+              [
+                "Confirm that Agent 2 answers from the Agent 1 map instead of scanning the codebase again."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "start-a-new-agent-when-context-grows": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "A long chat collects context from every task you've done in it. Say you finish a bug fix and then ask the same agent to start a feature. The files, logs, and failed attempts from the fix still sit in the window, and they can steer the feature work in the wrong direction. You can keep each agent focused with 2 habits: start a new agent for new work, and carry an active task into a new agent when it runs long."
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Start a new agent for each new task"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Opening a new agent resets the context window. The new agent starts with your prompt, your rules, and the descriptions of your skills, but none of the earlier conversation. That clean start keeps the agent on 1 job, which tends to give you better results."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Make it a habit: when you start a new task, open a new agent. If the new task needs something from an earlier chat, mention that chat through Chats in the @ menu instead of carrying its whole history into the new chat."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "To open a new agent, click New Chat, or press Cmd+N on a Mac or Ctrl+N on other computers. For instance, say an earlier chat named CreditBug found the root cause of a bug. To start the fix in a new agent, mention CreditBug at the start of the prompt, and the agent reads the root cause from that chat:"
+          ]
+        ],
+        [
+          "gb-prompt-demo",
+          {
+            "title": "Start the fix in a new agent"
+          },
+          [
+            [
+              "gb-user",
+              {},
+              [
+                "@CreditBug Use the root cause from this chat to write the fix."
+              ]
+            ],
+            [
+              "gb-agent",
+              {},
+              [
+                "The CreditBug chat pinned the failure on the suggested-credit client still hardcoding v1. I set ",
+                [
+                  "code",
+                  {},
+                  [
+                    "SUGGESTED_CREDIT_API_VERSION"
+                  ]
+                ],
+                " to ",
+                [
+                  "code",
+                  {},
+                  [
+                    "\"v2\""
+                  ]
+                ],
+                " in ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "lib/disputes/suggested-credit-api.ts"
+                  ]
+                ],
+                " and left both routes and the test assertion as they are. I also updated the comment in ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "app/disputes/[id]/page.tsx"
+                  ]
+                ],
+                " so it no longer says the client calls v1.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                "Both suggested-credit test files pass, 5 tests."
+              ]
+            ],
+            [
+              "gb-file",
+              {
+                "name": "lib/disputes/suggested-credit-api.ts",
+                "added": "1",
+                "removed": "1"
+              },
+              []
+            ],
+            [
+              "gb-file",
+              {
+                "name": "app/disputes/[id]/page.tsx",
+                "added": "1",
+                "removed": "1"
+              },
+              []
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Carry an active task into a new agent"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Sometimes you're in the middle of a task, the history matters, and the window keeps filling. In that case, start a new agent and mention the old chat through Chats in the @ menu. Tell the new agent what to carry forward, such as the decisions you made, the current state of the work, and what's left to do."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "The new agent doesn't start with the old chat's full history, so some detail, such as full logs or the contents of files the agent read, may not carry over. If the next step needs 1 of those files, mention it again. This move fits well halfway through a long debugging session, when you've ruled out a few causes but haven't found the bug yet."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Carry over only an active task. If you've finished the task, start the new agent without mentioning the old chat, so work you no longer need stays behind."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Choose the new agent's starting point"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Each move fits a different moment in your work. Use this table when you're not sure which move fits."
+          ]
+        ],
+        [
+          "table",
+          {
+            "width": "100%"
+          },
+          [
+            [
+              "thead",
+              {},
+              [
+                [
+                  "tr",
+                  {},
+                  [
+                    [
+                      "th",
+                      {},
+                      [
+                        "Situation"
+                      ]
+                    ],
+                    [
+                      "th",
+                      {},
+                      [
+                        "Move"
+                      ]
+                    ],
+                    [
+                      "th",
+                      {},
+                      [
+                        "Why it helps"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            [
+              "tbody",
+              {},
+              [
+                [
+                  "tr",
+                  {},
+                  [
+                    [
+                      "td",
+                      {},
+                      [
+                        "You're starting a new task"
+                      ]
+                    ],
+                    [
+                      "td",
+                      {},
+                      [
+                        "Start a New Chat"
+                      ]
+                    ],
+                    [
+                      "td",
+                      {},
+                      [
+                        "Old work can't steer the new task"
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "tr",
+                  {},
+                  [
+                    [
+                      "td",
+                      {},
+                      [
+                        "You're mid-task and the window nears its limit"
+                      ]
+                    ],
+                    [
+                      "td",
+                      {},
+                      [
+                        "Start a New Chat, mention the old chat, and say what to carry forward"
+                      ]
+                    ],
+                    [
+                      "td",
+                      {},
+                      [
+                        "You keep what matters and leave the rest behind"
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "tr",
+                  {},
+                  [
+                    [
+                      "td",
+                      {},
+                      [
+                        "You need 1 result from an earlier chat"
+                      ]
+                    ],
+                    [
+                      "td",
+                      {},
+                      [
+                        "Start a New Chat and mention the earlier chat"
+                      ]
+                    ],
+                    [
+                      "td",
+                      {},
+                      [
+                        "You bring only what the new task needs"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "figure",
+          {
+            "width": "100%"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/16c1fc4c49fff1516d77.png",
+                "width": 1640,
+                "height": 820,
+                "labels": [],
+                "alt": "Decision flow diagram titled Continue the thread or start a fresh agent. Starting from Same task and clean context with no new topic, high context usage, or circular errors: Yes leads to Continue current agent and keep working in the existing thread; No leads to Start a fresh agent with a concise handoff summary."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "Stay in the current thread only while the task is the same and context stays clean; otherwise start a fresh agent with a short handoff summary."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "These 3 moves give you control over when the reset happens and what the next chat keeps."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Try this"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "In a chat you've used for a while, click the context ring and note the total tokens used."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "If that chat still holds an active task, click New Chat, mention the old chat through Chats in the @ menu, and say what the new agent should keep."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "For your next new task, such as your backlog task, click New Chat instead of continuing in the old chat."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "After the first reply in each new agent, click the context ring and confirm it starts well below the old chat. If the number stays high, check the breakdown to see what fills the window."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "choose-between-a-rule-and-a-skill": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "Look back at the instruction you marked as the one you repeat most. Each new agent starts without it, so you explain it again, and the agent still drifts when you forget a detail. A new teammate would need the same explanation, and you'd write it down for them anyway. Write it down once. Then every agent and every teammate works from the same source."
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "Grok Build gives you 2 ways to record instructions: rules and skills. Each fits a different kind of instruction. Pick the one that fits, and the agent uses your instruction the way you meant."
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Rules say what must happen"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "A rule tells the agent what it must do or must never do. Rules suit constraints that apply across many tasks, such as a required error format, a naming convention, or a ban on committing secrets."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Rules come in 3 levels: user rules, project rules, and team rules. An ",
+            [
+              "code",
+              {},
+              [
+                "AGENTS.md"
+              ]
+            ],
+            " file gives you another way to write project instructions. When 2 rules conflict, a team rule wins over a project rule, and a project rule wins over your own user rule. With that order, your organization sets firm standards while you keep personal preferences everywhere else."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "width": "100%"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/041259dd7df4cf344190.png",
+                "width": 1640,
+                "height": 920,
+                "labels": [],
+                "alt": "Diagram of rule scope and precedence in Grok Build. Left panel shows precedence order from highest to lowest: Team Rules, Project Rules in .cursor/rules/<name>.mdc, and User Rules. Right panel shows 4 application modes: Always Apply, Apply Intelligently, Apply to Specific Files, and Apply Manually."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "Team rules override project rules, and project rules override user rules. Each rule uses 1 of 4 application modes."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "User rules live in your own settings and follow you into every codebase. Project rules live in ",
+            [
+              "code",
+              {},
+              [
+                ".cursor/rules"
+              ]
+            ],
+            " in the repository, so everyone who works there gets them. Team rules come from your team. An ",
+            [
+              "code",
+              {},
+              [
+                "AGENTS.md"
+              ]
+            ],
+            " file is a plain Markdown file at the root of the repository. The agent reads it as standing instructions for that codebase, so start there before you need several project rules. For instance, your user rule might say \"Write comments in British English,\" while a team rule says \"Write comments in American English.\" The team rule wins."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Skills say how to do something"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "A skill tells the agent how to do a specific task, step by step. Skills suit procedures, such as how your team adds tests, writes a database query, or drafts a release note."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Each skill has its own folder, and a ",
+            [
+              "code",
+              {},
+              [
+                "SKILL.md"
+              ]
+            ],
+            " file holds the instructions. The top of the file shows the skill's name and description. The steps the agent follows come next. A skill is a plain file, so you can read it, edit it, and review it like code."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "width": "100%"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/fee402411eba47f5adae.png",
+                "width": 1600,
+                "height": 920,
+                "labels": [],
+                "alt": "A skill folder named add-tests holds SKILL.md. The top of the file shows the name, add-tests, and the description. Numbered steps the agent follows come below: find the right test folder, write the cases, and run the suite."
+              },
+              []
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "The agent doesn't load every skill on every task. It reads each skill's description and uses a skill when your request matches what the description says. When you want a specific skill, enter a slash and the skill name, such as /add-tests, to call it directly."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Because the description drives that choice, a vague description can leave a good skill unused. A clear description names the task and the moments when the skill should apply."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Compare rules and skills"
+          ]
+        ],
+        [
+          "table",
+          {
+            "width": "100%"
+          },
+          [
+            [
+              "thead",
+              {},
+              [
+                [
+                  "tr",
+                  {},
+                  [
+                    [
+                      "th",
+                      {},
+                      []
+                    ],
+                    [
+                      "th",
+                      {},
+                      [
+                        "Rules"
+                      ]
+                    ],
+                    [
+                      "th",
+                      {},
+                      [
+                        "Skills"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            [
+              "tbody",
+              {},
+              [
+                [
+                  "tr",
+                  {},
+                  [
+                    [
+                      "td",
+                      {},
+                      [
+                        "Purpose"
+                      ]
+                    ],
+                    [
+                      "td",
+                      {},
+                      [
+                        "Say what the agent must do"
+                      ]
+                    ],
+                    [
+                      "td",
+                      {},
+                      [
+                        "Say how to do something"
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "tr",
+                  {},
+                  [
+                    [
+                      "td",
+                      {},
+                      [
+                        "Good fit"
+                      ]
+                    ],
+                    [
+                      "td",
+                      {},
+                      [
+                        "Constraints and conventions"
+                      ]
+                    ],
+                    [
+                      "td",
+                      {},
+                      [
+                        "Multi-step procedures"
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "tr",
+                  {},
+                  [
+                    [
+                      "td",
+                      {},
+                      [
+                        "What you write"
+                      ]
+                    ],
+                    [
+                      "td",
+                      {},
+                      [
+                        "A short must or must-never statement"
+                      ]
+                    ],
+                    [
+                      "td",
+                      {},
+                      [
+                        "A description plus the steps"
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "tr",
+                  {},
+                  [
+                    [
+                      "td",
+                      {},
+                      [
+                        "Example"
+                      ]
+                    ],
+                    [
+                      "td",
+                      {},
+                      [
+                        "Name each test file after the file it tests"
+                      ]
+                    ],
+                    [
+                      "td",
+                      {},
+                      [
+                        "Add tests for a changed file that follow the repo patterns"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Picking the wrong format causes trouble. A 40-line walkthrough in an Always Apply rule fills every chat window. A safety ban inside a skill fails whenever that skill doesn't run."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Many standards need both. For testing, a rule can enforce test file naming. A paired skill can walk through finding the test folder, writing cases, and running the suite."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Try this"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Go to a recent chat where you gave the instruction you repeat most."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "List each thing you told the agent must or must never happen. Each item on this list becomes a rule."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "List the steps you and the agent took to finish the task. Together, those steps become a skill."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Check your sort. A rule usually fits in 1 sentence that starts with a word like always, never, or use, and a skill usually needs a list of steps. Move any 1-line skill to your rules. Keep the steps list. You turn it into a skill next."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "turn-an-instruction-you-repeat-into-a-skill": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "Every time you ask a new agent to add tests, it doesn't know how your team writes them, so it scans the repository for a pattern. That scan fills its context window, and the result still might not match your standard. A skill gives the agent the pattern up front, so it does less searching and you spend less time fixing tests that don't match."
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Decide when an instruction deserves a skill"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "A few signals tell you an instruction deserves a skill. Turn an instruction into a skill when any of these happens:"
+          ]
+        ],
+        [
+          "ul",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "You explain the same multi-step workflow to an agent a second time."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "You copy and paste the steps to a teammate in chat or a doc."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "You follow the same manual checklist every week, such as adding tests or drafting release notes."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "The second explanation gives you the clearest signal. Writing a skill once saves that explanation on every later task."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Leave 3 things out of skills: 1-time migrations, 1-line rules, and workflows that change every few days. Every skill adds its description to context. A focused list helps the agent pick the right skill."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Create a personal skill with /create-skill"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Grok Build includes a built-in skill for writing skills: /create-skill. Describe the task, point the agent at your standards, and say whether the skill belongs to you or to the project. Start with a personal skill so you can test it before anyone else depends on it. Use the /create-skill slash command to create a new skill:"
+          ]
+        ],
+        [
+          "gb-prompt-demo",
+          {
+            "title": "Create a personal skill"
+          },
+          [
+            [
+              "gb-user",
+              {},
+              [
+                "/create-skill for how to add tests for a file I changed. Follow the test patterns in this repo. This is a personal skill named add-tests."
+              ]
+            ],
+            [
+              "gb-agent",
+              {},
+              [
+                "The personal skill ",
+                [
+                  "strong",
+                  {},
+                  [
+                    "add-tests"
+                  ]
+                ],
+                " is saved. It loads when you ask to add tests for a file you changed.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                "It follows this repo's Vitest layout. Tests stay in the ",
+                [
+                  "code",
+                  {},
+                  [
+                    "tests/"
+                  ]
+                ],
+                " folder and import the changed module through ",
+                [
+                  "code",
+                  {},
+                  [
+                    "@/"
+                  ]
+                ],
+                ". Route handlers are imported and called with a ",
+                [
+                  "code",
+                  {},
+                  [
+                    "Request"
+                  ]
+                ],
+                ". Skills, rules, and docs are checked with ",
+                [
+                  "code",
+                  {},
+                  [
+                    "readFileSync"
+                  ]
+                ],
+                "."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "The agent studies how the repository writes tests, writes the steps, and saves the result as a personal skill in ",
+            [
+              "code",
+              {},
+              [
+                "~/.cursor/skills"
+              ]
+            ],
+            ". Personal skills belong to you, so only your agents use them. To see the skill, open Customize and select the Skills filter pill (use the All scope dropdown at the left of the filter row to filter by User or Project scope). If the agent saved the skill in the project instead, ask it to move the skill to your personal skills before you test it."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Write a description that gets the skill picked"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "The agent chooses skills by description, so write the description with care. Name the task and the moments when the skill should apply. Here's an example of a clear description:"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            [
+              "span",
+              {},
+              [
+                "Adds tests for a changed file, following this repo's test folders and naming. Use when adding or changing code that needs tests."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "It tells the agent when to load the skill."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "width": "100%"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/33fae3475a8181af9d8c.png",
+                "width": 1640,
+                "height": 800,
+                "labels": [],
+                "alt": "Generated SKILL.md with description field"
+              },
+              []
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Here's an example of a vague description: \"Test helper.\""
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "It doesn't say what the skill does or when to use it. The agent can't match it to your request, so it skips the skill. When you write the when-to-use part, use the words people enter in requests, such as add tests or write tests for this."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Review and test the skill"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Open the skill file in ",
+            [
+              "code",
+              {},
+              [
+                "~/.cursor/skills"
+              ]
+            ],
+            " and read it the way you'd review a teammate's pull request. Check that the steps match your real standard, that nothing outdated slipped in, and that the description says when to use the skill. Edit anything that doesn't match."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Then test it in a new agent. Ask for the task without mentioning the skill, and watch whether the agent picks the skill from its description. If it doesn't, sharpen the description and try again. When you want to be sure the skill runs, call it directly with /add-tests. If the agent skips a step or adds one you don't want, update the skill. Then run the same request again and compare the 2 results."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Try this"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Click New Chat, and enter a /create-skill prompt that names the instruction you repeat most, points to your repo standards, and asks for a personal skill named <skill-name>."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Open the new skill file in ",
+                [
+                  "code",
+                  {},
+                  [
+                    "~/.cursor/skills"
+                  ]
+                ],
+                ", and edit the steps and description until they match your standard."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Click New Chat and ask for the task without mentioning the skill."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Confirm the agent uses the skill and follows every step in order, without a reminder. If it ignores the skill, rewrite the description in the words you'd use in a request."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "share-a-skill-with-your-team-from-the-repo": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "A teammate tells you they give their agents the same instruction you just turned into a skill, and they ask whether they can use yours. A personal skill belongs only to you. The simplest way to share it runs through the repository you both already use. Put the skill there, and every person and every agent in the repo can work from the same approach."
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "Project skills help even if you work alone. The repository stores the skill with the code, so it's available on any machine where you open the repository, and it's ready for anyone who joins later."
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Pick the right scope for each skill"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Where a skill lives decides who can use it. Grok Build loads skills from 4 places:"
+          ]
+        ],
+        [
+          "table",
+          {
+            "width": "100%"
+          },
+          [
+            [
+              "thead",
+              {},
+              [
+                [
+                  "tr",
+                  {},
+                  [
+                    [
+                      "th",
+                      {},
+                      [
+                        "Scope"
+                      ]
+                    ],
+                    [
+                      "th",
+                      {},
+                      [
+                        "Where it lives"
+                      ]
+                    ],
+                    [
+                      "th",
+                      {},
+                      [
+                        "Who uses it"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            [
+              "tbody",
+              {},
+              [
+                [
+                  "tr",
+                  {},
+                  [
+                    [
+                      "td",
+                      {},
+                      [
+                        "User skills"
+                      ]
+                    ],
+                    [
+                      "td",
+                      {},
+                      [
+                        [
+                          "code",
+                          {},
+                          [
+                            "~/.cursor/skills"
+                          ]
+                        ]
+                      ]
+                    ],
+                    [
+                      "td",
+                      {},
+                      [
+                        "Only you"
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "tr",
+                  {},
+                  [
+                    [
+                      "td",
+                      {},
+                      [
+                        "Project skills"
+                      ]
+                    ],
+                    [
+                      "td",
+                      {},
+                      [
+                        [
+                          "code",
+                          {},
+                          [
+                            ".cursor/skills"
+                          ]
+                        ],
+                        " in the repository"
+                      ]
+                    ],
+                    [
+                      "td",
+                      {},
+                      [
+                        "Anyone who works in the repository"
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "tr",
+                  {},
+                  [
+                    [
+                      "td",
+                      {},
+                      [
+                        "Built-in skills"
+                      ]
+                    ],
+                    [
+                      "td",
+                      {},
+                      [
+                        "Included with Grok Build, such as /create-skill and /canvas"
+                      ]
+                    ],
+                    [
+                      "td",
+                      {},
+                      [
+                        "Everyone"
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "tr",
+                  {},
+                  [
+                    [
+                      "td",
+                      {},
+                      [
+                        "Plugins"
+                      ]
+                    ],
+                    [
+                      "td",
+                      {},
+                      [
+                        "Installed packages of skills, rules, Model Context Protocol (MCP) servers, and commands"
+                      ]
+                    ],
+                    [
+                      "td",
+                      {},
+                      [
+                        "Anyone who installs the plugin"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Use user scope for personal habits and preferences. Use project scope for standards that belong to 1 repository. Use a plugin when you want to share a set of skills, rules, and tools across many repositories or teams. Installed plugins can also carry MCP servers and commands."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Move your skill into the project"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Once your personal skill passes its test, it's ready for your team. Ask the agent to move it into the project:"
+          ]
+        ],
+        [
+          "gb-prompt-demo",
+          {
+            "title": "Move the skill into the project"
+          },
+          [
+            [
+              "gb-user",
+              {},
+              [
+                "Move the add-tests skill into this project so my team can use it."
+              ]
+            ],
+            [
+              "gb-agent",
+              {},
+              [
+                [
+                  "code",
+                  {},
+                  [
+                    "add-tests"
+                  ]
+                ],
+                " is now a project skill at ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    ".cursor/skills/add-tests/SKILL.md"
+                  ]
+                ],
+                ". The personal copy is removed, so anyone using this repo gets the same Vitest workflow."
+              ]
+            ],
+            [
+              "gb-file",
+              {
+                "name": ".cursor/skills/add-tests/SKILL.md"
+              },
+              []
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "The agent adds the skill to ",
+            [
+              "code",
+              {},
+              [
+                ".cursor/skills"
+              ]
+            ],
+            " in your repository. Open it there and confirm that it reads the way you expect. While you're in that folder, review the other project skills. Someone may already have written a skill for the same task, and 2 overlapping skills make it harder for the agent to pick the right one."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Merge the skill so the team gets it"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "A project skill reaches your teammates through the repository, the same way code does. Commit the skill, open a pull request, and ask a teammate to review it. Reviewers can check the steps against how the team works, which catches gaps you can't see alone. After the merge, every agent that works in the repository can use the skill."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "When you review a skill, check 3 things. First, the description names the task in words people use. Second, every step matches how the team works today. Third, the skill doesn't repeat another project skill. If a teammate has a personal skill that does the same job, ask them to remove or rename theirs after the merge, so the agent doesn't have to pick between 2 versions."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Add project rules for the must-follow parts"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Skills cover how to do the work. For the parts of your standard that must always hold, such as naming each test file after the file it tests, add a project rule. Agents then get the instruction even when someone asks for tests without the skill."
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Ask the agent to write the rule from the standard you've already captured."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Review the rule's wording."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Commit the rule."
+              ]
+            ]
+          ]
+        ],
+        [
+          "figure",
+          {
+            "width": "100%"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/17953a40e9e6ea24101a.png",
+                "width": 1640,
+                "height": 960,
+                "labels": [],
+                "alt": "Project rule file with the Always Apply menu at the top and the rule's description and alwaysApply setting below"
+              },
+              []
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "At the top of the rule file, a menu sets when the rule applies. Always Apply adds the rule to every chat. Apply Intelligently lets the agent decide from the description. Apply to Specific Files adds the rule when matching files are in context, and Apply Manually adds it only when you mention the rule with @."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "If your organization turns on privacy mode, the agent might not create rules from chat. In that case, add the rule yourself:"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Ask the agent to show you the rule text, such as the prompt below:"
+              ]
+            ]
+          ]
+        ],
+        [
+          "gb-prompt-demo",
+          {
+            "title": "Show the rule text"
+          },
+          [
+            [
+              "gb-user",
+              {},
+              [
+                "Show me the rule so I can add it manually."
+              ]
+            ],
+            [
+              "gb-agent",
+              {},
+              [
+                "Open Customize, select the Rules filter pill, and paste this into a new rule. It applies when you are adding or editing tests.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "code",
+                  {},
+                  [
+                    "description: Add Vitest coverage for a changed file, matching the patterns in tests/. Use when adding or editing tests."
+                  ]
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "code",
+                  {},
+                  [
+                    "alwaysApply: false"
+                  ]
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                "A module in ",
+                [
+                  "code",
+                  {},
+                  [
+                    "lib/"
+                  ]
+                ],
+                " gets a test file with the same name in ",
+                [
+                  "code",
+                  {},
+                  [
+                    "tests/"
+                  ]
+                ],
+                ", ending in ",
+                [
+                  "code",
+                  {},
+                  [
+                    ".test.ts"
+                  ]
+                ],
+                "."
+              ]
+            ]
+          ]
+        ],
+        [
+          "ol",
+          {
+            "start": "2"
+          },
+          [
+            [
+              "li",
+              {},
+              [
+                "Open Customize and select the Rules filter pill (you can narrow by scope with the All dropdown at the left of the filter row)."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Click Add Rule."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Paste the rule text and save."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "A rule you add this way applies to your own agents. Check with your team about how it adds shared rules when chat can't create them."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Try this"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "In an agent, enter the prompt below, with your skill's name in place of add-tests:"
+              ]
+            ]
+          ]
+        ],
+        [
+          "gb-prompt-demo",
+          {
+            "title": "Move the skill into the project"
+          },
+          [
+            [
+              "gb-user",
+              {},
+              [
+                "Move the add-tests skill into this project so my team can use it."
+              ]
+            ],
+            [
+              "gb-agent",
+              {},
+              [
+                [
+                  "code",
+                  {},
+                  [
+                    "add-tests"
+                  ]
+                ],
+                " is now a project skill at ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    ".cursor/skills/add-tests/SKILL.md"
+                  ]
+                ],
+                ". The personal copy is removed, so anyone using this repo gets the same Vitest workflow."
+              ]
+            ],
+            [
+              "gb-file",
+              {
+                "name": ".cursor/skills/add-tests/SKILL.md",
+                "added": "107",
+                "removed": "0"
+              },
+              []
+            ]
+          ]
+        ],
+        [
+          "ol",
+          {
+            "start": "2"
+          },
+          [
+            [
+              "li",
+              {},
+              [
+                "Open the skill in ",
+                [
+                  "code",
+                  {},
+                  [
+                    ".cursor/skills"
+                  ]
+                ],
+                ", confirm the steps and description, and check the other project skills for overlap."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Commit the skill, open a pull request, and ask a teammate to review it. If you work alone, review it yourself the next day."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "After the merge, open the repository, click New Chat, ask for the task without mentioning the skill, and confirm it uses the skill. If it doesn't, sharpen the description in a follow-up pull request."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "connect-only-the-mcp-servers-your-workflow-needs": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "Much of the context for your work lives outside the codebase. Bug reports sit in the issue tracker, decisions sit in documentation pages, and numbers sit in dashboards and internal knowledge bases. When the agent can't reach those tools, you copy details into the prompt and paste results back by hand. Model Context Protocol (MCP) servers connect your agents to those tools, so an agent can read an issue, add a comment, or look up a page itself."
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "See what an MCP server adds to your agent"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "A Model Context Protocol (MCP) server connects an agent to an external tool. It exposes specific actions, called tools. For example, an issue-tracker server offers read tools to list tickets. It also offers write tools to change status or comment. Ask for open issues, and the agent pulls live data."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "width": "100%"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/ae49902b1b27df485afd.png",
+                "width": 1600,
+                "height": 600,
+                "labels": [],
+                "alt": "Diagram: the agent calls the MCP server, the server calls the issue tracker, and real issues come back to the agent"
+              },
+              []
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "On Enterprise plans, admins control and approve which MCP servers connect to your company tools. Each approval covers individual tools, not just the server. That lets your team allow read-only lookups while requiring approval before an agent updates a record."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Connect the fewest servers you need"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "More servers don't make a better agent. Connect only the MCP servers you need, for 3 reasons:"
+          ]
+        ],
+        [
+          "ul",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Smaller security surface:"
+                  ]
+                ],
+                " Every enabled server gives agents another way into a team system."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "More context room:"
+                  ]
+                ],
+                " Every enabled server loads tool definitions before your first prompt."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Cleaner tool selection:"
+                  ]
+                ],
+                " If 2 servers share similar actions, the agent can call the wrong tool."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Curate from the start. Check MCP in Context Usage to see startup token cost. In Customize under MCPs, leave unused servers off until needed. Turn off write or admin tools when you only need read access."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Check what your organization allows"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Before you enable a server, check which MCP tools run without asking you first. Go to Settings > Agents > Execution and Approvals. Under Run Mode, select Auto-Review (with Sandbox) and expand Allowlist Options to see its four allowlists: Command, MCP, Fetch Domain, and Read. The MCP Allowlist lists the MCP tools that run without asking you first."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "In Auto-Review (with Sandbox) mode, allowlisted tools run right away, and Grok Build reviews other calls before they run. When a call looks risky, the agent tries another approach or asks you to approve it. The allowlist holds the tools that skip that check. Your team can also set an allowlist for the whole team. When they do, the team list replaces yours, so a tool you allowed yourself may start asking you again."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Enable a server and watch its tool calls"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Open Customize and select the MCPs filter pill (use the All scope dropdown at the left of the filter row to filter to User scope if needed). Find the MCP server for your issue tracker, turn on its toggle, and open it if you want to toggle individual tools on or off. If the server asks you to sign in, sign in to your issue tracker account. Then click New Chat and give the agent a task that needs the tracker:"
+          ]
+        ],
+        [
+          "gb-prompt-demo",
+          {
+            "title": "List the open issues"
+          },
+          [
+            [
+              "gb-user",
+              {},
+              [
+                "List the open issues from our issue tracker."
+              ]
+            ],
+            [
+              "gb-agent",
+              {},
+              [
+                "The ce-field-demos project in Linear has 3 open issues.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "strong",
+                  {},
+                  [
+                    "LY-001, Bug, High, In Progress"
+                  ]
+                ],
+                ": Suggested credit on dsp_1043 shows $400 instead of the $249 Scale cap",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "strong",
+                  {},
+                  [
+                    "LY-002, Bug, High, Todo"
+                  ]
+                ],
+                ": Clicking Overdue or Needs review does not filter the queue",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "strong",
+                  {},
+                  [
+                    "LY-003, Story, Medium, Todo"
+                  ]
+                ],
+                ": Invoice detail has no control to change customer email",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                "I only read the board and changed nothing in Linear."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "As the agent works, review its tool calls to the MCP server. They show each request the agent sent to the tracker and each result it received."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Each tool call shows up in the chat, and you can expand it to see what the agent sent and what the server returned. You might see a call to list issues with a filter for open issues, followed by the list the tracker returned. If a result looks wrong, the call shows you whether the agent asked the wrong question or the tracker returned the wrong data."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "When the server can't connect"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "When an MCP server fails to connect or returns an authorization error, check 3 things in order:"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Check sign-in."
+                  ]
+                ],
+                " Open Customize, click ",
+                [
+                  "strong",
+                  {},
+                  [
+                    "MCPs"
+                  ]
+                ],
+                ", and verify the server is signed in. Expired tokens are the main cause. Signing in again usually fixes it."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Check network and Virtual Private Network (VPN) access."
+                  ]
+                ],
+                " Internal trackers and docs often need an active VPN or corporate network to reach the endpoint."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Check organization approval."
+                  ]
+                ],
+                " On Teams and Enterprise plans, a blocked server means your admin hasn't approved it or its tools yet. Ask your admin to review it."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Still can't connect? Copy the issue details into a local Markdown file like ",
+            [
+              "code",
+              {},
+              [
+                "issue-notes.md"
+              ]
+            ],
+            " and mention it with ",
+            [
+              "code",
+              {},
+              [
+                "@"
+              ]
+            ],
+            ". The agent can build and test the fix from that file. Post the summary back once you reconnect."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Try this"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Go to Settings > Agents > Execution and Approvals, select Auto-Review (with Sandbox) under Run Mode, and expand Allowlist Options (Command, MCP, Fetch Domain, and Read) to check the MCP Allowlist."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Open Customize, select the MCPs filter pill (and filter by User scope with the All dropdown if needed), turn on the toggle for your issue tracker's MCP server, and review its per-tool toggles if needed."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Click New Chat, and enter the prompt below:"
+              ]
+            ]
+          ]
+        ],
+        [
+          "gb-prompt-demo",
+          {
+            "title": "Read the issue"
+          },
+          [
+            [
+              "gb-user",
+              {},
+              [
+                "Read the issue for <your backlog task> from our issue tracker."
+              ]
+            ],
+            [
+              "gb-agent",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "LY-002, Clicking Overdue or Needs review does not filter the queue"
+                  ]
+                ],
+                " is a High priority bug in Todo.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                "On /invoices, clicking Overdue still shows every invoice and All stays highlighted. On /disputes, Needs review does the same. The issue asks for one fix that covers both pages.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                "It is done when Overdue shows only ",
+                [
+                  "code",
+                  {},
+                  [
+                    "OVERDUE"
+                  ]
+                ],
+                " rows, Needs review shows only ",
+                [
+                  "code",
+                  {},
+                  [
+                    "NEEDS_REVIEW"
+                  ]
+                ],
+                " rows, only the clicked pill is active, and All still lists the full book.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                "The issue names 3 files: ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "components/filter-pills.tsx"
+                  ]
+                ],
+                ", ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "app/invoices/page.tsx"
+                  ]
+                ],
+                ", and ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "app/disputes/page.tsx"
+                  ]
+                ],
+                ". I haven't changed anything yet."
+              ]
+            ]
+          ]
+        ],
+        [
+          "ol",
+          {
+            "start": "4"
+          },
+          [
+            [
+              "li",
+              {},
+              [
+                "Review the tool calls the agent made, and confirm it read the real issue from your tracker. If your team doesn't allow an issue tracker server, practice with another approved server, such as a documentation tool."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "package-your-teams-tool-workflow-as-a-plugin": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "Connecting a server gives every agent access to a tool. It doesn't tell agents how your team wants that tool used. Maybe every bug fix should end with a comment in the tracker that lists the root cause, the fix, and the test that proves it. Without a shared standard, each developer's agent posts something different, and someone has to tidy the tracker afterward. Your backlog task already needs a tracker update, and a plugin makes that update the same every time. A plugin packages the server and the standard together, so every agent works with the tool the same way."
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Choose what goes in a plugin"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "A plugin bundles the pieces that define your team's standard way of working with an external tool. A single plugin can include:"
+          ]
+        ],
+        [
+          "ul",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Model Context Protocol (MCP) servers that connect to your company toolchain"
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Rules that say what must happen"
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Skills that say how to do the work"
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Custom agents for specialized jobs"
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Commands"
+              ]
+            ]
+          ]
+        ],
+        [
+          "figure",
+          {
+            "width": "100%"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/0beb36b530b7b1df1bf2.png",
+                "width": 1640,
+                "height": 820,
+                "labels": [],
+                "alt": "Diagram titled Anatomy of a Plugin showing 1 Plugin as a one-click install bundle in Grok Build branching into 5 components: MCP servers for external tools and data, Rules for scoped project standards, Skills for reusable task workflows, Custom agents for specialized subagents, and Commands for repeatable slash actions."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "One Grok Build plugin bundles MCP servers, rules, skills, custom agents, and commands into a single install."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Because 1 plugin carries all of these, a teammate who installs it gets the whole workflow in 1 step, not a list of setup instructions. Every agent on the team then works with the tool the same way."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "For instance, a bug fix plugin might bundle an MCP server for your issue tracker, a rule that every fix includes a test, and a skill that walks through the fix and posts a comment to the issue. Without the plugin, each teammate connects the server, copies the rule, and installs the skill 1 at a time. With it, they install once."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Find plugins in the Marketplace"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Grok Build shows plugins in 2 places. The public Marketplace lists official plugins that pass review before publication. Your team marketplace lists private plugins your organization builds and shares internally."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "In a team marketplace, admins control who sees each plugin and how it rolls out:"
+          ]
+        ],
+        [
+          "ul",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Optional: You choose whether to install it from Browse Marketplace."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "On by default: It starts enabled for your group. You can turn it off if you don't need it."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Required: It stays active across your group so every agent follows the same company standard."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Check both marketplaces before building a plugin. A teammate may have already built that workflow. Before clicking ",
+            [
+              "strong",
+              {},
+              [
+                "Install"
+              ]
+            ],
+            ", check its bundled MCP servers, rules, and skills for duplicate rules."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Install a plugin"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "To install a plugin from a marketplace, open Customize, select the Plugins filter pill, and click Browse Marketplace. Find the plugin and click Install (use the All scope dropdown at the left of the filter row to filter installed items by User or Project scope). To try a plugin from a teammate or test one locally before anyone shares it, load a local copy from disk instead — ",
+            [
+              "code",
+              {},
+              [
+                "~/.cursor/plugins/local"
+              ]
+            ],
+            " is a folder on your machine rather than an in-app button. On Teams and Enterprise plans, your team must allow local plugin imports first. Then follow these steps:"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Copy the plugin folder into ",
+                [
+                  "code",
+                  {},
+                  [
+                    "~/.cursor/plugins/local"
+                  ]
+                ],
+                " on your machine."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Reload Grok Build."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Open Customize, select the Plugins filter pill, and review the skills, rules, and MCP servers the plugin includes."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Checking the contents shows you exactly what the plugin adds, including any MCP servers it connects. Each plugin can add MCP servers. Uninstall plugins you don't use, so you connect only the servers you need. When you no longer need a plugin, open Customize, select the Plugins filter pill, open the plugin, and click Uninstall."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Run the workflow the plugin defines"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "With the plugin enabled, ask for the work in plain language. For a bug fix plugin, that might look like this:"
+          ]
+        ],
+        [
+          "gb-prompt-demo",
+          {
+            "title": "Run the standard bug fix"
+          },
+          [
+            [
+              "gb-user",
+              {},
+              [
+                "Work on a standard bug fix for the issue where <short description of the bug>."
+              ]
+            ],
+            [
+              "gb-agent",
+              {},
+              [
+                "The standard-bug-fix skill matched ",
+                [
+                  "strong",
+                  {},
+                  [
+                    "LY-002, Clicking Overdue or Needs review does not filter the queue"
+                  ]
+                ],
+                " in Linear, and I moved it to In Progress.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                "The pills linked to ",
+                [
+                  "code",
+                  {},
+                  [
+                    "?state=OVERDUE"
+                  ]
+                ],
+                ", but both pages read ",
+                [
+                  "code",
+                  {},
+                  [
+                    "status"
+                  ]
+                ],
+                " from the URL, so every click fell back to All. I changed ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "components/filter-pills.tsx"
+                  ]
+                ],
+                " to set ",
+                [
+                  "code",
+                  {},
+                  [
+                    "status"
+                  ]
+                ],
+                ". Overdue on /invoices and Needs review on /disputes now show only their rows, and only the clicked pill is active.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                "LY-002 has 3 comments in the team template: the hypothesis, the debugging notes, and the fix summary with PR #51. The PR is open for your review, and the issue stays In Progress until it merges."
+              ]
+            ],
+            [
+              "gb-file",
+              {
+                "name": "components/filter-pills.tsx",
+                "added": "1",
+                "removed": "1"
+              },
+              []
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "The agent finds the issue through the MCP server, fixes the bug, and updates the issue with the team template. Open the issue in your tracker and check that the comment follows the template. If the agent doesn't pick the plugin skill on its own, call the skill by name, such as /standard-bug-fix."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "The template can live in a skill inside the plugin, so everyone's agent posts the same kind of comment. The comment might read: Root cause: the session token expired before the refresh ran. Fix: refresh the token 5 minutes early. Test: added a test that expires the token and checks the refresh."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Try this"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Check the marketplaces for a plugin that covers your backlog task's tracker update, or ask a teammate for one they've built."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Open Customize, select the Plugins filter pill, and click Browse Marketplace to install the plugin — or copy a local plugin folder into ",
+                [
+                  "code",
+                  {},
+                  [
+                    "~/.cursor/plugins/local"
+                  ]
+                ],
+                " on your machine and reload Grok Build."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Review the skills, rules, and MCP servers the plugin includes."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Ask an agent to run the plugin workflow on the issue for your backlog task, and confirm the result in your tracker matches your team's standard without extra instructions. If no plugin exists yet, list the skills, rules, and MCP servers it would need."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "choose-how-to-split-a-task-across-agents": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "A big feature with 1 agent moves 1 step at a time, and you wait on each step before the next can start. Many features break into parts that could move at once, such as a data change, an API, and a user interface (UI). Multiple agents can build those parts in parallel, but only when you split the work well. Most tasks fit 1 of 3 patterns: a pipeline, a coordinator, or a new agent for each part."
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Run dependent steps as a pipeline"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "In a pipeline, agents run one after another: Agent 1, then Agent 2, then Agent 3. Each step depends on the result of the step before it, so each agent starts when the previous one finishes."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "To pass context forward, mention the earlier agent's chat through Chats in the @ menu. For example, Agent 1 investigates a bug and writes up the root cause. Agent 2 mentions the Agent 1 chat and writes the fix. Agent 3 mentions both chats and updates the tests and the changelog. Each agent keeps its own focused window, and none of them repeats the research."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Run independent parts with a coordinator"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "With a coordinator, 1 agent plans the work and hands parts to subagents. For a new feature, Subagent 1 might build a data helper, Subagent 2 the API, and Subagent 3 the UI. The subagents can run in parallel toward a single outcome, and each subagent has its own context window, so the API work doesn't crowd out the UI work. Subagents share your checkout by default. When 2 subagents might edit the same files, you can ask for isolation."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "You stay in charge of the result. The coordinator plans and directs the subagents, and you review the outcome."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "To start, describe the whole task and ask the agent to coordinate it, as in this prompt:"
+          ]
+        ],
+        [
+          "gb-prompt-demo",
+          {
+            "title": "Hand each part to a subagent"
+          },
+          [
+            [
+              "gb-user",
+              {},
+              [
+                "Build the saved searches feature. Split it into a data helper, an API, and the screens, and hand each part to a subagent."
+              ]
+            ],
+            [
+              "gb-agent",
+              {},
+              [
+                "I'm sending a data helper, an API, and the screens to separate subagents now, each with its own files.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                "The data helper is ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "lib/saved-searches.ts"
+                  ]
+                ],
+                ". The API goes under ",
+                [
+                  "code",
+                  {},
+                  [
+                    "app/api/saved-searches/"
+                  ]
+                ],
+                ". The screens go under ",
+                [
+                  "code",
+                  {},
+                  [
+                    "app/saved-searches/"
+                  ]
+                ],
+                ", with ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "components/saved-searches-panel.tsx"
+                  ]
+                ],
+                " and ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "components/save-invoice-search.tsx"
+                  ]
+                ],
+                "."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "In this example, the API and the screens call the data helper, so those parts depend on it. Before you launch dependent parts at once, add the data helper's function names to the plan, so each subagent builds against the same names. If 2 parts might touch the same files, add a line that asks for isolation. With isolation, each subagent works in its own Git worktree, a separate copy of the repository on its own branch, so their edits stay apart until you merge them."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Choose the pattern"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Each pattern fits a different kind of task. Use this table to match your task to a pattern."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "width": "100%"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/15482e557cd2f01a137e.png",
+                "width": 1600,
+                "height": 880,
+                "labels": [],
+                "alt": "Side-by-side diagram: a pipeline of Agent 1, Agent 2, and Agent 3, next to a coordinator handing parts to 3 subagents"
+              },
+              []
+            ]
+          ]
+        ],
+        [
+          "table",
+          {
+            "width": "100%"
+          },
+          [
+            [
+              "thead",
+              {},
+              [
+                [
+                  "tr",
+                  {},
+                  [
+                    [
+                      "th",
+                      {},
+                      [
+                        "If the task..."
+                      ]
+                    ],
+                    [
+                      "th",
+                      {},
+                      [
+                        "Use"
+                      ]
+                    ],
+                    [
+                      "th",
+                      {},
+                      [
+                        "Why"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            [
+              "tbody",
+              {},
+              [
+                [
+                  "tr",
+                  {},
+                  [
+                    [
+                      "td",
+                      {},
+                      [
+                        "Has steps that each need the last step's result"
+                      ]
+                    ],
+                    [
+                      "td",
+                      {},
+                      [
+                        "Pipeline"
+                      ]
+                    ],
+                    [
+                      "td",
+                      {},
+                      [
+                        "Each agent builds on finished work"
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "tr",
+                  {},
+                  [
+                    [
+                      "td",
+                      {},
+                      [
+                        "Has parts that can move at the same time"
+                      ]
+                    ],
+                    [
+                      "td",
+                      {},
+                      [
+                        "Coordinator"
+                      ]
+                    ],
+                    [
+                      "td",
+                      {},
+                      [
+                        "Subagents work in parallel"
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "tr",
+                  {},
+                  [
+                    [
+                      "td",
+                      {},
+                      [
+                        "Has small, well-defined parts"
+                      ]
+                    ],
+                    [
+                      "td",
+                      {},
+                      [
+                        "A new agent for each part"
+                      ]
+                    ],
+                    [
+                      "td",
+                      {},
+                      [
+                        "You skip the setup and run each agent yourself"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Many real features combine 2 patterns. First, use 1 agent to define a shared type or API contract. Then let a coordinator build the route, UI, and tests in parallel."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Not every task needs splitting. For a 1- or 2-file change, a focused agent finishes faster than planning and merging subagent branches."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Split the work so parts don't touch the same files"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Parallel agents work best when their parts touch different files. If 2 subagents edit the same file, their changes can conflict, and you spend your review time untangling them. Split by layer, by component, or by feature area, and give each part its own files. When 2 parts must share a file, run them as a pipeline instead, or keep them in 1 part."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "For instance, a split by layer might give the data part the migration and the model file, the API part the route file, and the screen part the new component. If 2 subagents both edit the same route file, each one writes its own version. You end up with 2 sets of changes to the same lines, and you have to combine them by hand."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Try this"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Open your notes for the backlog task, and list its parts."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Mark each part that needs another part's result before it can start, and note which files each part changes."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Choose a pipeline, a coordinator, or a new agent for each part."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Check your plan. If every part depends on the one before it, use a pipeline. If 2 parallel parts change the same files, combine them, run them in order, or plan to ask for isolation. If the task has only 1 part, pick a bigger one."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "set-up-a-plan-and-subagents-before-you-launch": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "Each parallel agent works from the plan you give it. A clear plan turns into 3 useful pieces of work. A vague plan leaves 3 agents to guess, each in a different way, and you spend your review time reconciling their changes. A little setup before launch gives every subagent the same picture of the goal, the same standards, and clear boundaries."
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Write a plan that splits the work"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Ask an agent to write the plan as a Markdown file in your repository, such as ",
+            [
+              "code",
+              {},
+              [
+                ".cursor/plans/<feature>.md"
+              ]
+            ],
+            ", so you can mention it in a prompt. A good plan covers:"
+          ]
+        ],
+        [
+          "figure",
+          {
+            "width": "100%"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/e57cdde0a5a05559420a.png",
+                "width": 1640,
+                "height": 1032,
+                "labels": [],
+                "alt": "Diagram showing 1 approved plan split into 3 non-overlapping file scopes: Task 1 API route scoped to server route files, Task 2 UI component scoped to frontend component files, and Task 3 Tests scoped to test suite files, flowing into parallel execution with no file collisions."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "Give each parallel task its own file scope so 3 agents can work at once without editing the same files."
+              ]
+            ]
+          ]
+        ],
+        [
+          "ul",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "The goal and how you'll know it's done"
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Each part of the work, such as data, API, and user interface (UI)"
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "The files each part owns"
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "The order for any parts that depend on other parts"
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "The checks to run before you call the work done"
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "The file list matters most. When each part owns its files, subagents can work without editing the same files."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "For instance, a short plan for a saved searches feature might look like this:"
+          ]
+        ],
+        [
+          "ul",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Goal: people can save a search and run it again, and you're done when the new tests pass."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Data: add the saved searches table, owns ",
+                [
+                  "code",
+                  {},
+                  [
+                    "db/migrations"
+                  ]
+                ],
+                " and ",
+                [
+                  "code",
+                  {},
+                  [
+                    "models/saved_search.ts"
+                  ]
+                ],
+                "."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "API: add the save and list endpoints, owns ",
+                [
+                  "code",
+                  {},
+                  [
+                    "routes/searches.ts"
+                  ]
+                ],
+                "."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Screens: add the Save search button, owns ",
+                [
+                  "code",
+                  {},
+                  [
+                    "components/SearchBar.tsx"
+                  ]
+                ],
+                "."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Checks: run the tests and the linter."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "If your issue tracker is connected through a Model Context Protocol (MCP) server, the agent can read the issue and draft the plan from it."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Create custom subagents for specialized jobs"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Some jobs need the same specialized approach every time. Create a custom subagent for each one with /create-subagent. Common examples include building, reviewing, and testing."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "width": "100%"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/5ae8467847b1aad66e39.png",
+                "width": 1640,
+                "height": 1072,
+                "labels": [],
+                "alt": "Diagram titled How custom subagents work. A main agent stays focused on the overall goal and delegates isolated subtasks to specialized subagents, Code Reviewer and Test Runner, each with its own prompt, tools, and clean context, which return a concise summary to the main agent to continue."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "The main agent delegates specialized subtasks to isolated subagents and receives a concise summary back."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Use the /create-subagent slash command to create a new subagent:"
+          ]
+        ],
+        [
+          "gb-prompt-demo",
+          {
+            "title": "Create a reviewer subagent"
+          },
+          [
+            [
+              "gb-user",
+              {},
+              [
+                "/create-subagent Name it rules-reviewer. A reviewer that checks each change against our project rules and flags missing tests."
+              ]
+            ],
+            [
+              "gb-agent",
+              {},
+              [
+                [
+                  "code",
+                  {},
+                  [
+                    "rules-reviewer"
+                  ]
+                ],
+                " is in ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    ".cursor/agents/rules-reviewer.md"
+                  ]
+                ],
+                ".",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                "It checks the change against ",
+                [
+                  "code",
+                  {},
+                  [
+                    ".cursor/rules/"
+                  ]
+                ],
+                " and the product constraints in ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "AGENTS.md"
+                  ]
+                ],
+                ". For behavior changes, it looks for a test that would fail if the change were reverted, and names the test file a missing case should sit beside."
+              ]
+            ],
+            [
+              "gb-file",
+              {
+                "name": ".cursor/agents/rules-reviewer.md"
+              },
+              []
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "The agent saves the subagent as a file with a name, a description, and the instructions it follows. A custom subagent differs from a skill. A skill gives an agent steps to follow. A custom subagent is a separate agent with its own context window that does a whole job and then reports its results."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "A reviewer subagent pays off quickly in parallel work. Add a step to your plan that sends every change to the reviewer, so each subagent's output gets the same check before you see it. You can keep custom subagents as files in your repository, such as ",
+            [
+              "code",
+              {},
+              [
+                ".cursor/agents/rules-reviewer.md"
+              ]
+            ],
+            ", so your team can review and improve them like any other code."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Turn your split into a dispatch skill"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Subagents work at the same time, so every coordinator needs the same answers: how to split the plan, which files each part owns, what to do about a shared file, and when to call the reviewer. Write those answers into a project skill once. Then each coordinator starts from your approach, and you spend less time untangling edits that clash. For a one-time task, you can still describe the split in your prompt and ask the agent to hand each part to a subagent. Turn the split into a skill when you split tasks often, so you don't repeat the same split rules in every prompt."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Use /create-skill, as you did for your first skill, and make this one a project skill:"
+          ]
+        ],
+        [
+          "gb-prompt-demo",
+          {
+            "title": "Create a dispatch skill"
+          },
+          [
+            [
+              "gb-user",
+              {},
+              [
+                "/create-skill for splitting a plan across subagents. Read the plan file. Split the work into parts that can run at the same time, such as a data part, an API part, and a UI part. Give each part its own list of files, and don't let 2 parts own the same file. Tell each subagent to report any change it needs in a shared file instead of making it. If 2 parts need the same file, stop and ask me. Before anything merges, send each finished part to the rules-reviewer subagent. This is a project skill named dispatch-subagents."
+              ]
+            ],
+            [
+              "gb-agent",
+              {},
+              [
+                "The project skill ",
+                [
+                  "code",
+                  {},
+                  [
+                    "dispatch-subagents"
+                  ]
+                ],
+                " is at ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    ".cursor/skills/dispatch-subagents/SKILL.md"
+                  ]
+                ],
+                ". It splits a plan into a data part, an API part, and a UI part that can run at the same time.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                "Each part gets its own file list. A product file belongs to 1 part only.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                "If 2 parts need the same file, the coordinator stops and asks you. It does not launch and it does not pick an owner.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                "A part that needs an edit outside its list adds the request to ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    ".cursor/plans/shared-changes.md"
+                  ]
+                ],
+                " and leaves the file alone.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                "Before anything merges, each finished part goes to the ",
+                [
+                  "code",
+                  {},
+                  [
+                    "rules-reviewer"
+                  ]
+                ],
+                " subagent."
+              ]
+            ],
+            [
+              "gb-file",
+              {
+                "name": ".cursor/skills/dispatch-subagents/SKILL.md",
+                "added": "39",
+                "removed": "16"
+              },
+              []
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Change the parts to fit your own task. The diagram below shows the data, API, and UI split from the skill above, with example file names. A bug fix might split into the code fix, the tests, and the changelog entry. Each of those parts touches different files."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "In the skill, tell the coordinator to send each part to the rules-reviewer subagent. The coordinator calls the subagent you name at that step."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "width": "100%"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/0a9a37e28d14a3fc5588.png",
+                "width": 1600,
+                "height": 1120,
+                "labels": [],
+                "alt": "A plan file goes into the dispatch-subagents skill, which splits it into a data part, an API part, and a UI part. Each part owns its own files: db/migrations, routes/searches.ts, and components/SearchBar.tsx. Every part goes to the reviewer subagent before merge."
+              },
+              []
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Open the skill in ",
+            [
+              "code",
+              {},
+              [
+                ".cursor/skills"
+              ]
+            ],
+            " and check 3 things:"
+          ]
+        ],
+        [
+          "ul",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Every part gets its own list of files, and no file appears twice."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "The skill says what to do when 2 parts need the same file."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "The review step comes before any merge."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Then test the split before anything runs. In the demo app, the plan for resolving disputes is in ",
+            [
+              "code",
+              {},
+              [
+                "resolve-dispute.md"
+              ]
+            ],
+            ". Press Shift+Tab to switch to Plan, and enter this prompt:"
+          ]
+        ],
+        [
+          "gb-prompt-demo",
+          {
+            "title": "Test the split in Plan mode",
+            "mode": "Plan"
+          },
+          [
+            [
+              "gb-user",
+              {},
+              [
+                "@resolve-dispute.md How would you split this plan across subagents? List the parts and files only. Don't start any subagents or edit files."
+              ]
+            ],
+            [
+              "gb-agent",
+              {},
+              [
+                "The plan names 3 parts with separate files, then 2 reviewers after apply.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "strong",
+                  {},
+                  [
+                    "Agent 1, resolve helper"
+                  ]
+                ],
+                ": ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "lib/disputes/resolve.ts"
+                  ]
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "strong",
+                  {},
+                  [
+                    "Agent 2, resolve API route"
+                  ]
+                ],
+                ": ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "app/api/disputes/[id]/resolve/route.ts"
+                  ]
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "strong",
+                  {},
+                  [
+                    "Agent 3, resolution panel UI"
+                  ]
+                ],
+                ": ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "app/disputes/[id]/page.tsx"
+                  ]
+                ],
+                " and ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "components/disputes/resolution-panel.tsx"
+                  ]
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "strong",
+                  {},
+                  [
+                    "After apply"
+                  ]
+                ],
+                ": ",
+                [
+                  "code",
+                  {},
+                  [
+                    "ledgerly-reviewer"
+                  ]
+                ],
+                " checks the combined changes, and ",
+                [
+                  "code",
+                  {},
+                  [
+                    "dispute-verifier"
+                  ]
+                ],
+                " checks the running app."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Use Plan to map the work before any code changes. When the agent finishes, click the Changes tab and confirm no files changed."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Grok Build doesn't block 2 subagents from editing the same file. If 2 parts need the same file, ask for isolation in your prompt."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Use Auto to pick the parent agent's model"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Subagents don't have their own model setting. Each subagent uses the parent agent's model, so the model you pick for the parent covers every part of the plan. With Auto on, you don't pick a model at all."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "On Teams and Enterprise plans with Auto turned on, open the model picker, click Optimize For, and select Balance or Intelligence to have Auto route by task. On plans where Optimize For isn't shown, turn Auto off to choose a specific model or adjust Fast, Context, and Effort in the model picker — pick the model for the parent agent and match it to the hardest part of the plan."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Try this"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Ask an agent to write a plan file for your backlog task, such as ",
+                [
+                  "code",
+                  {},
+                  [
+                    ".cursor/plans/<feature>.md"
+                  ]
+                ],
+                ", with the goal, the parts, the files each part owns, and the checks."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Enter /create-subagent to create a reviewer named ",
+                [
+                  "code",
+                  {},
+                  [
+                    "rules-reviewer"
+                  ]
+                ],
+                " (saved at ",
+                [
+                  "code",
+                  {},
+                  [
+                    ".cursor/agents/rules-reviewer.md"
+                  ]
+                ],
+                ") that checks changes against your project standards, and confirm its instructions in the new file."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Add a step to the plan that sends finished parts to ",
+                [
+                  "code",
+                  {},
+                  [
+                    "rules-reviewer"
+                  ]
+                ],
+                ", and note any part that needs a more capable model."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Read each part on its own and confirm a subagent could finish it without asking you anything. If 2 parts list the same file, give that file to 1 part."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Enter a /create-skill prompt for a project skill named dispatch-subagents that splits your plan into parts that can run at the same time, gives each part its own files, and sends each finished part to the ",
+                [
+                  "code",
+                  {},
+                  [
+                    "rules-reviewer"
+                  ]
+                ],
+                " subagent."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Click New Chat, press Shift+Tab to switch to Plan, and enter the prompt below with your own plan file in place of ",
+                [
+                  "code",
+                  {},
+                  [
+                    "@resolve-dispute.md"
+                  ]
+                ],
+                ":"
+              ]
+            ]
+          ]
+        ],
+        [
+          "gb-prompt-demo",
+          {
+            "title": "Ask how to split the plan",
+            "mode": "Plan"
+          },
+          [
+            [
+              "gb-user",
+              {},
+              [
+                "@resolve-dispute.md How would you split this plan across subagents? List the parts and files only. Don't start any subagents or edit files."
+              ]
+            ],
+            [
+              "gb-agent",
+              {},
+              [
+                "The plan already names three implementers with disjoint files, then two reviewers after apply.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "strong",
+                  {},
+                  [
+                    "Agent 1 — resolve helper"
+                  ]
+                ],
+                ": ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "lib/disputes/resolve.ts"
+                  ]
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "strong",
+                  {},
+                  [
+                    "Agent 2 — resolve API route"
+                  ]
+                ],
+                ": ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "app/api/disputes/[id]/resolve/route.ts"
+                  ]
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "strong",
+                  {},
+                  [
+                    "Agent 3 — Resolution panel UI"
+                  ]
+                ],
+                ": ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "app/disputes/[id]/page.tsx"
+                  ]
+                ],
+                ", ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "components/disputes/resolution-panel.tsx"
+                  ]
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "strong",
+                  {},
+                  [
+                    "After apply"
+                  ]
+                ],
+                ": ",
+                [
+                  "code",
+                  {},
+                  [
+                    "ledgerly-reviewer"
+                  ]
+                ],
+                " and ",
+                [
+                  "code",
+                  {},
+                  [
+                    "dispute-verifier"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "ol",
+          {
+            "start": "7"
+          },
+          [
+            [
+              "li",
+              {},
+              [
+                "Confirm the agent uses the skill, names each part of your plan, gives no 2 parts the same file, and changes no files."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "run-a-task-with-multitask-and-review-the-result": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "You can hand a task with several parts to Grok Build as a coordinator and get on with other work while the parts run. Your attention moves to the step where it counts most: reviewing the combined result before it merges."
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "See what /multitask does for you"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "The ",
+            [
+              "code",
+              {},
+              [
+                "/multitask"
+              ]
+            ],
+            " command runs subagents in parallel instead of waiting in a queue. You can run subagents in 2 modes:"
+          ]
+        ],
+        [
+          "ul",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Shared checkout, the default:"
+                  ]
+                ],
+                " Every subagent edits your current working directory. Use this when parts own separate files and you want 1 diff with no merge step. If 2 subagents edit the same file, 1 can overwrite the other."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Isolated Git worktrees:"
+                  ]
+                ],
+                " Ask for isolation when parts touch the same files or share an interface. Each subagent gets its own branch and working copy. Edits stay separate until the coordinator merges them."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Before running ",
+            [
+              "code",
+              {},
+              [
+                "/multitask"
+              ]
+            ],
+            ", commit or stash unrelated local edits. A clean Git status makes subagent changes obvious when you review the combined diff."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Launch the task"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Click New Chat so the coordinator begins with a clean context window. Then mention your plan. Type the full ",
+            [
+              "code",
+              {},
+              [
+                "/multitask"
+              ]
+            ],
+            " command (or click the Multitask button under the composer) — avoid pressing Tab after typing ",
+            [
+              "code",
+              {},
+              [
+                "/multi"
+              ]
+            ],
+            ", which picks ",
+            [
+              "code",
+              {},
+              [
+                "/multi-model-review"
+              ]
+            ],
+            " instead:"
+          ]
+        ],
+        [
+          "gb-prompt-demo",
+          {
+            "title": "Launch the plan with /multitask"
+          },
+          [
+            [
+              "gb-user",
+              {},
+              [
+                "/multitask @resolve-dispute.md"
+              ]
+            ],
+            [
+              "gb-agent",
+              {},
+              [
+                "The plan names 3 parts with separate files, so they can run at the same time. Launching the 3 implementers now.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "strong",
+                  {},
+                  [
+                    "Agent 1, resolve helper"
+                  ]
+                ],
+                ": ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "lib/disputes/resolve.ts"
+                  ]
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "strong",
+                  {},
+                  [
+                    "Agent 2, resolve API"
+                  ]
+                ],
+                ": ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "app/api/disputes/[id]/resolve/route.ts"
+                  ]
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "strong",
+                  {},
+                  [
+                    "Agent 3, resolution panel"
+                  ]
+                ],
+                ": ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "app/disputes/[id]/page.tsx"
+                  ]
+                ],
+                " and ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "components/disputes/resolution-panel.tsx"
+                  ]
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                "I'll wait for all 3 to finish before anything is applied."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "The coordinator reads the plan, hands each part to a subagent, and starts them. The work runs asynchronously, so you don't need to watch each step."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Each subagent returns its result to the coordinator when the subagent finishes."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "If a subagent stalls on \"Waiting for approval\" with no Allow button, open that subagent's thread to approve or cancel the pending action, or ask the coordinator to stop and rerun that part (and check Settings > Agents > Execution and Approvals so safe read or test commands aren't blocked)."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "If parts of your plan touch the same files or depend on the same code, ask for isolation in plain words in the same prompt:"
+          ]
+        ],
+        [
+          "gb-prompt-demo",
+          {
+            "title": "Ask for isolation"
+          },
+          [
+            [
+              "gb-user",
+              {},
+              [
+                "/multitask @resolve-dispute.md The helper and the API route both depend on the resolveDispute contract, so use isolation and give each subagent its own worktree."
+              ]
+            ],
+            [
+              "gb-agent",
+              {},
+              [
+                "The helper and the route share the ",
+                [
+                  "code",
+                  {},
+                  [
+                    "resolveDispute"
+                  ]
+                ],
+                " contract, so each of the 3 implementers gets its own worktree on its own branch. Launching them now.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "strong",
+                  {},
+                  [
+                    "Agent 1, resolve helper"
+                  ]
+                ],
+                ": ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "lib/disputes/resolve.ts"
+                  ]
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "strong",
+                  {},
+                  [
+                    "Agent 2, resolve API"
+                  ]
+                ],
+                ": ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "app/api/disputes/[id]/resolve/route.ts"
+                  ]
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "strong",
+                  {},
+                  [
+                    "Agent 3, resolution panel"
+                  ]
+                ],
+                ": ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "app/disputes/[id]/page.tsx"
+                  ]
+                ],
+                " and ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "components/disputes/resolution-panel.tsx"
+                  ]
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                "Each prompt carries the same contract, with ",
+                [
+                  "code",
+                  {},
+                  [
+                    "action"
+                  ]
+                ],
+                " as ",
+                [
+                  "code",
+                  {},
+                  [
+                    "accept"
+                  ]
+                ],
+                " or ",
+                [
+                  "code",
+                  {},
+                  [
+                    "decline"
+                  ]
+                ],
+                ", so the route builds against it without waiting for the helper. When all 3 finish, I'll merge the helper, then the API, then the panel."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "If your team always wants isolation, you can put that instruction in a rules file, so every /multitask run follows it."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Track progress with a canvas"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Ask the coordinator to track the run in a canvas. Tell it what to show: each subagent's status, its model, and any file or contract conflicts."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "width": "100%"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/ce335e0a8de8bfd711e7.png",
+                "width": 1640,
+                "height": 832,
+                "labels": [],
+                "alt": "Canvas tracking multitask progress"
+              },
+              []
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "As subagents finish, the coordinator updates the canvas. You see what finished, which model handled each part, and where 2 parts conflict. You skip opening every subagent thread."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Review the combined result"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Parallel work saves time only if the combined result works. Before you merge, check 4 things:"
+          ]
+        ],
+        [
+          "figure",
+          {
+            "width": "100%"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/0f9087a75de1dcea27b8.png",
+                "width": 1640,
+                "height": 640,
+                "labels": [],
+                "alt": "Four-step flow diagram titled Reviewing a combined /multitask result: Complete isolated tasks, Combine changes into 1 review view, Inspect and verify the diff and checks, and Accept or request fixes, with a loop back to Inspect and verify to request targeted fixes."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "Review combined /multitask edits in 1 pass, verify diffs and checks, and loop on targeted fixes before merging."
+              ]
+            ]
+          ]
+        ],
+        [
+          "ul",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Changes:"
+                  ]
+                ],
+                " Read what each subagent changed and confirm it matches the plan."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Git worktrees:"
+                  ]
+                ],
+                " If you used isolation, check each worktree for leftover or unexpected work."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Tests and linters:"
+                  ]
+                ],
+                " Run your test suites and linters to catch regressions."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Cross-agent conflicts:"
+                  ]
+                ],
+                " Look for changes that clash, such as 2 parts that edit the same function in different ways."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "After your own checks, send the work to the ",
+            [
+              "code",
+              {},
+              [
+                "rules-reviewer"
+              ]
+            ],
+            " subagent you created in the previous lesson (the slash command matches the filename in ",
+            [
+              "code",
+              {},
+              [
+                ".cursor/agents/rules-reviewer.md"
+              ]
+            ],
+            "). It checks each change against your project rules and flags missing tests. Call it by name:"
+          ]
+        ],
+        [
+          "gb-prompt-demo",
+          {
+            "title": "Call the reviewer subagent"
+          },
+          [
+            [
+              "gb-user",
+              {},
+              [
+                "/rules-reviewer check my work"
+              ]
+            ],
+            [
+              "gb-agent",
+              {},
+              [
+                "The rules reviewer found 3 changes with no test. It did not edit the tree.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "lib/disputes/resolve.ts"
+                  ]
+                ],
+                " has no assertion. Accept stores a credit capped at the plan price and Decline leaves the credit unchanged, but no test checks either.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "app/api/disputes/[id]/resolve/route.ts"
+                  ]
+                ],
+                " has no assertion. Nothing in ",
+                [
+                  "code",
+                  {},
+                  [
+                    "tests/"
+                  ]
+                ],
+                " calls this route.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "components/disputes/resolution-panel.tsx"
+                  ]
+                ],
+                " has no assertion. Accept and Decline post to the resolve route, and no test checks that request.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                "Catalog prices and the seed were not flagged. This is a first pass."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "You can also ask for the reviewer in plain words. Name the subagent in your request:"
+          ]
+        ],
+        [
+          "gb-prompt-demo",
+          {
+            "title": "Ask for the reviewer in plain words"
+          },
+          [
+            [
+              "gb-user",
+              {},
+              [
+                "Use the rules-reviewer subagent to check my work."
+              ]
+            ],
+            [
+              "gb-agent",
+              {},
+              [
+                "The rules reviewer did not edit the tree. Dispute resolution is in scope. Three behavior changes have no test.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "strong",
+                  {},
+                  [
+                    "Critical"
+                  ]
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "lib/disputes/resolve.ts"
+                  ]
+                ],
+                " has no assertion. ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "app/api/disputes/[id]/resolve/route.ts"
+                  ]
+                ],
+                " has no assertion. ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "components/disputes/resolution-panel.tsx"
+                  ]
+                ],
+                " has no assertion."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "The reviewer checks the changes against the standards you gave it. Treat its findings as a first pass, not a replacement for your own review."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Once the review passes, ask the coordinator to merge each subagent's branch, or merge them yourself the way you'd merge any branch. After the merge, Grok Build cleans up older worktrees on its own, so old copies of the repository don't accumulate."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Try this"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Click New Chat, and type the full ",
+                [
+                  "code",
+                  {},
+                  [
+                    "/multitask"
+                  ]
+                ],
+                " command (avoid pressing Tab after ",
+                [
+                  "code",
+                  {},
+                  [
+                    "/multi"
+                  ]
+                ],
+                ", which picks ",
+                [
+                  "code",
+                  {},
+                  [
+                    "/multi-model-review"
+                  ]
+                ],
+                ") with your plan file — or use the Multitask button under the composer. If parts of the plan share files, ask for isolation in the same prompt. To make sure the coordinator uses your skill, name the skill in the prompt, as shown below:"
+              ]
+            ]
+          ]
+        ],
+        [
+          "gb-prompt-demo",
+          {
+            "title": "Use the dispatch skill"
+          },
+          [
+            [
+              "gb-user",
+              {},
+              [
+                "/multitask @resolve-dispute.md Use the dispatch-subagents skill to split the work."
+              ]
+            ],
+            [
+              "gb-agent",
+              {},
+              [
+                "I'll follow the dispatch skill and the dispute plan, so the work splits into 3 parts with separate files.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "strong",
+                  {},
+                  [
+                    "Helper"
+                  ]
+                ],
+                ": ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "lib/disputes/resolve.ts"
+                  ]
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "strong",
+                  {},
+                  [
+                    "API"
+                  ]
+                ],
+                ": ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "app/api/disputes/[id]/resolve/route.ts"
+                  ]
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "strong",
+                  {},
+                  [
+                    "Panel"
+                  ]
+                ],
+                ": ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "components/disputes/resolution-panel.tsx"
+                  ]
+                ],
+                ", used by the dispute page."
+              ]
+            ]
+          ]
+        ],
+        [
+          "ol",
+          {
+            "start": "2"
+          },
+          [
+            [
+              "li",
+              {},
+              [
+                "Ask the coordinator to update a canvas with each subagent's status, model, and any conflicts. Watch the canvas as the subagents work."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Review the changes, run your test suites and linters, and call your ",
+                [
+                  "code",
+                  {},
+                  [
+                    "rules-reviewer"
+                  ]
+                ],
+                " subagent (matching ",
+                [
+                  "code",
+                  {},
+                  [
+                    ".cursor/agents/rules-reviewer.md"
+                  ]
+                ],
+                ") with the prompt below:"
+              ]
+            ]
+          ]
+        ],
+        [
+          "gb-prompt-demo",
+          {
+            "title": "Call the reviewer"
+          },
+          [
+            [
+              "gb-user",
+              {},
+              [
+                "/rules-reviewer check my work"
+              ]
+            ],
+            [
+              "gb-agent",
+              {},
+              [
+                "The rules reviewer found three missing tests. It did not edit the tree.",
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "strong",
+                  {},
+                  [
+                    "Critical"
+                  ]
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ],
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "lib/disputes/resolve.ts"
+                  ]
+                ],
+                " has no assertion. ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "app/api/disputes/[id]/resolve/route.ts"
+                  ]
+                ],
+                " has no assertion. ",
+                [
+                  "gb-file-ref",
+                  {},
+                  [
+                    "components/disputes/resolution-panel.tsx"
+                  ]
+                ],
+                " has no assertion."
+              ]
+            ]
+          ]
+        ],
+        [
+          "ol",
+          {
+            "start": "4"
+          },
+          [
+            [
+              "li",
+              {},
+              [
+                "Confirm every part matches the plan, tests and linters pass, and every conflict has a fix. If 1 part misses, fix or rerun that part in a new agent instead of restarting the whole task."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Keep directing your agents"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Think back to the typical morning you pictured at the start: 1 agent, the same standards explained again, details pasted by hand. Your agents now start with your team's skills and rules, read your tracker themselves, and split a task while you review 1 combined result."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Pick the next backlog task that fits a pipeline or a coordinator, and run it the same way. Each time, check whether a repeated instruction belongs in a skill and whether a tool workflow belongs in a plugin."
+          ]
+        ]
+      ]
+    ]
+  ]
+}

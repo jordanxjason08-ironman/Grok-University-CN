@@ -1,0 +1,38 @@
+{
+  "title": "Welcome to Grok University",
+  "description": "Free courses, articles, and webinars on Grok Bot and Grok Build, from the SpaceXSI team.",
+  "source": "https://learn.grok.com/",
+  "observedAt": "2026-12-11",
+  "sections": [
+    {
+      "area": "AI Fluency",
+      "route": "ai-fluency",
+      "title": "AI Fluency",
+      "resources": [
+        "ai-foundations",
+        "ai-adoption-maturity-model",
+        "ai-durable-skills-framework"
+      ]
+    },
+    {
+      "area": "Grok Bot",
+      "route": "grok-bot",
+      "title": "Grok Bot",
+      "resources": [
+        "introduction-to-grok-bot",
+        "grok-bot-for-marketing",
+        "grok-bot-best-practices"
+      ]
+    },
+    {
+      "area": "Grok Build",
+      "route": "grok-build",
+      "title": "Grok Build",
+      "resources": [
+        "getting-started-with-grok-build",
+        "directing-agents",
+        "model-selection-token-efficiency"
+      ]
+    }
+  ]
+}

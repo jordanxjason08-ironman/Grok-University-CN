@@ -1,0 +1,2196 @@
+{
+  "set-up-your-chief-of-staff-first": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "Your marketing week brings quick questions, small rewrites, and requests you wish someone else would catch. Before you add specialists, give that work 1 home: a Chief of Staff that serves as your primary bot. It takes your quick asks, checks in with work it can take off your plate, and hands bigger jobs to the specialists you add next. Start your marketing team here, so your quick asks have a home before the specialists arrive."
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Promote your Chief of Staff"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Every Grok Bot account has 1 primary bot, and the app marks it as Main Bot with a star, which helps you find it fast as you add more bots. Grok Bot sets up your first bot after you sign in, and that bot starts as your primary bot. You can promote the one you already rely on, or create a new Chief of Staff bot. Promoting a bot you already use keeps the context it has built, so its proactive work starts from what it already knows."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "className": "photo"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/c8c6ae7be066897afb64.png",
+                "width": 278,
+                "height": 400,
+                "labels": [],
+                "alt": "Sidebar with the primary bot at the top marked by an orange star badge, and 4 other bots listed below it, including Chief of Staff."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "The star badge marks your primary bot at the top of the sidebar."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "To make your Chief of Staff your primary bot:"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Right-click your current primary bot.",
+                [
+                  "figcaption",
+                  {},
+                  [
+                    "Right-click your primary bot, then click Replace with different Bot."
+                  ]
+                ],
+                [
+                  "img",
+                  {
+                    "src": "/course-images/31d4cfe47c6e806eafbf.png",
+                    "width": 366,
+                    "height": 406,
+                    "labels": [],
+                    "alt": "Right-click menu on the primary bot with Unpin, Mark as Unread, Copy conversation ID, Hide from sidebar, and Replace with different Bot. There is no Delete item."
+                  },
+                  []
+                ]
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Click Replace with different Bot."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Click your Chief of Staff.",
+                [
+                  "figcaption",
+                  {},
+                  [
+                    "Choose a primary Bot lists your bots. Click your Chief of Staff."
+                  ]
+                ],
+                [
+                  "img",
+                  {
+                    "src": "/course-images/1c846ad7adedda6f2b0a.png",
+                    "width": 444,
+                    "height": 364,
+                    "labels": [],
+                    "alt": "Choose a primary Bot dialog with a search box, a list of 5 bots including Chief of Staff, and Cancel and Confirm buttons."
+                  },
+                  []
+                ]
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Click Confirm."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Then find the star that marks your Chief of Staff as Main Bot. Your account keeps 1 primary bot at a time, so the app hides Delete on whichever bot holds that role until you replace it. Otherwise, your Chief of Staff works like any other bot. It keeps its own memory, runs routines, and uses the same shared computer and connected apps as the rest of your bots."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "className": "photo"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/d0f2479b52e4631449ec.png",
+                "width": 278,
+                "height": 356,
+                "labels": [],
+                "alt": "Sidebar with Chief of Staff at the top wearing the orange star badge, the previous primary bot beside it, and the other bots below."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "After the swap, the star badge sits on your Chief of Staff at the top of the sidebar."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Tell it what to ask you first"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Give your Chief of Staff a name the same way you would for any bot. Then tell it in chat what it must ask you before it sends, posts, or deletes anything. A bot that volunteers work should still stop for your approval on actions other people see."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Answer its proactive check-ins"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Your other bots work on the asks and routines you give them, while your Chief of Staff acts proactively. It looks across your work for tasks it can take off your plate and offers to handle them. It also suggests ways to get more out of Grok Bot. A few hours before a meeting, it might send you prep notes drawn from your calendar and earlier notes, so you walk in ready without writing a single prompt."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "These suggestions don't count against your usage. When a suggestion fits, say yes and let the bot do the work. When a suggestion misses, reply with a correction, because your Chief of Staff remembers your stable preferences and brings them to its next suggestion."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Send bigger jobs to a specialist"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Your Chief of Staff does most quick work itself, and it hands bigger jobs to your specialists on its own. That makes your Chief of Staff a great home for quick asks and a poor fit for every campaign you own. When 1 bot carries every kind of work, its context gets muddy, and routing everything through it to direct your other bots gets expensive. So let your Chief of Staff hand bigger jobs to your specialists, and @-mention a specialist when you want to direct a handoff yourself."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "className": "photo"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/9c91bc8fcab9be11c98e.png",
+                "width": 988,
+                "height": 340,
+                "labels": [],
+                "alt": "Chief of Staff chat. The learner asks it to start competitor research for a spring launch and hand it to the right specialist. A Messaged Market Researcher label follows, and the Chief of Staff explains what the Market Researcher will look at and that it will share first findings in this chat."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "Your Chief of Staff hands a bigger job to a specialist and tells you who has it."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "split-your-launch-into-bot-jobs": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "Much of your week goes to filling gaps between tools and people. Research lives in a deck, positioning lives in a doc, the page lives in the content management system (CMS), ads live in the ad platform, and results live in analytics. You end up tracking what changed, who still owes a revision, and which claim still needs a source before it goes live. Staff Grok Bot like a marketing team instead, with each bot owning 1 job, so the path from insight to live campaign gets shorter and your energy goes back to the creative choices only you can make."
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Name what coordination costs you"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Coordination shows up in the key performance indicators (KPIs) many marketers already track:"
+          ]
+        ],
+        [
+          "ul",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Time to launch: the days between a request such as \"we need a page and a test\" and a live URL with ads ready."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Brief quality: how often messaging ships without a clear audience, angle, or proof point."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Paid efficiency: click-through rate (CTR), cost per click (CPC), and conversion rate on messaging tests."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Ops load: the hours you spend sorting inbox noise so real requests get an answer the same day."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Compare 1 launch before and after"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Follow 1 launch from competitive research to a live landing page and a read on last week's test. Before bots own the steps, you route every handoff. You chase the researcher for competitive notes, paste them into a brief request, ping web for the page, rebuild context for the media buyer, and reopen analytics on Monday to explain last week's test."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "className": "photo"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/d0d00cb00d9ab875254f.png",
+                "width": 1280,
+                "height": 1053,
+                "labels": [],
+                "alt": "2 columns. Before bots own the steps: you chase the researcher for competitive notes, paste them into a brief request, ping web for the page, rebuild context for the media buyer, and reopen analytics on Monday. Once each bot owns a step: Market Researcher, then Product Marketer, then website ops and performance marketing, then the analyst, and you still decide."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "Before, you route every handoff. Once each bot owns a step, the work moves to your decision point."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Once each bot owns a step, the Market Researcher sends its findings straight to the Product Marketer, so you no longer relay them. The Product Marketer revises the brief in the doc from your comments. Website ops and performance marketing work in parallel, and the analyst returns a winner, spend, CTR, conversion rate, and what to change next. You still decide. The bots move the work to your decision point, and the calls on messaging, publishing, and spend stay with you."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "className": "photo"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/ac8b55715c664e4f3b8f.png",
+                "width": 586,
+                "height": 230,
+                "labels": [],
+                "alt": "Product Marketer chat with a Message from Market Researcher label, followed by the Product Marketer saying it is drafting the positioning brief from the handoff."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "The Product Marketer picks up the findings the Market Researcher sent, with no relay from you."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Staff the work like a marketing team"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Give each job its own bot, the way you'd staff a marketing team: research, product marketing, web, paid, analysis, and ops. Then write a standing brief for each job that says what the bot owns, what it reads, what it returns, and what it never does. A clear brief keeps each bot on 1 job. Bots can message each other, so the Product Marketer can pull the analysis from the researcher without you in the middle."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "className": "photo"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/27e3919fd7111bab9235.png",
+                "width": 278,
+                "height": 704,
+                "labels": [],
+                "alt": "Sidebar with Chief of Staff starred at the top, then Project Manager, Marketing Analyst, Performance Marketer, Website Ops, Product Marketer, Market Researcher, Inbox Receiver, and 3 more bots."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "1 bot for each job, with your Chief of Staff at the top as your primary bot."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Map your next launch"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Pick your next real launch and map each piece of its work to 1 of those 6 jobs. Then mark the jobs you plan to hand off first, starting with research, because research feeds every later step. Your map shows you which bots to add and the order in which the work moves."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "className": "photo"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/f6a63019b5f703cbd4fc.png",
+                "width": 1280,
+                "height": 410,
+                "labels": [],
+                "alt": "6 jobs in a grid: research, product marketing, web, paid, analysis, and ops. Research is highlighted because research feeds every later step."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "Map each piece of your launch to 1 of 6 jobs, and start with research."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "connect-your-marketing-stack-to-bots": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "A chat answer you still have to copy across tabs keeps you in the middle of every handoff. When a bot works in your shared doc, your sheet, and your ad platform, it returns work your team can review in place. So connect the tools where your marketing work already lives, and each bot drafts, builds, and reports in the same places your team reviews."
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Choose a connected app or the computer"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "A bot reaches your tools in 2 ways:"
+          ]
+        ],
+        [
+          "ul",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Add a connected app for each tool that supports it, such as shared docs, team chat, and many ad and analytics tools."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "When a tool offers no connected app, click Bot's computer under Activity in the bot's details panel, click Take control, and sign in once, so the bot can use the tool in its own browser the way you do."
+              ]
+            ]
+          ]
+        ],
+        [
+          "figure",
+          {
+            "className": "photo"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/2bf45896db18eaeb4027.png",
+                "width": 900,
+                "height": 701,
+                "labels": [],
+                "alt": "Connect Apps window with a search box, category filters, and recommended apps such as Slack, Gmail, Google Drive, Notion, and Google Calendar, each with a Connect button. The header shows 24 connected."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "Connect Apps lists the apps your bots can use, with a Connect button on each."
+              ]
+            ]
+          ]
+        ],
+        [
+          "figure",
+          {
+            "className": "photo"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/ff1256c114353e37430e.png",
+                "width": 1674,
+                "height": 1096,
+                "labels": [],
+                "alt": "Bot's computer showing a browser on an empty Google Ads sign-in form, with Watching and Take control buttons at the bottom."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "On the bot's computer, click Take control to sign in to a tool that has no connected app."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Enter passwords and other credentials on the bot's screen, and never paste them into chat. The browser session persists between tasks, so the next task starts with an active sign-in. Connected apps also carry across your bots, so every specialist reaches the same sources once you connect a tool."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "className": "photo"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/38fa251a35b4e9df5f63.png",
+                "width": 563,
+                "height": 481,
+                "labels": [],
+                "alt": "4 Connect cards in chat for Slack, Linear, Google Drive, and Google Calendar, each noting that Grok Bot always asks before making changes."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "A bot can ask you to connect the apps it needs, right in chat."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Match each tool to its result"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Each tool gives a bot a place to do real marketing work and hand back a result you can check:"
+          ]
+        ],
+        [
+          "ul",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Docs: a bot drafts briefs, messaging, and landing outlines, revises from margin comments, and keeps claims sourced."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Sheets: a bot writes ad variants with a hypothesis for every variant, so the media buyer gets a ready messaging test grid."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "CMS or website: a bot builds or updates a landing page from the brief and sends screenshots as it works."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Ad platform: a bot builds the campaign shell and stops before spend, so you approve the budget."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Analytics and ad reporting: a bot reads last week's copy test numbers you paste into chat and names the winner, with CTR, spend, and conversion."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Brand guide and asset library: a bot reads the brand guide for ops changes and never publishes without approval."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Mail, calendar, and Slack: a routine triages inbound requests and routes real tasks, so a draft reply waits before you open the thread."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Start with the tools your launch needs"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "List the tools your next launch touches, and connect those first. A lean set of connections keeps each job's sources clear, and each new bot you add starts from the tools you already connected."
+          ]
+        ]
+      ]
+    ]
+  ],
+  "add-and-customize-1-marketing-template": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "Writing every bot from a blank brief slows down the team you just mapped. Instead, add a role template from the Grok Bot Marketplace and customize it for 1 marketing job. A template gives you a specialist that already carries a job description, approval stops, and first-run setup, so your first real task starts from a working teammate instead of a blank page."
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Pick a template for 1 job"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "A template packages a bot that another person built, and you add it as your own bot. Marketplace templates for marketers include Market Researcher, Product Marketer, Website Ops, Performance Marketer, Marketing Analyst, Project Manager, and a desk for search engine optimization (SEO) and answer engine optimization (AEO) briefs called SEO & AEO Desk. Pick the template that matches 1 job from your launch map. Add templates in the order the work moves, starting with research."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Add it and run first-run setup"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "In the template list, click Add on the template, click Import Bot on the template page, and click Add to Grok Bot. Then run the new bot's first-run setup with your real product site and sources. Real inputs show you right away whether the bot reads your market the way you do."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Customize the standing brief"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Customize the standing brief so it names your product, your competitors, and the place where finished work lands. Those details tie the bot to your product, your brand, and your tools, so its work fits your launch instead of a generic launch."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Start small and correct early"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Start with small access, such as Doc edits and draft replies, and add ad account write access later. Then give the bot 1 real task and correct anything it misses before you add the next template. Tell the bot each lasting correction in chat as a standing preference, so the next run starts closer to right."
+          ]
+        ]
+      ]
+    ]
+  ],
+  "try-it-start-your-chief-of-staff": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "Start with a small win on your real work:"
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "ul",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Make your Chief of Staff your primary bot, and find the star that marks it as Main Bot."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Tell it in chat what it must ask you before it sends, posts, or deletes anything."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "When it sends its next proactive check-in, answer with a yes or a correction."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "find-positioning-gaps-against-competitors": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "Competitive notes that sit in a slide rarely reach the brief on time, so your positioning starts from memory instead of evidence. The Market Researcher studies your product site and your market, finds your competitors, reads their marketing sites, and summarizes their positioning. It returns the gaps your positioning can target, with a screenshot of each competitor site, and then hands the analysis to the Product Marketer. Run it on your real product, and your campaign story starts from proof."
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Ask for gaps with proof"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Your researcher reads competitor sites the way you would and brings back gaps with proof. Copy this prompt, and replace the placeholder with your product site:"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Study <product site> and our market. Find our competitors, read their marketing sites, and summarize their positioning. Return the gaps our positioning can target, with a screenshot of each competitor site. Post the analysis here. When you finish, give the analysis to the Product Marketer. Tell it to draft a positioning brief in its chat: go-to-market plan, one-liners by angle, packaging, value statements, and a paid landing page. Nothing publishes until I say so."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "The last line keeps publishing behind your yes, so the researcher can hand off its analysis without releasing anything."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Run the researcher on your product"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Follow these steps on your real product:"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Paste the prompt into the Market Researcher chat, with your product site in place of the placeholder."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Watch the bot open competitor sites in its own browser.",
+                [
+                  "figcaption",
+                  {},
+                  [
+                    "Watch the bot's computer browse a competitor site. Click Take control if you need to step in."
+                  ]
+                ],
+                [
+                  "img",
+                  {
+                    "src": "/course-images/668fb3fb94b9dbca3b33.png",
+                    "width": 1682,
+                    "height": 1102,
+                    "labels": [],
+                    "alt": "Bot's computer view of a browser open on a competitor's documentation site, with Watching and Take control buttons at the bottom."
+                  },
+                  []
+                ]
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Review the gaps and screenshots it returns in chat.",
+                [
+                  "figcaption",
+                  {},
+                  [
+                    "The researcher posts the gaps your positioning can target, with a screenshot of each competitor site below."
+                  ]
+                ],
+                [
+                  "img",
+                  {
+                    "src": "/course-images/612940cf1529387705f1.png",
+                    "width": 563,
+                    "height": 710,
+                    "labels": [],
+                    "alt": "Market Researcher chat reply listing five positioning gaps in bold, followed by three competitor site screenshots."
+                  },
+                  []
+                ]
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Check each gap against its screenshot."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Correct 1 gap the bot got wrong or missed.",
+                [
+                  "figcaption",
+                  {},
+                  [
+                    "Send a correction in chat, and the researcher redoes that gap."
+                  ]
+                ],
+                [
+                  "img",
+                  {
+                    "src": "/course-images/d0bbe2c545f3529eaf0a.png",
+                    "width": 980,
+                    "height": 211,
+                    "labels": [],
+                    "alt": "Market Researcher chat. The learner corrects the free plan to 2 seats instead of 3, and the bot replies with gap 3 redone for 2 seats on the free plan."
+                  },
+                  []
+                ]
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Confirm that the bot sent its analysis to the Product Marketer.",
+                [
+                  "figcaption",
+                  {},
+                  [
+                    "The researcher confirms it passed the analysis to the Product Marketer."
+                  ]
+                ],
+                [
+                  "img",
+                  {
+                    "src": "/course-images/60cf5d1de38f3f6e3478.png",
+                    "width": 571,
+                    "height": 172,
+                    "labels": [],
+                    "alt": "Market Researcher chat with a Messaged Product Marketer label and a reply saying it passed the analysis to the Product Marketer and that nothing publishes until you say so."
+                  },
+                  []
+                ]
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Let the analysis move without you"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "When the researcher hands its analysis straight to the Product Marketer, you skip pasting it into another chat. Your positioning gets a sourced starting point, and you spend your time checking gaps instead of relaying them."
+          ]
+        ]
+      ]
+    ]
+  ],
+  "turn-doc-comments-into-a-revised-brief": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "Paid can't launch on soft claims, and feedback scattered across Slack threads and meeting notes slows every revision. The Product Marketer turns the research into a positioning brief in your shared doc: a go-to-market plan, one-liners by angle, packaging, value statements, and a paid landing page. You review the brief the way you review a teammate's draft, and the bot handles the rewrite."
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Comment as you would for a colleague"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Leave margin comments in the doc the way you comment for a colleague, such as \"Lean into this,\" \"Source this claim,\" and \"Cut the second one-liner.\" Comments keep feedback next to the text it targets, so none of it gets lost in Slack threads or meeting notes."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "className": "photo"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/c5d9cc054c3cf8fd014e.png",
+                "width": 1280,
+                "height": 805,
+                "labels": [],
+                "alt": "Shared brief for a fictional desk lamp with 3 highlighted passages and 3 margin comments: Lean into this, Source this claim, and Cut the second one-liner."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "Leave margin comments the way you would for a colleague."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Send 1 revision message"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Next, send 1 message that asks the Product Marketer to work through each comment, revise the doc in place, finish the landing outline, and write search ad variants with a hypothesis for each in your sheet:"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "I put comments in <shared doc>. Go through each comment, use the feedback in an updated draft, and revise the doc in place. Also build the full outline of the paid landing page. Write search ad variants that test the copy angles against each other, with a hypothesis for each variant, in <sheet>. Give each product claim a source: a docs page, a changelog entry, or a customer quote. If a claim has no source, flag it and do not change it. Reply here when you resolve the comments. Nothing publishes until I say so."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "The source rule keeps every product claim honest before it reaches an ad. A claim without a source stays flagged and unchanged, so you see exactly which claims still need proof."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Review the revision side by side"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Follow these steps on a real brief:"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Add 3 margin comments to the brief."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Send the revision prompt to the Product Marketer.",
+                [
+                  "figcaption",
+                  {},
+                  [
+                    "The Product Marketer reports what it changed: 2 comments resolved, and the unsourced claim left open."
+                  ]
+                ],
+                [
+                  "img",
+                  {
+                    "src": "/course-images/9ec2d6d92502ddcf9620.png",
+                    "width": 980,
+                    "height": 1150,
+                    "labels": [],
+                    "alt": "Product Marketer chat with a revision request and a reply that lists Cut the second one-liner and Lean into this as resolved, Source this claim as still open, and 1 tension to review."
+                  },
+                  []
+                ]
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Open the revised doc and the ad variant sheet side by side.",
+                [
+                  "figcaption",
+                  {},
+                  [
+                    "The revised brief sits on the left and the ad variant sheet on the right, so you can compare them line by line."
+                  ]
+                ],
+                [
+                  "img",
+                  {
+                    "src": "/course-images/c5c6ecc0743fa66dfe70.png",
+                    "width": 1920,
+                    "height": 1160,
+                    "labels": [],
+                    "alt": "2 browser windows side by side: the revised brief in a doc on the left, and the ad variant sheet with Angle, Headline, and Hypothesis columns on the right."
+                  },
+                  []
+                ]
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Look at flagged claims first, and add a source for each, because paid can't launch until every claim has proof.",
+                [
+                  "figcaption",
+                  {},
+                  [
+                    "A claim with no source stays unchanged and marked as needing one, and its comment stays open."
+                  ]
+                ],
+                [
+                  "img",
+                  {
+                    "src": "/course-images/f9a0d4af2a31601ba6b0.png",
+                    "width": 1460,
+                    "height": 845,
+                    "labels": [],
+                    "alt": "Revised brief with the 40% eye strain claim unchanged and marked need: source, test method, and date. The Comments panel shows Source this claim still open and the other 2 comments resolved."
+                  },
+                  []
+                ]
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Check that the ad variants in the sheet match the revised brief.",
+                [
+                  "figcaption",
+                  {},
+                  [
+                    "Each row gives an angle, a headline, and the hypothesis it tests."
+                  ]
+                ],
+                [
+                  "img",
+                  {
+                    "src": "/course-images/ca4c9c26fb2b1b2edf86.png",
+                    "width": 1130,
+                    "height": 312,
+                    "labels": [],
+                    "alt": "Ad variant sheet with Angle, Headline, and Hypothesis columns and 3 rows: Calm desk (lead), Works with you, and Eye comfort."
+                  },
+                  []
+                ],
+                [
+                  "br",
+                  {},
+                  []
+                ]
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "build-the-page-and-paused-ad-shell": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "Pages that wait on copy and ads that wait on the page link stretch your time to launch. Once you approve the brief, 2 bots can build at the same time. A website ops bot builds the paid landing page from the brief and sends screenshots as it works, while a performance marketer bot builds the campaign shell in the ad platform and stops before spend. With Always Ask rules on publishing and spend, both bots stop and ask you first, so neither goes live until you say yes."
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Hand off the approved brief"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Send the approved brief and landing outline to the website ops bot, and ask the performance marketer bot to build the campaign shell from the approved ad variants. Running both builds in parallel shortens the wait between a final brief and a launch-ready page and campaign."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Review both builds before you approve"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Follow these steps with your approved brief:"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Send the approved brief to both bots."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Review the page screenshots while the website ops bot builds the page."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Review the paused campaign shell in the ad platform."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Open an approval card, and click Allow or Not now for the action it shows."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "When no host is connected, the bot asks in chat whether to publish the page and offers 2 choices: A Approve publishing or B Not yet. When no ad account is connected, the bot explains what has to happen before it can spend and asks in chat how you want to go ahead."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Approve actions one at a time, and only after you have seen the work each action releases."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Keep spend and publishing gated"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Keep spend and publishing behind Always Ask rules, so the budget and every publish stay in your hands while the bots carry the build work."
+          ]
+        ]
+      ]
+    ]
+  ],
+  "make-the-call-from-a-campaign-readout": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "Analytics often finds the story only after the next launch has started, so last week's test can't shape this week's choices. Paste last week's copy test numbers into chat, and the analyst bot returns the winner, spend, click-through rate (CTR), conversion rate, and what to change next, right in chat. Put the readout on a routine, and you get Monday metrics in chat once the bot has the week's numbers."
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Ask for last week's readout"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Paste last week's copy test numbers into the analyst bot's chat. Then read the winner, spend, CTR, and conversion rate it returns, along with what it recommends you change next."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "className": "photo"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/127a44f2a8ad23a08b00.png",
+                "width": 975,
+                "height": 973,
+                "labels": [],
+                "alt": "Analyst bot chat. Variant B wins, followed by a table of spend, CTR, CPC, conversion rate, sign-ups, and cost per sign-up for 2 variants, and 4 numbered questions about what to change next."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "The analyst names the winner with spend, CTR, conversion rate, and what to decide next."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Put the readout on a routine"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Ask the analyst bot in chat for a routine that delivers the readout every Monday at 8:00 AM. A schedule matches a weekly test cycle. When a new campaign launches, ask for a readout in chat to get an early read on new work."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "className": "photo"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/6b9ac7be24321f761011.png",
+                "width": 975,
+                "height": 328,
+                "labels": [],
+                "alt": "Analyst bot chat. The learner asks for a routine every Monday at 8:00 AM, a Created routine label for Monday variant readout appears, and the bot confirms the schedule."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "Ask once, and the analyst sets up a routine for every Monday at 8:00 AM."
+              ]
+            ]
+          ]
+        ],
+        [
+          "figure",
+          {
+            "className": "photo"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/a4f1e543c9f24cb75a47.png",
+                "width": 292,
+                "height": 242,
+                "labels": [],
+                "alt": "Upcoming list with Monday variant readout, every Monday at 8:00 AM, toggled on, and 3 paused routines below it."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "The new routine shows under Upcoming with its toggle on."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Make the call yourself"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "The bot recommends, and you approve. Decide yourself whether to scale, cut, or test. Keep the analyst away from changes to live ads, bids, and budgets, so a readout never turns into a change you didn't review."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "className": "photo"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/f28f21db633bb9adb6b9.png",
+                "width": 975,
+                "height": 165,
+                "labels": [],
+                "alt": "Analyst bot chat. The learner adds a standing rule to never change live ads, bids, or budgets, and the bot confirms that it only reads and reports."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "A standing rule keeps the analyst away from live ads, bids, and budgets."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "try-it-find-your-positioning-gaps": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "Start with a small win on your own product:"
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "ul",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Add the Market Researcher."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Ask it for competitors and gaps on your real product site."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Correct anything it misses."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "try-it-revise-a-real-brief": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "Then build on that win with an intermediate step:"
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "ul",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Add the Product Marketer."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Connect your shared docs."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Run 1 comment-to-revision loop on a real brief."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "run-campaigns-through-1-project-manager-bot": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "Once your specialists work, choosing the next bot, pasting context, and chasing status cost you the most time. You juggle 5 chats and try to remember which bot has the latest brief. A Campaign Project Manager takes over that coordination. It studies how each specialist works and where you corrected them, runs campaigns end to end, messages the other bots, and reports to you with screenshots and progress. Campaign work gets 1 owner, your hours go to judgment, and spend and publishing still wait for your yes."
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Direct the chain yourself first"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Direct the specialist chain yourself twice before you add the project manager. Those runs give it your corrections to study, so it learns where you stepped in and how you like the work done."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Add the Project Manager template"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "In the template list, click Add on the Project Manager template, click Import Bot on the template page, and click Add to Grok Bot. Then send the new bot this prompt, with your product in place of the placeholder:"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Study and talk to each bot on my marketing team. Name the role of each bot in a campaign. Read my conversations with them and find each place where I had to step in, give guidance, or give feedback. Use that in how you work with them. Then start 3 new campaigns for <product> and run them from start to end. Send me screenshots and progress updates so I stay informed. From now on, you are my only point of contact for campaigns. I talk to you, and you talk to them. Keep every approval stop the specialists already have. Nothing spends or publishes until I say yes."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "The prompt tells the project manager to keep every approval stop the specialists already have, so handing off coordination never hands off your approvals."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Send campaign asks to the project manager"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Your Chief of Staff stays your primary bot and hands campaign work to the project manager. Send campaign asks straight to the project manager too, which keeps your Chief of Staff's context clean for quick asks and triage."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Review progress in 1 place"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Review the project manager's screenshots and progress updates instead of 5 specialist chats. You see the whole campaign in 1 thread and step in only at the decisions that need you."
+          ]
+        ]
+      ]
+    ]
+  ],
+  "triage-your-ops-queue-with-bots": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "Noise buries real requests such as landing page changes, asset asks, and pings that ask whether a page is live, and drafts start only when you finally read the thread. An Inbox Receiver reads the queue, sorts each thread into task, for your information (FYI), or ignore, and sends the list to the Chief of Staff you set up first. With triage on a routine, a draft waits for you before you open the request, and nothing goes back to the requester until you say yes."
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Set up the receiver"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "The Inbox Receiver reads new items in your mail, calendar, texts, and team chat. Ask it in chat for a routine that runs each weekday at 9:00 AM and 1:00 PM, and limit it to reading and summarizing, with no replies, archiving, or deleting. Send the receiver this prompt:"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Each weekday at 9:00 AM and 1:00 PM, read all new items in my mail, calendar, texts, and team chat. Message the Chief of Staff with each new thread, 1 line for each thread. Say if you think it is a task, an FYI, or an item to ignore. Never reply to a person. Never archive or delete."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Before the receiver saves the routine, a card asks \"Allow Inbox Receiver to save a routine?\" and shows Paused by your Ask first rule. Click Allow to save it. The routine then runs each weekday around 9:00 AM and 1:00 PM, give or take 15 minutes."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "className": "photo"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/eb95f1e63187f37dad42.png",
+                "width": 580,
+                "height": 620,
+                "labels": [],
+                "alt": "Inbox Receiver chat with sample threads sorted into Task, FYI, and Ignore, and an approval card asking to allow Inbox Receiver to save a routine, with Not now and Allow buttons."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "Before it saves the weekday routine, the receiver asks you to allow it."
+              ]
+            ]
+          ]
+        ],
+        [
+          "figure",
+          {
+            "className": "photo"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/8bd13b01ad17e40b0d83.png",
+                "width": 665,
+                "height": 335,
+                "labels": [],
+                "alt": "Inbox Receiver chat with a Created routine label and a reply saying the triage runs weekdays around 9 AM and 1 PM ET and never replies, archives, or deletes, followed by a question asking which email to connect."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "The routine runs each weekday around 9:00 AM and 1:00 PM and only reads your mail."
+              ]
+            ]
+          ]
+        ],
+        [
+          "figure",
+          {
+            "className": "photo"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/c31672b83c4b24fa538e.png",
+                "width": 306,
+                "height": 515,
+                "labels": [],
+                "alt": "Inbox Receiver panel with the Weekday email triage routine under Upcoming, toggled on."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "The triage routine shows under Upcoming in the receiver's panel."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Let your Chief of Staff route tasks"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Then tell your Chief of Staff how to handle each thread the receiver sends:"
+          ]
+        ],
+        [
+          "figure",
+          {
+            "className": "photo"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/1b0ca9712210fd3d212d.png",
+                "width": 670,
+                "height": 488,
+                "labels": [],
+                "alt": "Chief of Staff chat with a message from Inbox Receiver listing sample threads under Task, FYI, and Ignore."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "Your Chief of Staff gets 1 line per thread, sorted into task, FYI, or ignore."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "When the receiver messages you, read each full thread and decide: task, FYI, or ignore. For each task, name the deliverable. Send the task with the context to the specialist that owns it. When a specialist returns a draft, send the draft to me. Nothing publishes and nothing goes back to the requester until I say yes."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Your Chief of Staff routes each task to 1 specialist that can finish it. A landing page change request goes to a website ops bot that checks the brand guide and the current page."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "className": "photo"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/51fd7b6e91517f929465.png",
+                "width": 960,
+                "height": 880,
+                "labels": [],
+                "alt": "Flow from top to bottom: Inbox Receiver sorts each thread into task, FYI, or ignore. Chief of Staff sends the task to the specialist that owns it. Specialist returns a draft. You: nothing goes back to the requester until you say yes."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "Each task moves from the Inbox Receiver to your Chief of Staff and on to a specialist, and the draft waits for your yes."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Review every draft first"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "When a task needs a reply, ask your Chief of Staff in chat to have the specialist that owns it draft one. Your Chief of Staff shows you the draft and asks whether it's good to go, with Approve as written and Make changes first as choices. Review every draft before anything publishes or goes back to the requester. You start each request from a ready draft, and the reply still waits for your yes."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "className": "photo"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/6cf0200b12ebbca0d36d.png",
+                "width": 996,
+                "height": 988,
+                "labels": [],
+                "alt": "Chief of Staff chat. The learner asks for a draft reply, the Chief of Staff messages Product Marketer, then shows the draft email and asks whether it is good to go, with Approve as written and Make changes first."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "The specialist's draft comes back to you, and nothing goes to the requester until you approve it."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "guard-spend-publishing-and-sends": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "A bot with ad platform and site access can spend money and change what customers see. As your bot team grows, gate those actions, so you protect your budget and brand accuracy while the bots keep the rest of the work moving. Decide which marketing actions stay gated and when a bot earns more trust."
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Keep Auto-review on and add rules"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Auto-review rates each proposed action for risk and stops the risky ones on its own, and your Always Ask and Allow without Asking rules change what it does for the actions you name. An Always Ask rule stops every matching action. Keep Auto-review on, then add Always Ask rules for these actions:"
+          ]
+        ],
+        [
+          "ul",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Ad spend"
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Page publish"
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Customer relationship management (CRM) writes"
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Outbound sends"
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Let trust come before Allow without Asking"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "An Allow without Asking rule lets a matching action continue when Auto-review finds no other reason to stop. Add an Allow without Asking rule only after you have seen the bot do a matching action correctly. When a bot proposes a stopped action, click Allow or Not now on the approval card, and approve stopped actions one at a time."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Check team and enterprise controls"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "On a team plan, admins can limit the sites and downloads your bots use. Check the team rules, connected app policy, and local execution limits your admin set. On Grok Bot for Enterprise, your organization gets access, network, and audit controls built for larger teams."
+          ]
+        ]
+      ]
+    ]
+  ],
+  "try-it-hand-off-1-real-campaign": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "Finish with an advanced practice run on 1 real campaign:"
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Add website ops, performance marketing, and the analyst for the campaign."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Direct the chain yourself twice."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Hand the campaign to the Campaign Project Manager."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Keep spend and publishing behind approval the whole time."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ]
+}

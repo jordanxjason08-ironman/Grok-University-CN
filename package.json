@@ -1,0 +1,29 @@
+{
+  "name": "grok-learning-zh",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Independent bilingual learning site for Grok University with Mandarin dubbing tools.",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 4189 --strictPort",
+    "build": "node tools/build-site.mjs",
+    "start": "node server/main.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "ip2region": "4.0.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "vite": "8.4.2"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jordanxjason08-ironman/Grok-University-CN.git"
+  }
+}

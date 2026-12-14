@@ -1,0 +1,63 @@
+@layer learning {
+  .narration {
+    margin:0 0 15px;
+    padding:10px 14px 14px;
+    border:1px solid var(--line);
+    border-radius:16px;
+    font-size:14px;
+    line-height:1.35;
+    background:var(--paper);
+    text-align:left;
+  }
+  .lesson-heading .narration { margin:20px 0; max-width:580px; }
+  .narration-top { display:flex; align-items:center; justify-content:space-between; gap:8px; margin:0 3px 6px; }
+  .narration-top strong { font-size:15px; font-weight:600; }
+  .narration p { font-size:13px; line-height:1.55; margin:8px 3px 0; }
+  .sound-choice { position:relative; display:inline-flex; align-items:center; justify-content:center; gap:3px;
+    min-height:32px; font-size:12px; color:var(--muted); white-space:nowrap; cursor:pointer; }
+  .sound-choice svg { width:14px; height:14px; }
+  .sound-choice select { appearance:none; padding:0; border:0; min-height:0; position:absolute; opacity:0; inset:0; height:100%; width:100%; }
+  .sound-choice:focus-within { outline:2px solid currentColor; outline-offset:2px; border-radius:5px; }
+  .sound-bar { display:flex; align-items:center; gap:4px; border-radius:100px;
+    padding:4px 8px; min-height:40px; font-size:12px; font-variant-numeric:tabular-nums; background:var(--surface); }
+  .sound-bar button { display:grid; place-items:center; padding:0; flex:0 0 28px; border:none; background:none;
+    height:32px; border-radius:50%; }
+  .sound-bar svg { width:17px; height:17px; }
+  .sound-bar .speed { min-width:32px; padding-right:3px; font-size:13px; color:inherit; }
+  .sound-time { white-space:nowrap; }
+  .sound-bar input {
+    --fill:linear-gradient(to right,var(--text) 0 var(--heard),#a4a4a4 var(--heard) 100%);
+    appearance:none; background:transparent; margin:0 3px; flex:1; min-width:26px; width:0;
+    height:32px; cursor:pointer; padding:0; border:0; accent-color:var(--text);
+  }
+  .sound-bar input::-webkit-slider-runnable-track { height:3px; border-radius:6px; background:var(--fill); }
+  .sound-bar input::-webkit-slider-thumb { appearance:none; height:11px; width:11px; margin-top:-4px; background:var(--text); border-radius:50%; }
+  .sound-bar input::-moz-range-track { height:3px; border-radius:6px; background:var(--fill); }
+  .sound-bar input::-moz-range-thumb { width:11px; height:11px; border:0; background:var(--text); border-radius:50%; }
+  @media(hover:hover) {
+    .sound-choice:hover { color:var(--text); }
+    .sound-bar button:hover { background:#e5e5e5; }
+  }
+  @media(min-width:801px) {
+    .lesson-sidebar:has(.narration) .lesson-list { max-height:calc(100dvh - 232px); min-height:122px; }
+  }
+  @media(min-width:801px) and (max-width:1150px) {
+    .desktop-audio .narration { padding-inline:9px; }
+    .desktop-audio .sound-bar { gap:2px; padding-inline:4px; font-size:11px; }
+    .desktop-audio .sound-bar .speed { font-size:12px; }
+  }
+  @media(max-width:800px) {
+    .lesson-heading .narration { max-width:none; margin:16px 0; padding:8px 12px 12px; }
+    .sound-choice { min-height:36px; font-size:13px; }
+    .sound-bar button { flex-basis:36px; height:36px; }
+    .sound-bar .speed { min-width:36px; }
+  }
+  @media(max-width:350px) {
+    .lesson-heading .narration { padding-inline:8px; }
+    .sound-bar { padding-inline:4px; gap:2px; }
+    .sound-bar button { flex-basis:31px; }
+  }
+  @media(forced-colors:active) {
+    .sound-bar input { appearance:auto; }
+  }
+}

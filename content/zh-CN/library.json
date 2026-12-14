@@ -1,0 +1,1866 @@
+[
+  {
+    "slug": "ai-adoption-maturity-model",
+    "title": "AI 应用成熟度模型",
+    "description": "从行内建议到统筹智能体团队，了解与 AI 协作的五个阶段。",
+    "type": "Article",
+    "kind": "article",
+    "area": "AI Fluency",
+    "cover": "/course-images/2e5f2fa720b4865ee9d6.png",
+    "detailImage": "/course-images/9f2d52ef1c1e4cb96ee4.png",
+    "updatedAt": "2026-12-11T12:07:37.958Z",
+    "rating": 96.51785714285714,
+    "badge": false,
+    "source": "https://learn.grok.com/courses/ai-adoption-maturity-model",
+    "sections": [
+      {
+        "id": "df975a82-e053-4778-acbb-1d3806616980",
+        "title": "正文",
+        "lessons": [
+          {
+            "id": "3d2be87a-3bc8-46e1-9f6f-00caf66fdeef",
+            "slug": "main",
+            "title": "正文",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/article/ai-adoption-maturity-model",
+            "sectionTitle": "正文",
+            "audio": true,
+            "video": false,
+            "kind": "article"
+          }
+        ]
+      }
+    ],
+    "lessonCount": 1
+  },
+  {
+    "slug": "ai-durable-skills-framework",
+    "title": "AI 持久能力框架",
+    "description": "掌握使用 AI 工具和智能体所需的能力，在 AI 参与工作时保持清晰思考。",
+    "type": "Article",
+    "kind": "article",
+    "area": "AI Fluency",
+    "cover": "/course-images/bc2c3caee0836fb1631b.png",
+    "detailImage": "/course-images/5cd1cee5de60529ba887.png",
+    "updatedAt": "2026-12-11T12:13:45.339Z",
+    "rating": 96.27450980392157,
+    "badge": false,
+    "source": "https://learn.grok.com/courses/ai-durable-skills-framework",
+    "sections": [
+      {
+        "id": "c79d2f61-a51c-49da-b346-371bce3db297",
+        "title": "正文",
+        "lessons": [
+          {
+            "id": "e62b8d5c-658b-4392-bac8-ca29b3e2bffa",
+            "slug": "main",
+            "title": "正文",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/article/ai-durable-skills-framework",
+            "sectionTitle": "正文",
+            "audio": false,
+            "video": false,
+            "kind": "article"
+          }
+        ]
+      }
+    ],
+    "lessonCount": 1
+  },
+  {
+    "slug": "ai-foundations",
+    "title": "AI 基础",
+    "description": "了解模型如何生成回答，学习选择模型、识别幻觉、理解 Token 成本、管理上下文，并把工作交给智能体。",
+    "audience": "希望在工作中使用 AI 的人。刚接触 AI 的读者可以从模型如何生成回答学起，逐步用到日常工作中。有经验的读者也可以系统梳理模型选择、幻觉、Token、上下文、工具调用和智能体。",
+    "overview": "《AI 基础》从模型怎样生成回答讲起，帮助你把 AI 用到日常工作中，尤其是软件开发。你将学习如何选择模型、识别幻觉、理解 Token 和管理上下文，再逐步了解工具调用与智能体。这些方法适用于多种产品，你可以直接用手头的工具练习。",
+    "outcomes": [
+      "解释 AI 如何生成回答，以及为什么同一个提示词可能得到不同的结果。",
+      "根据能力、速度、成本和能接收的输入类型（文字、图片、语音、视频等）选择合适的模型。",
+      "识别模型幻觉，包括代码中看似合理的错误，并说明模型的其他局限。",
+      "理解 Token 和用量统计，了解输入、输出和流式生成如何影响成本。",
+      "把上下文当作模型的工作记忆，判断哪些信息值得放进去。",
+      "解释工具调用和智能体循环工作的原理，判断哪些任务适合交给智能体。"
+    ],
+    "type": "eLearning",
+    "kind": "courseGroup",
+    "area": "AI Fluency",
+    "cover": "/course-images/6b798ad6de0c241a0a29.png",
+    "detailImage": "/course-images/8efe800e6eced130b4dc.png",
+    "updatedAt": "2026-12-08T19:19:12.110Z",
+    "rating": null,
+    "badge": true,
+    "source": "https://learn.grok.com/courses/ai-foundations",
+    "sections": [
+      {
+        "id": "e5b0d171-fe34-4762-8e70-dd2fa52517c4",
+        "title": "主题",
+        "lessons": [
+          {
+            "id": "442deb22-895c-4591-9d6f-09082de696b5",
+            "slug": "intro-to-ai-models",
+            "title": "认识 AI 模型",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/ai-foundations/topics/intro-to-ai-models",
+            "sectionTitle": "主题",
+            "audio": false,
+            "video": true,
+            "kind": "lesson"
+          },
+          {
+            "id": "07765ea8-7b5e-446a-8b20-65f26edb8ff4",
+            "slug": "spotting-hallucinations",
+            "title": "识别模型幻觉",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/ai-foundations/topics/spotting-hallucinations",
+            "sectionTitle": "主题",
+            "audio": false,
+            "video": true,
+            "kind": "lesson"
+          },
+          {
+            "id": "d3da4a6d-e302-4520-9157-c31cf21c3231",
+            "slug": "how-usage-is-measured",
+            "title": "如何计算用量",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/ai-foundations/topics/how-usage-is-measured",
+            "sectionTitle": "主题",
+            "audio": false,
+            "video": true,
+            "kind": "lesson"
+          },
+          {
+            "id": "c699ea63-5484-42ee-b0b9-81c851c10c61",
+            "slug": "what-the-model-can-see",
+            "title": "模型能看到哪些信息",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/ai-foundations/topics/what-the-model-can-see",
+            "sectionTitle": "主题",
+            "audio": false,
+            "video": true,
+            "kind": "lesson"
+          },
+          {
+            "id": "465dda47-c682-4fb8-a849-f0e570ef4216",
+            "slug": "letting-the-model-act",
+            "title": "让模型采取行动",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/ai-foundations/topics/letting-the-model-act",
+            "sectionTitle": "主题",
+            "audio": false,
+            "video": true,
+            "kind": "lesson"
+          },
+          {
+            "id": "071d9d6e-bec0-4c17-944d-1c8c5105d2ea",
+            "slug": "tools-in-a-loop",
+            "title": "循环使用工具",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/ai-foundations/topics/tools-in-a-loop",
+            "sectionTitle": "主题",
+            "audio": false,
+            "video": true,
+            "kind": "lesson"
+          },
+          {
+            "id": "c705d09c-e2cf-4b4a-9cae-256c4b95b9e7",
+            "slug": "quiz",
+            "title": "中文自测",
+            "state": "quiz-unobserved",
+            "source": "https://learn.grok.com/learn/course/ai-foundations/topics/quiz",
+            "sectionTitle": "主题",
+            "audio": false,
+            "video": false,
+            "kind": "quiz"
+          }
+        ]
+      }
+    ],
+    "lessonCount": 7
+  },
+  {
+    "slug": "cloud-agents-and-automations-building-a-self-driving-codebase",
+    "title": "云端智能体与自动化",
+    "description": "把智能体工作移到云端，学习并行运行、检查改动、安全智能体和自动化。",
+    "type": "Recorded webinar",
+    "kind": "courseGroup",
+    "area": "Grok Build",
+    "cover": "/course-images/e5cf1e1da9adb82a84fd.png",
+    "detailImage": "/course-images/caf10895d8a4b91737fa.png",
+    "updatedAt": "2026-12-08T19:19:12.110Z",
+    "rating": null,
+    "badge": false,
+    "source": "https://learn.grok.com/courses/cloud-agents-and-automations-building-a-self-driving-codebase",
+    "sections": [
+      {
+        "id": "7cd25f39-f0e8-4e41-955c-bfb83a85e4da",
+        "title": "云端智能体与自动化",
+        "lessons": [
+          {
+            "id": "c35a2178-7a67-448c-b742-496ec7550340",
+            "slug": "watch-the-recording",
+            "title": "观看录像",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/cloud-agents-and-automations-building-a-self-driving-codebase/watch-the-recorded-webinar/watch-the-recording",
+            "sectionTitle": "云端智能体与自动化",
+            "audio": false,
+            "video": true,
+            "kind": "replay"
+          },
+          {
+            "id": "88dfff27-4703-45c1-bdef-edca8d4d1ff2",
+            "slug": "session-notes",
+            "title": "课程笔记",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/cloud-agents-and-automations-building-a-self-driving-codebase/watch-the-recorded-webinar/session-notes",
+            "sectionTitle": "云端智能体与自动化",
+            "audio": false,
+            "video": false,
+            "kind": "lesson"
+          }
+        ]
+      }
+    ],
+    "lessonCount": 2,
+    "overview": "这场研讨会先介绍云智能体。它运行在一台装有代码、依赖和必要密钥的虚拟机上。实时演示同时处理三个任务，在合并前检查工作成果。自动化功能（两个内置安全智能体、一个自定义测试漏洞审查工具，以及从警报到修复请求提交的事件分类自动化工具）。还有环境设置与问答环节。观看录像，然后查看会议记录。",
+    "audience": "已经在 IDE 或 Agents 窗口中与本地智能体合作的工程师，希望在离开时仍能保持智能体的工作运行。从 Slack 启动云智能体的产品经理和设计师也会发现其非常有用。",
+    "outcomes": [
+      "选择将哪些工作交付给云智能体，以及如何在本地智能体和并行智能体之间分配这些工作。",
+      "在合并之前，选择如何获取云智能体的变更相关可靠验证证据。",
+      "选择符合安全审查要求的内置智能体。",
+      "配置自定义自动化程序的触发条件、说明、记忆库及工具，以完成工作流。",
+      "采用爬取、行走、运行的方法来实现新的自动化功能。",
+      "识别能够缩小本地与云端智能体运行之间差距的环境设置。",
+      "将“每对话一个任务”的指导原则应用于智能体的日常工作。"
+    ]
+  },
+  {
+    "slug": "coding-agents",
+    "title": "编程智能体",
+    "description": "从 Token 和上下文入手，学习探索代码库、开发功能、修复问题和测试，理解如何与编程智能体协作。",
+    "type": "eLearning",
+    "kind": "courseGroup",
+    "area": "Grok Build",
+    "cover": "/course-images/27df786e2ba38afcded3.png",
+    "detailImage": "/course-images/5f18d7ff3462b31338c3.png",
+    "updatedAt": "2026-12-08T19:19:12.110Z",
+    "rating": null,
+    "badge": false,
+    "source": "https://learn.grok.com/courses/coding-agents",
+    "sections": [
+      {
+        "id": "22e2590b-585c-417a-97e7-6a934b47bcb4",
+        "title": "编程智能体",
+        "lessons": [
+          {
+            "id": "853a704a-90a7-4e3f-8e2b-372ee369b621",
+            "slug": "working-with-agents",
+            "title": "与智能体协作",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/coding-agents/coding-agents/working-with-agents",
+            "sectionTitle": "编程智能体",
+            "audio": false,
+            "video": true,
+            "kind": "lesson"
+          },
+          {
+            "id": "959e8dbd-e28f-4353-b026-d34532184a49",
+            "slug": "understanding-your-codebase",
+            "title": "理解你的代码库",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/coding-agents/coding-agents/understanding-your-codebase",
+            "sectionTitle": "编程智能体",
+            "audio": false,
+            "video": true,
+            "kind": "lesson"
+          },
+          {
+            "id": "ea7a02fb-cbd5-4d18-8567-eca9533efb99",
+            "slug": "developing-features",
+            "title": "开发功能",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/coding-agents/coding-agents/developing-features",
+            "sectionTitle": "编程智能体",
+            "audio": false,
+            "video": true,
+            "kind": "lesson"
+          },
+          {
+            "id": "3cfe63ac-f37c-429c-9cf6-e3df6f1a8ec0",
+            "slug": "finding-and-fixing-bugs",
+            "title": "定位并修复问题",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/coding-agents/coding-agents/finding-and-fixing-bugs",
+            "sectionTitle": "编程智能体",
+            "audio": false,
+            "video": true,
+            "kind": "lesson"
+          },
+          {
+            "id": "1a2aed99-3c58-445d-9fc2-4ea1665fecd8",
+            "slug": "reviewing-and-testing-code",
+            "title": "审查与测试代码",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/coding-agents/coding-agents/reviewing-and-testing-code",
+            "sectionTitle": "编程智能体",
+            "audio": false,
+            "video": true,
+            "kind": "lesson"
+          },
+          {
+            "id": "2eeb18c3-5dbc-4100-8b23-a28d2f0498fd",
+            "slug": "customizing-agents",
+            "title": "定制智能体",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/coding-agents/coding-agents/customizing-agents",
+            "sectionTitle": "编程智能体",
+            "audio": false,
+            "video": true,
+            "kind": "lesson"
+          },
+          {
+            "id": "9f6c32ea-a534-4d08-b004-549691f8e464",
+            "slug": "putting-it-all-together",
+            "title": "综合实践",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/coding-agents/coding-agents/putting-it-all-together",
+            "sectionTitle": "编程智能体",
+            "audio": false,
+            "video": true,
+            "kind": "lesson"
+          }
+        ]
+      }
+    ],
+    "lessonCount": 7,
+    "audience": "正在尝试用 AI 智能体编程的开发者。你会了解模型与智能体各自如何工作，以及怎样将它们用于软件开发的各个环节。",
+    "outcomes": [
+      "交代清楚任务，提供相关背景，让智能体参与协作。",
+      "借助智能体理清陌生代码库的结构。",
+      "把一项功能拆成智能体能逐步实现、你能逐项检查的任务。",
+      "借助智能体定位并修复缺陷。",
+      "审查并测试智能体写出的代码，保证交付质量。",
+      "通过规则和技能，让智能体遵守项目规范。"
+    ]
+  },
+  {
+    "slug": "directing-agents",
+    "title": "指挥智能体",
+    "description": "在 Grok Build 中协同指挥多个智能体，为它们提供合适的上下文，共享规则、连接工具并拆分任务。",
+    "type": "eLearning",
+    "kind": "courseGroup",
+    "area": "Grok Build",
+    "cover": "/course-images/d1b5dbeed4d553b9be7a.png",
+    "detailImage": "/course-images/ac212bc5fa728907f804.png",
+    "updatedAt": "2026-12-08T19:19:12.110Z",
+    "rating": null,
+    "badge": true,
+    "source": "https://learn.grok.com/courses/directing-agents",
+    "sections": [
+      {
+        "id": "16232cac-9feb-424d-8a5b-6a9d3e8a02e5",
+        "title": "为每个智能体提供合适上下文",
+        "lessons": [
+          {
+            "id": "be5cbeb5-c433-4f35-b641-71b17b2ca6d5",
+            "slug": "choose-the-work-youll-hand-to-your-agents",
+            "title": "选择交给智能体的工作",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/directing-agents/give-each-agent-the-right-context/choose-the-work-youll-hand-to-your-agents",
+            "sectionTitle": "为每个智能体提供合适上下文",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "ed3bbdd1-2293-4a11-9052-75ffdc3103b2",
+            "slug": "check-what-fills-your-agents-context-window",
+            "title": "检查智能体上下文窗口中的内容",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/directing-agents/give-each-agent-the-right-context/check-what-fills-your-agents-context-window",
+            "sectionTitle": "为每个智能体提供合适上下文",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "a41c93e7-0931-4707-a441-6140c7d4bbae",
+            "slug": "point-each-agent-at-the-context-it-needs",
+            "title": "为每个智能体提供所需上下文",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/directing-agents/give-each-agent-the-right-context/point-each-agent-at-the-context-it-needs",
+            "sectionTitle": "为每个智能体提供合适上下文",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "b4b27097-0639-467b-837c-6690bf281b9b",
+            "slug": "start-a-new-agent-when-context-grows",
+            "title": "上下文过长时启动新智能体",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/directing-agents/give-each-agent-the-right-context/start-a-new-agent-when-context-grows",
+            "sectionTitle": "为每个智能体提供合适上下文",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          }
+        ]
+      },
+      {
+        "id": "0dc212bb-b534-483f-9dc0-3f852dc9a464",
+        "title": "让团队遵循统一标准",
+        "lessons": [
+          {
+            "id": "1dd4646a-451a-4189-843e-9d6331287b21",
+            "slug": "choose-between-a-rule-and-a-skill",
+            "title": "在规则和技能之间选择",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/directing-agents/share-one-standard-across-your-team/choose-between-a-rule-and-a-skill",
+            "sectionTitle": "让团队遵循统一标准",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "ead0a585-e390-44d8-8cc0-8b914d7b8318",
+            "slug": "turn-an-instruction-you-repeat-into-a-skill",
+            "title": "把重复指令整理成技能",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/directing-agents/share-one-standard-across-your-team/turn-an-instruction-you-repeat-into-a-skill",
+            "sectionTitle": "让团队遵循统一标准",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "f1396629-b32c-4379-ac50-8f7e4a0d6d70",
+            "slug": "share-a-skill-with-your-team-from-the-repo",
+            "title": "通过代码仓库与团队共享技能",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/directing-agents/share-one-standard-across-your-team/share-a-skill-with-your-team-from-the-repo",
+            "sectionTitle": "让团队遵循统一标准",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          }
+        ]
+      },
+      {
+        "id": "c83da1a3-404a-45fa-b800-cc0737303ecc",
+        "title": "为智能体连接代码之外的工具",
+        "lessons": [
+          {
+            "id": "89126a48-6b5c-4e0f-b92f-5a3eddcfc3d0",
+            "slug": "connect-only-the-mcp-servers-your-workflow-needs",
+            "title": "只连接工作流需要的 MCP 服务",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/directing-agents/connect-agents-to-tools-outside-your-code/connect-only-the-mcp-servers-your-workflow-needs",
+            "sectionTitle": "为智能体连接代码之外的工具",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "28103906-4a09-4ddb-8568-aa944ffee3ca",
+            "slug": "package-your-teams-tool-workflow-as-a-plugin",
+            "title": "把团队的工具工作流打包为插件",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/directing-agents/connect-agents-to-tools-outside-your-code/package-your-teams-tool-workflow-as-a-plugin",
+            "sectionTitle": "为智能体连接代码之外的工具",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          }
+        ]
+      },
+      {
+        "id": "fbc14fff-ca02-49ef-892d-bb2f78638834",
+        "title": "让多个智能体分担一项任务",
+        "lessons": [
+          {
+            "id": "338d01ef-e9b0-4343-ac40-ce91aa445a92",
+            "slug": "choose-how-to-split-a-task-across-agents",
+            "title": "决定如何让多个智能体分工",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/directing-agents/split-one-task-across-multiple-agents/choose-how-to-split-a-task-across-agents",
+            "sectionTitle": "让多个智能体分担一项任务",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "4fbe33d8-499d-4569-9770-1b016e5a9353",
+            "slug": "set-up-a-plan-and-subagents-before-you-launch",
+            "title": "开始前准备计划与子智能体",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/directing-agents/split-one-task-across-multiple-agents/set-up-a-plan-and-subagents-before-you-launch",
+            "sectionTitle": "让多个智能体分担一项任务",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "56e9dc1a-1ea7-4276-893b-e110331e669f",
+            "slug": "run-a-task-with-multitask-and-review-the-result",
+            "title": "使用 /multitask 执行任务并审查结果",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/directing-agents/split-one-task-across-multiple-agents/run-a-task-with-multitask-and-review-the-result",
+            "sectionTitle": "让多个智能体分担一项任务",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "8aa91098-8576-4e4b-a85b-a0a5764ea843",
+            "slug": "quiz",
+            "title": "中文自测",
+            "state": "quiz-unobserved",
+            "source": "https://learn.grok.com/learn/course/directing-agents/split-one-task-across-multiple-agents/quiz",
+            "sectionTitle": "让多个智能体分担一项任务",
+            "audio": false,
+            "video": false,
+            "kind": "quiz"
+          }
+        ]
+      }
+    ],
+    "lessonCount": 13,
+    "audience": "每天使用 Grok Build 的开发者，以及希望在团队内共享技能、制定规则并使用插件的技术负责人和工程经理。",
+    "outcomes": [
+      "从最近一次成功的尝试中选择下一项任务，把有效的做法用到自己的仓库。",
+      "只给每个智能体提供必要的上下文，让它一开始就找对文件。",
+      "把重复交代的要求写成共享的项目技能和规则。",
+      "只连接工作需要的 MCP 服务器，让各个智能体以一致的方式使用工具。",
+      "把一项任务分给多个智能体并行处理，最后集中审查合并后的结果，省去逐步等待的时间。"
+    ]
+  },
+  {
+    "slug": "getting-started-with-grok-bot-in-5-steps",
+    "title": "五步上手 Grok Bot",
+    "description": "只需五步，让 Bot 从一个名字变成能够帮你节省时间的工作伙伴。",
+    "type": "Article",
+    "kind": "article",
+    "area": "Grok Bot",
+    "cover": "/course-images/4ccc22575904dfae9fd4.png",
+    "detailImage": null,
+    "updatedAt": "2026-12-11T02:45:49.056Z",
+    "rating": 99.34426229508196,
+    "badge": false,
+    "source": "https://learn.grok.com/courses/getting-started-with-grok-bot-in-5-steps",
+    "sections": [
+      {
+        "id": "fe12bb91-7c97-4243-acc3-778e2bfdb66d",
+        "title": "正文",
+        "lessons": [
+          {
+            "id": "eba8fdf9-f163-4812-abe5-0d8f7f4f970d",
+            "slug": "main",
+            "title": "正文",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/article/getting-started-with-grok-bot-in-5-steps",
+            "sectionTitle": "正文",
+            "audio": false,
+            "video": false,
+            "kind": "article"
+          }
+        ]
+      }
+    ],
+    "lessonCount": 1
+  },
+  {
+    "slug": "getting-started-with-grok-build",
+    "title": "Grok Build 入门",
+    "description": "把真实编程任务交给 Grok Build，学习选择模式、使用 Auto、审查改动和设置规则。",
+    "type": "eLearning",
+    "kind": "courseGroup",
+    "area": "Grok Build",
+    "cover": "/course-images/a960339db2e17b00cdb8.png",
+    "detailImage": "/course-images/38867e1373778deaa6dc.png",
+    "updatedAt": "2026-12-08T19:19:12.110Z",
+    "rating": null,
+    "badge": true,
+    "source": "https://learn.grok.com/courses/getting-started-with-grok-build",
+    "sections": [
+      {
+        "id": "347f9132-1f64-4ded-8535-805eaf13e1ce",
+        "title": "判断智能体适合参与哪些工作",
+        "lessons": [
+          {
+            "id": "a78a90ee-a15a-4fbd-ba13-dc942e12b06f",
+            "slug": "what-is-grok-build",
+            "title": "什么是 Grok Build",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/getting-started-with-grok-build/decide-where-an-agent-fits-your-work/what-is-grok-build",
+            "sectionTitle": "判断智能体适合参与哪些工作",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "1d2796c6-3d82-4485-a876-ebf872a6fe20",
+            "slug": "find-the-work-an-agent-can-do-for-you",
+            "title": "发现适合交给智能体的工作",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/getting-started-with-grok-build/decide-where-an-agent-fits-your-work/find-the-work-an-agent-can-do-for-you",
+            "sectionTitle": "判断智能体适合参与哪些工作",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "b04d0618-930b-4464-83ed-956157b362eb",
+            "slug": "open-a-codebase-you-know-in-grok-build",
+            "title": "在 Grok Build 中打开熟悉的代码库",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/getting-started-with-grok-build/decide-where-an-agent-fits-your-work/open-a-codebase-you-know-in-grok-build",
+            "sectionTitle": "判断智能体适合参与哪些工作",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "1aade812-9c22-472a-89b9-c7c127be4cf0",
+            "slug": "choose-ai-assisted-or-agent-first-work",
+            "title": "选择 AI 辅助或智能体优先的工作方式",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/getting-started-with-grok-build/decide-where-an-agent-fits-your-work/choose-ai-assisted-or-agent-first-work",
+            "sectionTitle": "判断智能体适合参与哪些工作",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          }
+        ]
+      },
+      {
+        "id": "27233de3-aec4-40b0-803a-b7d6505220ab",
+        "title": "与智能体一起推进工作",
+        "lessons": [
+          {
+            "id": "c73670e4-0bd0-46e8-985e-fc4a140bc0cb",
+            "slug": "give-the-agent-what-it-needs-to-do-good-work",
+            "title": "为智能体提供完成工作所需的信息",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/getting-started-with-grok-build/get-work-done-with-an-agent/give-the-agent-what-it-needs-to-do-good-work",
+            "sectionTitle": "与智能体一起推进工作",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "0e969331-7942-435b-bbaa-f5ba3aad308a",
+            "slug": "match-the-mode-to-the-task",
+            "title": "为任务选择合适模式",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/getting-started-with-grok-build/get-work-done-with-an-agent/match-the-mode-to-the-task",
+            "sectionTitle": "与智能体一起推进工作",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "f69dd81e-91ba-4773-a16f-82bb6baac477",
+            "slug": "review-steer-and-rewind-the-agents-changes",
+            "title": "审查、引导并撤回智能体的改动",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/getting-started-with-grok-build/get-work-done-with-an-agent/review-steer-and-rewind-the-agents-changes",
+            "sectionTitle": "与智能体一起推进工作",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "57fa71dd-e7e5-4868-a01c-9c03ca3be3c3",
+            "slug": "let-auto-pick-the-model-for-each-task",
+            "title": "让 Auto 为每项任务选择模型",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/getting-started-with-grok-build/get-work-done-with-an-agent/let-auto-pick-the-model-for-each-task",
+            "sectionTitle": "与智能体一起推进工作",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          }
+        ]
+      },
+      {
+        "id": "a41b4bc7-259f-4131-b46a-34cdc566df47",
+        "title": "保持一致的工作质量",
+        "lessons": [
+          {
+            "id": "9989ad58-318c-46b3-9bde-e9fdd48d7bde",
+            "slug": "set-rules-so-the-agent-follows-your-standards",
+            "title": "设置规则，让智能体遵循你的标准",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/getting-started-with-grok-build/keep-quality-consistent/set-rules-so-the-agent-follows-your-standards",
+            "sectionTitle": "保持一致的工作质量",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "a75d33a4-2b0b-4cf0-b15b-9a0177b8be0a",
+            "slug": "connect-tools-with-mcp-and-track-work-in-canvas",
+            "title": "用 MCP 连接工具，在 Canvas 中跟踪工作",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/getting-started-with-grok-build/keep-quality-consistent/connect-tools-with-mcp-and-track-work-in-canvas",
+            "sectionTitle": "保持一致的工作质量",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "8862d558-7cf6-4c7e-b2fb-420977e0da5b",
+            "slug": "work-within-your-organizations-controls",
+            "title": "遵守组织的管理要求",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/getting-started-with-grok-build/keep-quality-consistent/work-within-your-organizations-controls",
+            "sectionTitle": "保持一致的工作质量",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          }
+        ]
+      },
+      {
+        "id": "8932a128-738e-414d-b970-76ec80afd373",
+        "title": "和智能体完成真实任务",
+        "lessons": [
+          {
+            "id": "3b67e9da-5781-4d59-8c04-cd994a4d70a1",
+            "slug": "complete-a-real-task-from-prompt-to-approved-changes",
+            "title": "从提示词到审查通过，完成真实任务",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/getting-started-with-grok-build/finish-a-real-task-with-an-agent/complete-a-real-task-from-prompt-to-approved-changes",
+            "sectionTitle": "和智能体完成真实任务",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "916f9307-c1c6-42ec-b5bd-9368a513ab41",
+            "slug": "quiz",
+            "title": "中文自测",
+            "state": "quiz-unobserved",
+            "source": "https://learn.grok.com/learn/course/getting-started-with-grok-build/finish-a-real-task-with-an-agent/quiz",
+            "sectionTitle": "和智能体完成真实任务",
+            "audio": false,
+            "video": false,
+            "kind": "quiz"
+          }
+        ]
+      }
+    ],
+    "lessonCount": 13,
+    "audience": "刚开始使用 Grok Build 的开发者和技术负责人。",
+    "outcomes": [
+      "找出适合交给智能体的工作，留出更多时间处理需要你亲自做的决定。",
+      "把任务写得具体、可执行，让智能体第一次交付的结果就接近验收标准。",
+      "按任务选择 Ask（提问）、Plan（规划）、Debug（调试）或 Multitask（多任务），也可以不选模式，直接使用默认的构建方式。",
+      "审查、引导并撤回智能体的改动，发现方向有误时无需全部重做。",
+      "保存常用规则，让智能体主动遵循你的标准。",
+      "在自己的项目里与智能体一起完成真实任务，审查并确认最终改动。"
+    ]
+  },
+  {
+    "slug": "grok-bot-best-practices",
+    "title": "Grok Bot 最佳实践",
+    "description": "20 条实用建议，帮助你用 Grok Bot 完成真实工作。",
+    "type": "Article",
+    "kind": "article",
+    "area": "Grok Bot",
+    "cover": "/course-images/48f7c5ebdbcf450a5b92.png",
+    "detailImage": null,
+    "updatedAt": "2026-12-11T02:13:58.703Z",
+    "rating": 97.43589743589743,
+    "badge": false,
+    "source": "https://learn.grok.com/courses/grok-bot-best-practices",
+    "sections": [
+      {
+        "id": "6f82ff07-08e8-49ec-80e0-47803cca1403",
+        "title": "正文",
+        "lessons": [
+          {
+            "id": "2e013362-c812-4685-a8ea-38833c633c98",
+            "slug": "main",
+            "title": "正文",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/article/grok-bot-best-practices",
+            "sectionTitle": "正文",
+            "audio": false,
+            "video": false,
+            "kind": "article"
+          }
+        ]
+      }
+    ],
+    "lessonCount": 1
+  },
+  {
+    "slug": "grok-bot-for-admins",
+    "title": "Grok Bot 管理员课程",
+    "description": "在组织内安全部署 Grok Bot，学习 MCP 与网络边界、云端虚拟机安全、团队 Bot 和支出限制。",
+    "type": "Recorded webinar",
+    "kind": "courseGroup",
+    "area": "Grok Bot",
+    "cover": "/course-images/979e0cd901e4b1e733d2.png",
+    "detailImage": "/course-images/04f5657e976a104ad24c.png",
+    "updatedAt": "2026-12-08T19:19:12.110Z",
+    "rating": null,
+    "badge": false,
+    "source": "https://learn.grok.com/courses/grok-bot-for-admins",
+    "sections": [
+      {
+        "id": "6776eba4-d41e-48cd-9a71-b7ca79139390",
+        "title": "Grok Bot 管理员课程",
+        "lessons": [
+          {
+            "id": "624ca6a7-2b31-4325-95ed-7ca6ea4da0c0",
+            "slug": "watch-the-recording",
+            "title": "观看录像",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/grok-bot-for-admins/watch-the-recorded-webinar/watch-the-recording",
+            "sectionTitle": "Grok Bot 管理员课程",
+            "audio": false,
+            "video": true,
+            "kind": "replay"
+          },
+          {
+            "id": "8704a822-25f1-488d-87a6-86ca72f93c3c",
+            "slug": "session-notes",
+            "title": "课程笔记",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/grok-bot-for-admins/watch-the-recorded-webinar/session-notes",
+            "sectionTitle": "Grok Bot 管理员课程",
+            "audio": false,
+            "video": false,
+            "kind": "lesson"
+          }
+        ]
+      }
+    ],
+    "lessonCount": 2,
+    "overview": "本次研讨会将引导企业管理员了解 Grok Bot 在云端的工作机制，以及如何遵循正确的约束规则进行部署。课程首先简要介绍端到端提示词工作流程，然后解释该架构的三个核心部分：轻量级桌面和移动客户端、每个用户的独立 Linux 虚拟机，以及零数据保留智能体框架。随后会讲解 MCP 工具权限、本地执行、网络允许列表、团队规则、自动审核、推理钩子、VPN 和 EDR 工具的虚拟机设置脚本、OpenTelemetry 导出功能、基于 SCIM 组和默认团队提示词的分阶段部署方式，以及使用情况和支出分析内容，最后还有问答环节。整个课程的核心观点是：提前制定明确的工具、网络和审核政策，有助于管理员向非技术团队提供可安全运行的真实工作流共享提示词。",
+    "audience": "IT 管理员、安全团队和工作区所有者正在为组织推广或管理 Grok Bot。演示者专注于企业级控制、试点推广，并与部门负责人合作开展共享 Team Bots 项目。",
+    "outcomes": [
+      "说明 Grok Bot 在瘦客户端、按用户分配的云虚拟机以及智能体框架中的运行方式。",
+      "选择实施该政策的护栏（MCP 工具控制、本地执行、网络允许列表、团队规则、自动审核或推理钩子）。",
+      "通过启动设置脚本、批量虚拟机操作、OpenTelemetry导出功能以及 Admin API，配置云虚拟机安全与保留设置。",
+      "从试点或 SCIM 小组开始，逐步扩展到全组织范围的邀请以及部门默认的智能体 Bot。",
+      "预测一个 Bot 智能体如何在共享的 Slack 频道和直接消息中处理内存和权限问题。",
+      "选择能够追踪自动化水平并实施团队、小组或用户限制的使用或支出控制方式。"
+    ]
+  },
+  {
+    "slug": "grok-bot-for-customer-support",
+    "title": "Grok Bot 客户支持课程",
+    "description": "让 Grok Bot 处理客服工单，学习答复与标记、告警例行任务、审批退款和修订帮助文章。",
+    "type": "Recorded webinar",
+    "kind": "courseGroup",
+    "area": "Grok Bot",
+    "cover": "/course-images/913646ae49a83f859799.png",
+    "detailImage": "/course-images/d9bdc0ec099e0b6bad25.png",
+    "updatedAt": "2026-12-08T19:19:12.110Z",
+    "rating": null,
+    "badge": false,
+    "source": "https://learn.grok.com/courses/grok-bot-for-customer-support",
+    "sections": [
+      {
+        "id": "34566aa0-2a00-4357-94ca-333c0e99de2d",
+        "title": "Grok Bot 客户支持课程",
+        "lessons": [
+          {
+            "id": "bebc6f48-12a2-471b-96d0-5b947a48e02d",
+            "slug": "watch-the-recording",
+            "title": "观看录像",
+            "state": "restricted",
+            "source": "https://learn.grok.com/learn/course/grok-bot-for-customer-support/watch-the-recorded-webinar/watch-the-recording",
+            "sectionTitle": "Grok Bot 客户支持课程",
+            "audio": false,
+            "video": true,
+            "kind": "replay"
+          },
+          {
+            "id": "65458fcd-1e58-4342-b13f-c00423258ba7",
+            "slug": "session-notes",
+            "title": "中文导读",
+            "state": "restricted",
+            "source": "https://learn.grok.com/learn/course/grok-bot-for-customer-support/watch-the-recorded-webinar/session-notes",
+            "sectionTitle": "Grok Bot 客户支持课程",
+            "audio": false,
+            "video": false,
+            "kind": "guide"
+          }
+        ]
+      }
+    ],
+    "lessonCount": 2,
+    "overview": "这个研讨会展示了支持团队如何将工单处理工作交给 Grok Bot——一个拥有独立电脑的 AI 同事，在你发送消息后它会持续工作。课程首先说明为什么 Grok Bot 适合支持工作，然后介绍四种应用场景：处理工单、对需要关注的工单发出提醒、回答队友的内部问题，以及提升自身能力。大部分内容都是使用模拟航空公司的实时演示。一小支 Bot 团队从 Notion 知识库中处理工单，将无法回答的问题交给其他 Bot 处理，通过 Stripe 进行退款处理或拒绝退款，在 Slack 中发出提醒，并将缺失的答案添加到知识库中。整个过程的核心观点是：你可以逐步信任 Bot 处理客户事务：从简单的只读功能开始，保留负责批准高风险操作的人员，随着信任度的提升增加写操作功能，同时随着工作量的增加引入更多 Bot。",
+    "audience": "适合想在工单队列里试用 Grok Bot 的客服团队。讲师 David 会从简短的产品介绍讲起，即使你没有工程背景，或第一次接触 Grok Bot，也可以跟着练习。",
+    "outcomes": [
+      "选择填充缺失集成的方式，以便 Grok Bot 适配你的支持体系。",
+      "选择给予 Bot 多少控制权限，以回应客户或执行操作。",
+      "配置一个警报机制，让你的团队全天候得到通知。",
+      "根据智能体的知识库、其指令以及提问者身份，预测提示词智能体如何处理请求。",
+      "选择能够填补知识库空白的步骤，获取等待中的 tickets 解答。",
+      "选择初始启动的 Bot 数量，以及何时将工作分配给不同专家。",
+      "选择能够降低简单任务回复成本的变化。"
+    ]
+  },
+  {
+    "slug": "grok-bot-for-enterprise-teams",
+    "title": "Grok Bot 企业团队课程",
+    "description": "让 Grok Bot 跨部门协作，学习浏览器任务教学、例行任务、语音客服与代码修复。",
+    "type": "Recorded webinar",
+    "kind": "courseGroup",
+    "area": "Grok Bot",
+    "cover": "/course-images/9e6164cd5af7b2ef630d.png",
+    "detailImage": "/course-images/04f5657e976a104ad24c.png",
+    "updatedAt": "2026-12-08T19:19:12.110Z",
+    "rating": null,
+    "badge": false,
+    "source": "https://learn.grok.com/courses/grok-bot-for-enterprise-teams",
+    "sections": [
+      {
+        "id": "eb9bc50f-da2d-4bd5-b8ff-88cc35d67031",
+        "title": "Grok Bot 企业团队课程",
+        "lessons": [
+          {
+            "id": "4d1d20ca-4bcd-4d74-a174-8be9424e5c25",
+            "slug": "watch-the-recording",
+            "title": "观看录像",
+            "state": "restricted",
+            "source": "https://learn.grok.com/learn/course/grok-bot-for-enterprise-teams/watch-the-recorded-webinar/watch-the-recording",
+            "sectionTitle": "Grok Bot 企业团队课程",
+            "audio": false,
+            "video": true,
+            "kind": "replay"
+          },
+          {
+            "id": "853d6e2d-71c2-4f6e-aa06-166a2abb9763",
+            "slug": "session-notes",
+            "title": "中文导读",
+            "state": "restricted",
+            "source": "https://learn.grok.com/learn/course/grok-bot-for-enterprise-teams/watch-the-recorded-webinar/session-notes",
+            "sectionTitle": "Grok Bot 企业团队课程",
+            "audio": false,
+            "video": false,
+            "kind": "guide"
+          }
+        ]
+      }
+    ],
+    "lessonCount": 2,
+    "overview": "这场研讨会演示了企业不同部门如何把日常工作交给 Grok Bot。通过以一家虚拟航空公司为案例，演讲者构建了一个竞争情报智能体，将其推送给负责协调三个专业智能体的主管，并在其云端计算机上记录每日票价检查任务。随后，Grok Voice 支持热线接听实时通话，切换至西班牙语，并将任务交给支持智能体，该智能体启动 Grok Build 云端智能体来复现结账问题、添加测试，并打开包含截图的 Pull Request。最后，分享了连接销售工具（Granola、Clay 和 Gong）、类似 Hagglebot 的共享智能体以及问答环节。整个流程表明，当将智能体分配到明确的角色中，让主导智能体将干扰信息过滤成定时摘要，并控制审批和权限时，智能体能发挥最大效用。",
+    "audience": "适合正在全公司推广 Grok Bot 的部门负责人、运营、客服、市场与销售团队，以及负责推动落地的技术人员。讲师介绍的方法也适用于初创公司和个人团队。",
+    "outcomes": [
+      "在收件箱分诊、运营、支持、工程及销售领域，选择首先将哪些任务交给智能体处理。",
+      "组织一个主管智能体和专家智能体，这样日常检查会汇总为一份总结，除非出现紧急情况。",
+      "应用“ Teach”任务并确保登录功能正常，这样 Bot 就能在无需将密码粘贴到聊天中的情况下学习浏览器操作流程。",
+      "配置一个常规流程，该流程能在不同输入条件下按照固定时间表调整已记录的任务。",
+      "连接 Grok Voice、Webhook 以及 Grok Build 云智能体，将支持通话转化为经过验证的 Pull Request。",
+      "选择审批和草稿设置，以便新的流程及客户回复等待你的确认。"
+    ]
+  },
+  {
+    "slug": "grok-bot-for-financial-services",
+    "title": "Grok Bot 金融服务课程",
+    "description": "构建有治理约束的分析工作流，从个人研究 Bot，到处理风险敞口、合规和投委会备忘录的团队 Bot。",
+    "type": "Recorded webinar",
+    "kind": "courseGroup",
+    "area": "Grok Bot",
+    "cover": "/course-images/c4d91120e27ff4717ba5.png",
+    "detailImage": "/course-images/04f5657e976a104ad24c.png",
+    "updatedAt": "2026-12-08T19:19:12.110Z",
+    "rating": null,
+    "badge": false,
+    "source": "https://learn.grok.com/courses/grok-bot-for-financial-services",
+    "sections": [
+      {
+        "id": "c641e69f-e295-48ed-9fdd-7fddb2445893",
+        "title": "Grok Bot 金融服务课程",
+        "lessons": [
+          {
+            "id": "cfa1a960-eb49-4139-bc52-95f9006ee723",
+            "slug": "watch-the-recording",
+            "title": "观看录像",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/grok-bot-for-financial-services/watch-the-recorded-webinar/watch-the-recording",
+            "sectionTitle": "Grok Bot 金融服务课程",
+            "audio": false,
+            "video": true,
+            "kind": "replay"
+          },
+          {
+            "id": "f89bac78-c14a-4cd7-b1a8-7fb38485958f",
+            "slug": "session-notes",
+            "title": "课程笔记",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/grok-bot-for-financial-services/watch-the-recorded-webinar/session-notes",
+            "sectionTitle": "Grok Bot 金融服务课程",
+            "audio": false,
+            "video": false,
+            "kind": "lesson"
+          }
+        ]
+      }
+    ],
+    "lessonCount": 2,
+    "overview": "本次研讨会展示了金融服务公司如何在保持受监管工作流程标准化的同时，在 Grok Bot 中构建分析师智能体团队。它梳理了财富管理、资产管理、银行、保险和对冲基金领域的应用场景，并区分了个人智能体与由管理员管理的团队智能体，最后介绍了受监管企业的企业级控制机制。会议的大部分内容是一个基于债券信用评级评估的财富管理演示：一位董事总经理的个人智能体与受管理的团队智能体协同工作，负责客户风险敞口和沟通政策、顾问报告、投资委员会备忘录、幻灯片演示文稿以及每日上午7点的日常流程，最后以关于内部数据连接和内存的问答环节结束。整个演示的核心观点是：当由管理员管理的团队智能体拥有官方数据和合规规则，而个人智能体负责制作交付成果时，受监管企业就能安全地扩展人工智能应用。",
+    "audience": "银行、财富与资产管理公司、对冲基金及保险公司的前台、中台和后台团队、顾问、分析师以及技术或合规负责人，他们希望在公司整体约束条件下实现自主分析师工作流程。",
+    "outcomes": [
+      "选择该工作流属于个人智能体还是由管理员管理的团队智能体。",
+      "配置智能体以处理受监管操作，如验证投资组合风险敞口查询和符合要求的客户语言设置。",
+      "在 Team Bots 中应用信息屏障，以阻止受限群体共享上下文。",
+      "将公开文件、内部账本和政策审查结果整合到一份统一的投资委员会备忘录和文档中。",
+      "配置一个定时监控程序，当持仓超过阈值时，才会显示客户端的影响情况。",
+      "运用记忆和连接器实践，确保智能体能够与权威的内部系统相衔接。"
+    ]
+  },
+  {
+    "slug": "grok-bot-for-gtm-from-prospecting-to-customer-calls",
+    "title": "Grok Bot 销售与市场拓展课程",
+    "description": "用 Grok Bot 安排销售工作，涵盖收件箱、通话准备、潜客开发、销售预测、客户规划和工作流教学。",
+    "type": "Recorded webinar",
+    "kind": "courseGroup",
+    "area": "Grok Bot",
+    "cover": "/course-images/ebd39d57d4fae7e434f2.png",
+    "detailImage": "/course-images/9cfe265696a1c9aaf58f.png",
+    "updatedAt": "2026-12-08T19:19:12.110Z",
+    "rating": null,
+    "badge": false,
+    "source": "https://learn.grok.com/courses/grok-bot-for-gtm-from-prospecting-to-customer-calls",
+    "sections": [
+      {
+        "id": "dbba349a-b48d-437a-9a26-197818caa5f0",
+        "title": "Grok Bot 销售与市场拓展课程",
+        "lessons": [
+          {
+            "id": "5e70bafb-581e-45fe-a270-fe887c4c4f62",
+            "slug": "watch-the-recording",
+            "title": "观看录像",
+            "state": "restricted",
+            "source": "https://learn.grok.com/learn/course/grok-bot-for-gtm-from-prospecting-to-customer-calls/watch-the-recorded-webinar/watch-the-recording",
+            "sectionTitle": "Grok Bot 销售与市场拓展课程",
+            "audio": false,
+            "video": true,
+            "kind": "replay"
+          },
+          {
+            "id": "42acd3a4-df9d-46e5-920e-2c2b30ad66ad",
+            "slug": "session-notes",
+            "title": "中文导读",
+            "state": "restricted",
+            "source": "https://learn.grok.com/learn/course/grok-bot-for-gtm-from-prospecting-to-customer-calls/watch-the-recorded-webinar/session-notes",
+            "sectionTitle": "Grok Bot 销售与市场拓展课程",
+            "audio": false,
+            "video": false,
+            "kind": "guide"
+          }
+        ]
+      }
+    ],
+    "lessonCount": 2,
+    "overview": "这个研讨会展示了某位市场推广（GTM）销售人员在 Grok Bot 上的日常工作。她详细介绍了她使用的各种智能体，每个智能体都有特定的职责：负责收件箱和通话准备的工作组主管、潜在客户挖掘智能体、幻灯片生成智能体、处理技术问题的工程师智能体、更新 Salesforce 数据的预测智能体，以及按账户划分的客户专家。其中大部分内容都是实时展示的。从 19:07 开始，会议主要围绕如何组织智能体、赋予它们何种权限、如何教授它们使用工作流程以及应多久运行一次这些流程展开。整个讨论的核心观点是：你应该将每个智能体视为一个专门的助手：提供它所需的工具，展示你的工作方式，让它在你处理通话或离开办公桌时以异步方式运行。",
+    "audience": "GTM 和企业销售团队，以及其他知识工作者，他们尚未使用 Grok Build 中那种异步智能体工程师所使用的工具。演讲者表示，在 Bot 出现之前，这些智能体“对像我或像你这样的人来说并不容易获取”。",
+    "outcomes": [
+      "选择任务应交由行政主管还是专门的智能体处理。",
+      "选择如何利用技能和常规流程来自动化重复性任务。",
+      "选择如何授予智能体对任务所需工具的使用权限。",
+      "通过演示和指导来提升智能体的技能。",
+      "选择适合销售任务的专业 GTM 智能体。",
+      "选择如何加速正在处理多部分任务的 Bot 运行过程。"
+    ]
+  },
+  {
+    "slug": "grok-bot-for-marketing",
+    "title": "Grok Bot 营销课程",
+    "description": "如果你已经会把营销任务交给单个 Bot，接下来可以让专业 Bot 分工完成一次产品发布。",
+    "type": "eLearning",
+    "kind": "courseGroup",
+    "area": "Grok Bot",
+    "cover": "/course-images/af0e4ee3126422bb206c.png",
+    "detailImage": "/course-images/80dbd390161f0373436d.png",
+    "updatedAt": "2026-12-08T19:19:12.110Z",
+    "rating": null,
+    "badge": true,
+    "source": "https://learn.grok.com/courses/grok-bot-for-marketing",
+    "sections": [
+      {
+        "id": "b3934232-a8e6-4a8f-a1d7-cb1aca97bdc1",
+        "title": "规划营销 Bot 团队",
+        "lessons": [
+          {
+            "id": "bd963c62-f25c-4193-9c7f-1f0ec0898bbc",
+            "slug": "set-up-your-chief-of-staff-first",
+            "title": "先设置你的总协调 Bot",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/grok-bot-for-marketing/plan-your-bot-marketing-team/set-up-your-chief-of-staff-first",
+            "sectionTitle": "规划营销 Bot 团队",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "113d1b34-4705-4cd7-b359-ca3c43994b2b",
+            "slug": "split-your-launch-into-bot-jobs",
+            "title": "把发布工作拆成 Bot 任务",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/grok-bot-for-marketing/plan-your-bot-marketing-team/split-your-launch-into-bot-jobs",
+            "sectionTitle": "规划营销 Bot 团队",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "05770637-417e-4902-9999-137f699387b6",
+            "slug": "connect-your-marketing-stack-to-bots",
+            "title": "将营销工具连接到 Bot",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/grok-bot-for-marketing/plan-your-bot-marketing-team/connect-your-marketing-stack-to-bots",
+            "sectionTitle": "规划营销 Bot 团队",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "45da7531-1b99-4809-8795-91a5bb94ab94",
+            "slug": "add-and-customize-1-marketing-template",
+            "title": "添加并定制一个营销模板",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/grok-bot-for-marketing/plan-your-bot-marketing-team/add-and-customize-1-marketing-template",
+            "sectionTitle": "规划营销 Bot 团队",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "36723bd4-e24a-44a1-8abb-9d34f5241d93",
+            "slug": "try-it-start-your-chief-of-staff",
+            "title": "动手练习：启动总协调 Bot",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/grok-bot-for-marketing/plan-your-bot-marketing-team/try-it-start-your-chief-of-staff",
+            "sectionTitle": "规划营销 Bot 团队",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          }
+        ]
+      },
+      {
+        "id": "7611f968-85a0-4c20-b84c-7299783e8314",
+        "title": "从研究到复盘，完成一次营销活动",
+        "lessons": [
+          {
+            "id": "2d26c953-493a-48a6-919d-c6f9080e8ac7",
+            "slug": "find-positioning-gaps-against-competitors",
+            "title": "寻找相对竞品的定位缺口",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/grok-bot-for-marketing/run-1-campaign-from-research-to-readout/find-positioning-gaps-against-competitors",
+            "sectionTitle": "从研究到复盘，完成一次营销活动",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "1522dfad-3039-4952-913e-6f50fdc25c84",
+            "slug": "turn-doc-comments-into-a-revised-brief",
+            "title": "根据文档评论修订任务简报",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/grok-bot-for-marketing/run-1-campaign-from-research-to-readout/turn-doc-comments-into-a-revised-brief",
+            "sectionTitle": "从研究到复盘，完成一次营销活动",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "03e0df4f-c52d-4fc3-8911-295489e2e831",
+            "slug": "build-the-page-and-paused-ad-shell",
+            "title": "制作页面与尚未投放的广告框架",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/grok-bot-for-marketing/run-1-campaign-from-research-to-readout/build-the-page-and-paused-ad-shell",
+            "sectionTitle": "从研究到复盘，完成一次营销活动",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "bbc61dda-0d33-4071-9cf8-5e000bca3855",
+            "slug": "make-the-call-from-a-campaign-readout",
+            "title": "根据营销复盘作出决策",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/grok-bot-for-marketing/run-1-campaign-from-research-to-readout/make-the-call-from-a-campaign-readout",
+            "sectionTitle": "从研究到复盘，完成一次营销活动",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "25a11462-6344-4adc-9201-999dc3321856",
+            "slug": "try-it-find-your-positioning-gaps",
+            "title": "动手练习：寻找定位缺口",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/grok-bot-for-marketing/run-1-campaign-from-research-to-readout/try-it-find-your-positioning-gaps",
+            "sectionTitle": "从研究到复盘，完成一次营销活动",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "7b08239c-d33c-4fac-8ec1-9be0ca091ab2",
+            "slug": "try-it-revise-a-real-brief",
+            "title": "动手练习：修订真实简报",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/grok-bot-for-marketing/run-1-campaign-from-research-to-readout/try-it-revise-a-real-brief",
+            "sectionTitle": "从研究到复盘，完成一次营销活动",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          }
+        ]
+      },
+      {
+        "id": "90f8be14-6814-45ec-b4b3-483c0bd027cc",
+        "title": "扩展团队，同时保持控制",
+        "lessons": [
+          {
+            "id": "a9d2fccd-4f89-439d-853f-9d8fc5448b8e",
+            "slug": "run-campaigns-through-1-project-manager-bot",
+            "title": "由一个项目经理 Bot 统筹营销活动",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/grok-bot-for-marketing/scale-the-team-and-keep-control/run-campaigns-through-1-project-manager-bot",
+            "sectionTitle": "扩展团队，同时保持控制",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "88741f62-a757-46b6-aad9-80120a241e84",
+            "slug": "triage-your-ops-queue-with-bots",
+            "title": "使用 Bot 分流运营任务",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/grok-bot-for-marketing/scale-the-team-and-keep-control/triage-your-ops-queue-with-bots",
+            "sectionTitle": "扩展团队，同时保持控制",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "61049475-fe5d-4606-9377-dda82544c0f2",
+            "slug": "guard-spend-publishing-and-sends",
+            "title": "管好支出、发布和发送操作",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/grok-bot-for-marketing/scale-the-team-and-keep-control/guard-spend-publishing-and-sends",
+            "sectionTitle": "扩展团队，同时保持控制",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "316b4f4e-2c41-4eab-a715-208aaacf63ce",
+            "slug": "try-it-hand-off-1-real-campaign",
+            "title": "动手练习：交接一次真实营销活动",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/grok-bot-for-marketing/scale-the-team-and-keep-control/try-it-hand-off-1-real-campaign",
+            "sectionTitle": "扩展团队，同时保持控制",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "b0a9dea9-d741-4189-a124-be2f86c99a8b",
+            "slug": "quiz",
+            "title": "中文自测",
+            "state": "quiz-unobserved",
+            "source": "https://learn.grok.com/learn/course/grok-bot-for-marketing/scale-the-team-and-keep-control/quiz",
+            "sectionTitle": "扩展团队，同时保持控制",
+            "audio": false,
+            "video": false,
+            "kind": "quiz"
+          }
+        ]
+      }
+    ],
+    "lessonCount": 16,
+    "overview": "把调研、活动执行和效果分析交给各有所长的 Bot。至于宣传重点和预算怎么定，仍由你来决定。",
+    "audience": "从事产品营销、效果营销、内容、网站或营销运营的人员。适合已经会给单个 Bot 分配任务，接下来想让多个专用 Bot 协作的团队。",
+    "outcomes": [
+      "让首席助理担任主 Bot，把产品发布任务分配给多个专用 Bot。",
+      "找出产品定位上的缺口，交给产品营销 Bot 跟进。",
+      "根据文档评论修改项目简报，拟好落地页大纲和注明来源的广告文案。",
+      "发布落地页并搭建暂停投放的广告，等你批准后再上线。",
+      "阅读每周的对话简报，决定加大投放、削减预算还是继续测试。",
+      "让一个项目管理 Bot 协调整场活动，同时保留每个审批环节。",
+      "逐项处理运营请求，为每个真实需求备好一份草稿。"
+    ]
+  },
+  {
+    "slug": "grok-build-for-admins",
+    "title": "Grok Build 管理员课程",
+    "description": "为公司建立安全的智能体控制体系，涵盖登录、团队、模型与支出限制、智能体权限和用量数据。",
+    "type": "Recorded webinar",
+    "kind": "courseGroup",
+    "area": "Grok Build",
+    "cover": "/course-images/22fa6ce87c152741d535.png",
+    "detailImage": "/course-images/19593fb4ea8dbf85865f.png",
+    "updatedAt": "2026-12-08T19:19:12.110Z",
+    "rating": null,
+    "badge": false,
+    "source": "https://learn.grok.com/courses/grok-build-for-admins",
+    "sections": [
+      {
+        "id": "37df2df0-006c-4411-a5be-cd7c8458b2e8",
+        "title": "Grok Build 管理员课程",
+        "lessons": [
+          {
+            "id": "a769ab3b-a7bd-46bb-8923-d79b9ff10aac",
+            "slug": "watch-the-recording",
+            "title": "观看录像",
+            "state": "restricted",
+            "source": "https://learn.grok.com/learn/course/grok-build-for-admins/watch-the-recorded-webinar/watch-the-recording",
+            "sectionTitle": "Grok Build 管理员课程",
+            "audio": false,
+            "video": true,
+            "kind": "replay"
+          },
+          {
+            "id": "7f3152e6-213e-41d1-968b-467b4008f90b",
+            "slug": "session-notes",
+            "title": "中文导读",
+            "state": "restricted",
+            "source": "https://learn.grok.com/learn/course/grok-build-for-admins/watch-the-recorded-webinar/session-notes",
+            "sectionTitle": "Grok Build 管理员课程",
+            "audio": false,
+            "video": false,
+            "kind": "guide"
+          }
+        ]
+      }
+    ],
+    "lessonCount": 2,
+    "overview": "这个研讨会向企业管理员展示了如何在 Cursor 和 Grok Bot 中管理智能体工作。它按以下顺序介绍了各项控制功能：身份与设备管理，接着是组织如何被划分为团队与小组，然后介绍人们可以使用的模型以及他们的支出范围，再说明哪些智能体可以在本地、云端以及 Grok Bot 中执行功能。最后介绍了如何获取审计与使用数据。整个内容的核心观点是：随着人工智能的发展，智能体需要更多的自主权，而管理员只有在设置好安全约束条件后，才能赋予这种自主权。",
+    "audience": "管理员正在设置或强化 Cursor 或 Grok Bot 企业账户。演示者针对“当前及未来的管理员”以及任何对治理感兴趣的人进行了说明。",
+    "outcomes": [
+      "选择符合身份或设备要求的基线控制选项（隐私模式、SSO、SCIM或允许的团队 ID 的 MDM）。",
+      "对用户的团队和群组设置应用最宽松规则。",
+      "选择符合成本要求的模型、版本、路由器或支出控制功能。",
+      "确定是哪种约束条件（运行模式、沙箱环境、MCP 控制或钩子）实现了特定要求。",
+      "选择符合网络、代码库或计费要求的云智能体或自动化控制方案。",
+      "选择执行特定政策的 Grok Bot 管理控制项。",
+      "选择能够回答管理员或安全问题的可观测性来源。"
+    ]
+  },
+  {
+    "slug": "introduction-to-grok-bot",
+    "title": "Grok Bot 入门",
+    "description": "让 Grok Bot 参与真实工作：从创建专用 Bot 和连接应用，到技能、例行任务、操作审批与团队安全习惯。",
+    "overview": "你可以把 Grok Bot 当作队友，让它在常用工具间协作，完成需要多个步骤的任务。",
+    "audience": "日常工作分散在 Slack、邮件、文档、日历等应用中的知识工作者。如果你想让一个助手跨工具处理多步骤任务，这门课可以帮你入门。",
+    "outcomes": [
+      "让 Grok Bot 在你常用的不同工具之间协作。",
+      "判断什么时候需要专用 Bot，什么时候聊一次就够了。",
+      "创建专用 Bot，并将它连接到工作所在的应用。",
+      "从明确需求到审核交付物，完整地执行一次任务。",
+      "保存偏好、技能和例行任务，让重复工作有据可循。",
+      "通过已连接的应用、共享电脑和移动端持续跟进任务。",
+      "设置允许与禁止规则，审核操作请求，并与团队分享安全做法。"
+    ],
+    "type": "eLearning",
+    "kind": "courseGroup",
+    "area": "Grok Bot",
+    "cover": "/course-images/3ab674f6c5c8f581cd15.png",
+    "detailImage": "/course-images/04f5657e976a104ad24c.png",
+    "updatedAt": "2026-12-08T19:19:12.110Z",
+    "rating": null,
+    "badge": true,
+    "source": "https://learn.grok.com/courses/introduction-to-grok-bot",
+    "sections": [
+      {
+        "id": "7fb45442-0272-452a-ad5e-db6d26d603ca",
+        "title": "认识 Grok Bot",
+        "lessons": [
+          {
+            "id": "552775c7-efc8-4569-b8a6-16e9634daf71",
+            "slug": "meet-grok-bot",
+            "title": "认识 Grok Bot",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/introduction-to-grok-bot/meet-grok-bot/meet-grok-bot",
+            "sectionTitle": "认识 Grok Bot",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "e5a65ea7-2f3e-4d39-bea8-6a20288eec0d",
+            "slug": "set-up-your-primary-bot",
+            "title": "设置主 Bot",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/introduction-to-grok-bot/meet-grok-bot/set-up-your-primary-bot",
+            "sectionTitle": "认识 Grok Bot",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "8620bfc5-5c86-4b0c-b005-5c613459f227",
+            "slug": "decide-when-to-use-a-focused-bot",
+            "title": "判断何时使用专用 Bot",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/introduction-to-grok-bot/meet-grok-bot/decide-when-to-use-a-focused-bot",
+            "sectionTitle": "认识 Grok Bot",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "5b31a45d-c0f7-4a4b-885c-057134d37bfe",
+            "slug": "create-a-focused-bot",
+            "title": "创建专用 Bot",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/introduction-to-grok-bot/meet-grok-bot/create-a-focused-bot",
+            "sectionTitle": "认识 Grok Bot",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "3084662d-ef3e-49b1-a069-b46c438cf793",
+            "slug": "point-the-bot-at-your-work",
+            "title": "让 Bot 找到你的工作资料",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/introduction-to-grok-bot/meet-grok-bot/point-the-bot-at-your-work",
+            "sectionTitle": "认识 Grok Bot",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "e71ad9c1-7a38-44c2-9f75-3596eadb71f2",
+            "slug": "finish-one-real-task-end-to-end",
+            "title": "完整完成一项真实任务",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/introduction-to-grok-bot/meet-grok-bot/finish-one-real-task-end-to-end",
+            "sectionTitle": "认识 Grok Bot",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          }
+        ]
+      },
+      {
+        "id": "73b18c73-8abc-455b-a7b8-5a6c849262d1",
+        "title": "让 Grok Bot 适合你",
+        "lessons": [
+          {
+            "id": "b95ef42b-fe1a-4303-a6ca-0e93e8f0eca7",
+            "slug": "write-standing-preferences-that-stick",
+            "title": "写下长期有效的偏好",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/introduction-to-grok-bot/make-grok-bot-yours/write-standing-preferences-that-stick",
+            "sectionTitle": "让 Grok Bot 适合你",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "ca65d415-8747-44d0-bcc5-086806b151f3",
+            "slug": "turn-a-workflow-into-a-skill",
+            "title": "将工作流整理成技能",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/introduction-to-grok-bot/make-grok-bot-yours/turn-a-workflow-into-a-skill",
+            "sectionTitle": "让 Grok Bot 适合你",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "8b7636e7-edfd-4144-bc0b-03da4c64e856",
+            "slug": "create-a-routine-that-runs-alone",
+            "title": "创建自动执行的例行任务",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/introduction-to-grok-bot/make-grok-bot-yours/create-a-routine-that-runs-alone",
+            "sectionTitle": "让 Grok Bot 适合你",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "1d502d1d-ad8f-4fd1-8faf-1498720c9c24",
+            "slug": "build-a-small-specialist-roster",
+            "title": "组建小型专业 Bot 团队",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/introduction-to-grok-bot/make-grok-bot-yours/build-a-small-specialist-roster",
+            "sectionTitle": "让 Grok Bot 适合你",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          }
+        ]
+      },
+      {
+        "id": "9aa53db5-eb5d-4fd3-9865-4487a5cef5be",
+        "title": "在工作场景中使用 Grok Bot",
+        "lessons": [
+          {
+            "id": "fe3ee25e-c87e-4c46-b8c0-439108e6d8e6",
+            "slug": "add-connected-apps-and-accounts",
+            "title": "连接应用和账号",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/introduction-to-grok-bot/use-grok-bot-where-you-work/add-connected-apps-and-accounts",
+            "sectionTitle": "在工作场景中使用 Grok Bot",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "63bed0bf-022e-48ad-a41c-3226334a69f9",
+            "slug": "finish-jobs-without-a-connected-app",
+            "title": "在没有应用连接时完成任务",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/introduction-to-grok-bot/use-grok-bot-where-you-work/finish-jobs-without-a-connected-app",
+            "sectionTitle": "在工作场景中使用 Grok Bot",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "69a8d270-577d-4884-925c-7b5b9ba1645f",
+            "slug": "keep-work-moving-from-mobile",
+            "title": "用手机继续推进工作",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/introduction-to-grok-bot/use-grok-bot-where-you-work/keep-work-moving-from-mobile",
+            "sectionTitle": "在工作场景中使用 Grok Bot",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          }
+        ]
+      },
+      {
+        "id": "5d1f3470-6f80-4b0c-a6ac-69273df13bf5",
+        "title": "安全协作，分享有效方法",
+        "lessons": [
+          {
+            "id": "372307e5-0212-444f-8b95-f90a11db2e6b",
+            "slug": "set-allow-and-ask-rules",
+            "title": "设置允许与询问规则",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/introduction-to-grok-bot/stay-safe-and-share-what-works/set-allow-and-ask-rules",
+            "sectionTitle": "安全协作，分享有效方法",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "ab7d5aef-66ec-4d69-8ffa-c561810b89ed",
+            "slug": "test-a-workflow-before-you-trust-it",
+            "title": "先测试，再信任工作流",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/introduction-to-grok-bot/stay-safe-and-share-what-works/test-a-workflow-before-you-trust-it",
+            "sectionTitle": "安全协作，分享有效方法",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "3bbf1529-63a5-4bf4-8a97-828c300b1ace",
+            "slug": "share-a-bot-with-your-team",
+            "title": "与团队共享 Bot",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/introduction-to-grok-bot/stay-safe-and-share-what-works/share-a-bot-with-your-team",
+            "sectionTitle": "安全协作，分享有效方法",
+            "audio": true,
+            "video": false,
+            "kind": "lesson"
+          },
+          {
+            "id": "c1edad26-f49d-4d2d-8c23-40aa9fc96ece",
+            "slug": "quiz",
+            "title": "中文自测",
+            "state": "quiz-unobserved",
+            "source": "https://learn.grok.com/learn/course/introduction-to-grok-bot/stay-safe-and-share-what-works/quiz",
+            "sectionTitle": "安全协作，分享有效方法",
+            "audio": false,
+            "video": false,
+            "kind": "quiz"
+          }
+        ]
+      }
+    ],
+    "lessonCount": 17
+  },
+  {
+    "slug": "meet-grok-bot-your-team-of-ai-agents",
+    "title": "认识 Grok Bot：你的 AI 智能体团队",
+    "description": "学习与 Grok Bot 团队协作，涵盖任务分配、技能、例行任务、操作设置和工程角色。",
+    "type": "Recorded webinar",
+    "kind": "courseGroup",
+    "area": "Grok Bot",
+    "cover": "/course-images/d56f536e28491ad2cb41.png",
+    "detailImage": "/course-images/51780875f049dc86b8f7.png",
+    "updatedAt": "2026-12-08T19:19:12.110Z",
+    "rating": null,
+    "badge": false,
+    "source": "https://learn.grok.com/courses/meet-grok-bot-your-team-of-ai-agents",
+    "sections": [
+      {
+        "id": "2106f415-7f03-4fcf-8bb7-d16c96720e7d",
+        "title": "认识 Grok Bot：你的 AI 智能体团队",
+        "lessons": [
+          {
+            "id": "a7454ce1-fcb2-4c03-a4cb-297fb0d6aa29",
+            "slug": "watch-the-recording",
+            "title": "观看录像",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/meet-grok-bot-your-team-of-ai-agents/watch-the-recorded-webinar/watch-the-recording",
+            "sectionTitle": "认识 Grok Bot：你的 AI 智能体团队",
+            "audio": false,
+            "video": true,
+            "kind": "replay"
+          },
+          {
+            "id": "887c4187-5a38-4fe1-9d6e-c696331192e5",
+            "slug": "session-notes",
+            "title": "课程笔记",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/meet-grok-bot-your-team-of-ai-agents/watch-the-recorded-webinar/session-notes",
+            "sectionTitle": "认识 Grok Bot：你的 AI 智能体团队",
+            "audio": false,
+            "video": false,
+            "kind": "lesson"
+          }
+        ]
+      }
+    ],
+    "lessonCount": 2,
+    "overview": "本次研讨会通过两个实时演示，介绍了 Grok Bot——一个始终在线的智能体团队，它们将为你服务。第一个演示展示了个人行政助理 Bot，该 Bot 会将任务分配给收件箱、日历和待办事项 Bot。第二个演示则展示了工程团队中的人物角色 Bot（技术负责人、后端、前端、质量保证或QA、值班人员），它们会共同开始一个功能开发。之前运行的已完成拉取请求会展示最终成果。过程中还展示了插件、技能、任务教学、流程以及决定 Bot 何时需要先询问的设置选项。整个演示的核心思想是从要求智能体执行任务，转变为将任务委托给像同事一样的人物角色 Bot。在她的定义下，每个 Bot 都有持久性记忆、对你工具的访问权限以及自己的电脑，因此即使你关闭笔记本电脑，工作仍会继续。",
+    "audience": "任何使用 Grok Bot 的人都可以开始使用。演示者将第一次演示描述为“任何人都能使用”的 Grok Bot，而第二次演示则侧重于工程、产品和开发领域。她邀请已经安装了该软件的用户继续关注。",
+    "outcomes": [
+      "选择如何通过智能体团队分配工作。",
+      "选择插件、技能或任务，以便赋予 Bot 所缺乏的能力。",
+      "根据任务需求配置合适的触发机制。",
+      "预测智能体如何将其修正融入后续工作中。",
+      "配置操作设置，使 Bot 在执行特定敏感操作前会提出询问。",
+      "在分配工程智能体任务时，应用人物模型。",
+      "选择在智能体运行过程中何处关注其代码更新。"
+    ]
+  },
+  {
+    "slug": "model-selection-token-efficiency",
+    "title": "模型选择与 Token 效率",
+    "description": "降低每次智能体运行的成本，理解 Token 开销，选择模型、思考强度和 Auto，并提供有依据的提示词。",
+    "audience": "每天使用 Cursor 的开发者，希望在不降低性能的情况下削减开支，以及为团队设置模型默认参数的管理员。演讲者从两个面临限制的群体角度展开讨论：消耗大量 AI 预算的企业，以及使用智能体进行开发的独立开发者。",
+    "overview": "这个研讨会解释了当智能体在 Cursor 中运行时你需要支付什么费用，以及如何从每次运行中获得更多收益。首先介绍了 Token、智能体工具、上下文扩展和缓存如何决定成本。然后比较了不同模型以及除了模型之外的三个可调节设置：努力程度、快速或标准模式，以及 Cursor 路由器。会议的大部分内容都围绕提示词和上下文展开：在构建之前先制定计划，确保每个提示词都有明确内容，并保持每次对话的专注性。在 tldraw 中的演示展示了如何将 ask 模式转换为计划模式再到构建模式。之前已记录下计划模式和构建模式的运行结果并进行了展示。整个演示的核心观点是：在昂贵的模型上使用模糊的提示词会浪费资金，而在合适的模型上使用明确的上下文则既更经济又更快速。",
+    "outcomes": [
+      "确定 Bot 运行过程中导致 Token 成本的因素：新输入、缓存输入以及包含推理的输出，而非利用工具操作。",
+      "选择何时使用更强大的模型，何时使用更轻量的模型来完成任务。",
+      "选择适合某个任务或群体的努力级别或路由器设置。",
+      "应用“计划射击”规则：当引导模糊请求的方法失效时，以一个具体的提示词重新开始。",
+      "预测智能体在压缩后或通过 @-提及的提示词所引发的对话中会保留哪些内容。",
+      "在规则与技能之间选择，以执行指令，这样每轮游戏的上下文信息就会减少。"
+    ],
+    "type": "Recorded webinar",
+    "kind": "courseGroup",
+    "area": "Grok Build",
+    "cover": "/course-images/8b25411397fcdb93edd9.png",
+    "detailImage": "/course-images/30ec55374250dad9bba5.png",
+    "updatedAt": "2026-12-08T19:19:12.110Z",
+    "rating": null,
+    "badge": false,
+    "source": "https://learn.grok.com/courses/model-selection-token-efficiency",
+    "sections": [
+      {
+        "id": "d93c1672-fe33-475c-9a88-13a23122f71e",
+        "title": "模型选择与 Token 效率",
+        "lessons": [
+          {
+            "id": "a0a3edfd-2989-4378-8d0a-b951adbf400d",
+            "slug": "watch-the-recording",
+            "title": "观看录像",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/model-selection-token-efficiency/watch-the-recorded-webinar/watch-the-recording",
+            "sectionTitle": "模型选择与 Token 效率",
+            "audio": false,
+            "video": true,
+            "kind": "replay"
+          },
+          {
+            "id": "1380f5d2-1482-4f2d-9702-eb63dd66b2db",
+            "slug": "session-notes",
+            "title": "课程笔记",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/model-selection-token-efficiency/watch-the-recorded-webinar/session-notes",
+            "sectionTitle": "模型选择与 Token 效率",
+            "audio": false,
+            "video": false,
+            "kind": "lesson"
+          }
+        ]
+      }
+    ],
+    "lessonCount": 2
+  },
+  {
+    "slug": "rules-skills-and-mcps",
+    "title": "规则、技能与 MCP",
+    "description": "引导智能体产出合适的结果，学习安排与编写规则、管理技能，以及连接模型上下文协议服务。",
+    "type": "Recorded webinar",
+    "kind": "courseGroup",
+    "area": "Grok Build",
+    "cover": "/course-images/a8c77a508ca41d6eff79.png",
+    "detailImage": "/course-images/a5f253d998d5b77b5a50.png",
+    "updatedAt": "2026-12-08T19:19:12.110Z",
+    "rating": null,
+    "badge": false,
+    "source": "https://learn.grok.com/courses/rules-skills-and-mcps",
+    "sections": [
+      {
+        "id": "e55b6bea-a744-47cb-bf89-14e600d6c5da",
+        "title": "规则、技能与 MCP",
+        "lessons": [
+          {
+            "id": "a08b72e8-f392-429d-b9de-1890844f7cd3",
+            "slug": "watch-the-recording",
+            "title": "观看录像",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/rules-skills-and-mcps/watch-the-recorded-webinar/watch-the-recording",
+            "sectionTitle": "规则、技能与 MCP",
+            "audio": false,
+            "video": true,
+            "kind": "replay"
+          },
+          {
+            "id": "1705597d-7e0c-497a-ae32-8a5511c29698",
+            "slug": "session-notes",
+            "title": "课程笔记",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/rules-skills-and-mcps/watch-the-recorded-webinar/session-notes",
+            "sectionTitle": "规则、技能与 MCP",
+            "audio": false,
+            "video": false,
+            "kind": "lesson"
+          }
+        ]
+      }
+    ],
+    "lessonCount": 2,
+    "overview": "这个研讨会展示了如何通过四种定制方式来塑造 Cursor 智能体产生的内容：规则、技能、钩子以及 Model Context Protocol (MCP) 服务器。讲师会逐一解释这些机制，以及规则适用于哪些团队、项目和用户层级。随后，他使用 SvelteKit 构建一个待办事项应用，并以实时模式运行，这样你可以观察他自定义的规则、技能和钩子如何影响最终结果，并将其与之前运行的截图进行比对。整个演示的核心观点是：智能体是非确定性的，因此你一旦将标准设定在规则、技能、钩子及相关工具中，那么每次运行以及你扩展的每一个智能体都将从这些标准开始。",
+    "audience": "使用 Cursor 智能体的开发者，希望获得更可预测的结果。以及制定团队级规则的管理员。主持人将这一内容表述为“如何充分利用你的 AI 智能体”。",
+    "outcomes": [
+      "选择规则所属的级别（团队、项目或用户）。",
+      "选择规则、技能、钩子或 MCP 服务器是否满足特定要求。",
+      "应用该会话的规则编写指导方针来修订项目规则。",
+      "选择管理仓库技能的方式，以便智能体加载正确的技能。",
+      "选择如何在无需你干预的情况下保持智能体构建进程持续运行。"
+    ]
+  },
+  {
+    "slug": "ship-code-at-scale-with-grok-bot-and-cursor",
+    "title": "用 Grok Bot 与 Cursor 规模化交付代码",
+    "description": "把缓慢的工程交接转为多人协作对话，学习共享复现问题的团队 Bot、云端环境和用 BDK 定义的 Bot。",
+    "type": "Recorded webinar",
+    "kind": "courseGroup",
+    "area": "Grok Bot",
+    "cover": "/course-images/37a35c7d4ebb7ec11e0a.png",
+    "detailImage": "/course-images/04f5657e976a104ad24c.png",
+    "updatedAt": "2026-12-08T19:19:12.110Z",
+    "rating": null,
+    "badge": false,
+    "source": "https://learn.grok.com/courses/ship-code-at-scale-with-grok-bot-and-cursor",
+    "sections": [
+      {
+        "id": "971eb065-f248-4bb7-8be3-b58807885c61",
+        "title": "用 Grok Bot 与 Cursor 规模化交付代码",
+        "lessons": [
+          {
+            "id": "1ad2e5d2-f0de-47e4-93f7-2f2c7bb7b15f",
+            "slug": "watch-the-recording",
+            "title": "观看录像",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/ship-code-at-scale-with-grok-bot-and-cursor/watch-the-recorded-webinar/watch-the-recording",
+            "sectionTitle": "用 Grok Bot 与 Cursor 规模化交付代码",
+            "audio": false,
+            "video": true,
+            "kind": "replay"
+          },
+          {
+            "id": "bac6a028-b8f8-4d5e-b88c-afc534818cfd",
+            "slug": "session-notes",
+            "title": "课程笔记",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/ship-code-at-scale-with-grok-bot-and-cursor/watch-the-recorded-webinar/session-notes",
+            "sectionTitle": "用 Grok Bot 与 Cursor 规模化交付代码",
+            "audio": false,
+            "video": false,
+            "kind": "lesson"
+          }
+        ]
+      }
+    ],
+    "lessonCount": 2,
+    "overview": "本次研讨会展示了工程团队如何用工程师、设计师、Grok Bots 和 Cursor 云智能体在一条 Slack 线程中协作，取代传统的线性任务分配方式。课程从一个真实的 UI 漏洞问题开始，该问题在 90 分钟内从报告处理到合并 Pull Request 完成。随后介绍了三个阶段的信任过程：在个人 Bot 中进行探索、在团队 Bot 中进行共享，以及在 Bot 开发工具包（BDK）中将确定性 Bot 代码化。在实时多仓库 Grafana 演示中，讲师使用通俗易懂的技能以及预加热的云智能体环境，创建了一个复现 Bot，并将其分享给团队，同时将其与由路由评估和追踪日志支持的代码定义的 BDK Bot 进行对比。整个演示的核心观点是：灵活的 Grok Bots 适合在虚拟机上进行开放式复现和探索。而代码定义的 BDK Bot 则适合需要路由评估和可预测行为的高流量路由和工作流程场景。",
+    "audience": "软件工程师、平台团队以及工程领导人员，他们已经在单个仓库中使用了编码智能体，希望能在多个仓库和团队成员之间扩展分类处理、错误复现及审查工作流。",
+    "outcomes": [
+      "用多玩家线程取代线性任务中继机制，让分级处理智能体、问题修复智能体、设计师和工程师能够共同进行迭代。",
+      "运用通俗易懂的技能与云智能体环境，使 Bot 能够在本地重现问题，而无需访问公共端点。",
+      "决定在何时将个人 Bot 推广到工程团队的共享 Bot 中。",
+      "根据工作流是需要开放式探索还是经过评估的精确性，你可以选择 Grok Bot 或基于代码定义的 BDK Bot。",
+      "在 BDK 中配置 eval 套件和追踪可观测性功能，以适配多仓库路由智能体。",
+      "选择管理本地执行、模板共享、网络出口以及 MCP 允许列表的企业管理员控制选项。"
+    ]
+  },
+  {
+    "slug": "spacexsi-for-higher-education",
+    "title": "SpaceXSI 高等教育课程",
+    "description": "在校园中使用 Grok Bot、Grok Voice 与 Grok Build，涵盖学生邮件分流、电话受理、ADA 审核和网站修复。",
+    "type": "Recorded webinar",
+    "kind": "courseGroup",
+    "area": "Grok Bot",
+    "cover": "/course-images/6f590c14b92fe2ed6021.png",
+    "detailImage": "/course-images/04f5657e976a104ad24c.png",
+    "updatedAt": "2026-12-08T19:19:12.110Z",
+    "rating": null,
+    "badge": false,
+    "source": "https://learn.grok.com/courses/spacexsi-for-higher-education",
+    "sections": [
+      {
+        "id": "60fc8246-fc88-4ff8-a3eb-a15ef0738b85",
+        "title": "SpaceXSI 高等教育课程",
+        "lessons": [
+          {
+            "id": "2668232e-b4ab-444e-9553-e164ff7debce",
+            "slug": "watch-the-recording",
+            "title": "观看录像",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/spacexsi-for-higher-education/watch-the-recorded-webinar/watch-the-recording",
+            "sectionTitle": "SpaceXSI 高等教育课程",
+            "audio": false,
+            "video": true,
+            "kind": "replay"
+          },
+          {
+            "id": "5cc4e60f-3c1f-42f2-bfac-68afe52af20d",
+            "slug": "session-notes",
+            "title": "课程笔记",
+            "state": "captured",
+            "source": "https://learn.grok.com/learn/course/spacexsi-for-higher-education/watch-the-recorded-webinar/session-notes",
+            "sectionTitle": "SpaceXSI 高等教育课程",
+            "audio": false,
+            "video": false,
+            "kind": "lesson"
+          }
+        ]
+      }
+    ],
+    "lessonCount": 2,
+    "overview": "本次研讨会展示了校园团队如何在不同院系之间综合运用 Grok 模型、Grok Bot、Grok Voice API 和 Grok Build。在简要介绍 SpaceXSI 平台后，讲师在一个示例大学门户网站中操作，该平台配有学生服务管理 Bot，该 Bot 会分类处理家长与学生的邮件，并同时将任务分配至助学金、招生、无障碍服务及资助等 Bot。现场演示包括：对 ADA 网站进行视觉和代码层面的审计、每月的资助报告、帮助中心网页hook、由 Grok Voice 以英语和西班牙语处理的住房维修电话通话，以及返回网站修复情况的 Grok Build 云智能体。其核心理念是，让 Bot 拥有自己的计算机和连接的校园工具，能够让小型大学团队无需增加人员编制即可满足学生支持及重复性合规工作需求。",
+    "audience": "高等院校教职工、行政人员、学生服务团队以及校园 IT 负责人，希望能在各个部门节省时间。讲师指出，遵循该提示词的学生可以将相同的 Bot 工作流程应用于自己的项目和学习中。",
+    "outcomes": [
+      "确定 Grok、Grok Bot、Grok Build 以及 Grok Voice API 应在校园各院系中的具体位置。",
+      "组织一个经理智能体，该智能体将并行工作委托给财务援助、可访问性以及资助报告智能体来处理。",
+      "配置对敏感回复的审批规则，以便与财政援助或学生记录相关的消息需要员工审核。",
+      "配置一个重复的合规流程，用于检查渲染页面和前端代码中是否存在 ADA 相关问题。",
+      "当 Bot 需要学习内部校园门户时，可以使用远程桌面控制或教授任务。",
+      "将网页表单和 Grok 语音通话连接到 Grok Build 云智能体上，这样报告的网站问题会转化为经过审核的 Pull Request。"
+    ]
+  }
+]

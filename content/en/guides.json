@@ -1,0 +1,26 @@
+{
+  "grok-bot-for-customer-support": [
+    ["Start with read-only tickets", "A passenger on a fictional airline wants to rebook or get a refund after a cancellation. Have the bot read the ticket, the booking and the Notion knowledge base. Ask it to identify the relevant policy and the facts it still needs. For this first pass, have it draft a reply for an agent to review."],
+    ["Separate replies, escalations and actions", "Ask one bot to check policies and draft replies. Assign another to watch for overdue or high-risk tickets. Escalate anything the sources cannot confirm, including the clauses already checked and a suggested next step. In Slack, flag only decisions that need a person. Internal Q&A can draw on the same knowledge base. Keep internal notes out of passenger replies."],
+    ["Feed corrections back into the knowledge base", "Compare two tickets, one eligible for a refund and one ineligible. Ask the bot to explain the difference and require approval before issuing a refund. If an exception is missing, ask it to draft a knowledge base update for the owner to review."],
+    ["Try it", "Write three fictional tickets. The first has enough information for a draft reply, the second lacks key details and the third involves a refund. Ask for a draft, its sources, who must approve the action and any suggested documentation changes. Check for invented booking numbers or promises of a refund."]
+  ],
+  "grok-bot-for-enterprise-teams": [
+    ["Start with one team's task", "An airline operations team checks competitors' fares every day. Give a competitive intelligence bot a list of routes, dates, currencies and a report format. Use a demonstration task to show it how to run a search on the cloud computer."],
+    ["Give one bot responsibility for the summary", "Assign fare collection, promotion tracking and anomaly checks to three specialists. Have a lead bot combine their work daily and flag exceptions immediately. Keep a source and timestamp for each finding. Check that fare classes match before comparing prices."],
+    ["Rehearse the handoff", "Imagine a caller switches to Spanish and reports a checkout failure. The voice assistant confirms the facts. A support bot writes steps to reproduce the problem. Engineering asks a Grok Build cloud agent to reproduce it, add a test and submit a change with a screenshot. Give each role access only to the sales tools and customer data it needs."],
+    ["Try it", "Follow one fictional booking across three departments. Write down the inputs, outputs, owner and approvals at each step. Remove a key detail and see whether the next team pauses to ask for it."]
+  ],
+  "grok-bot-for-gtm-from-prospecting-to-customer-calls": [
+    ["Plan around the sales week", "Have your Chief of Staff organize your inbox, meetings and tasks every day. Assign prospect research, slides, technical questions and sales forecasts to dedicated bots. Give important long-term accounts their own specialists to keep customer records separate."],
+    ["Turn research into meeting prep", "Choose a fictional customer, public sources, meeting notes and a goal. Have the research bot distinguish verified signals from assumptions and cite sources in a brief. Ask a slide assistant to turn it into one slide and a technical assistant to list open questions."],
+    ["Teach the bot repeatable tasks", "Demonstrate how to turn a call into follow-up actions. Save the workflow as a skill. Use a schedule for the sales forecast and a post-meeting trigger for follow-up drafts. Before sending email or changing Salesforce, check recipients, stage, amount and next steps."],
+    ["Try it", "Write handoff notes for two fictional deals at different stages. Include an owner, evidence, a next step and a deadline. Check that each bot cites the right customer and identify the fields you must confirm."]
+  ],
+  "grok-build-for-admins": [
+    ["Map identities and devices", "This recording uses the earlier name Cursor. When planning a Grok Build rollout, decide who can join, which devices are allowed and how to revoke access when someone leaves. Distinguish SSO sign-in, SCIM account provisioning, managed device restrictions and privacy settings."],
+    ["Check overlapping permissions and costs", "List allowed models, usage limits and spending caps for each team and group. Compare a member of one group with a member of several. Look for more permissive settings that take effect when grants overlap. Verify which rule wins."],
+    ["Separate local, cloud and bot permissions", "Define command approvals and sandbox boundaries for local agents. For cloud agents and automations, check repository access, network access and billing too. Review Grok Bot plugins, tools and scopes individually. Require approval for writes and external actions."],
+    ["Try it", "Create an access table for developers, contractors and administrators at a fictional company. Include models, repositories, allowed actions and budgets. Simulate a group change and list the audit and usage pages you would check."]
+  ]
+}

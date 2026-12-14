@@ -1,0 +1,898 @@
+[
+  {
+    "id": "audio-01-en",
+    "lesson": "3d2be87a-3bc8-46e1-9f6f-00caf66fdeef",
+    "number": "01",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 842880
+  },
+  {
+    "id": "audio-01-zh",
+    "lesson": "3d2be87a-3bc8-46e1-9f6f-00caf66fdeef",
+    "number": "01",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 709104
+  },
+  {
+    "id": "audio-02-en",
+    "lesson": "be5cbeb5-c433-4f35-b641-71b17b2ca6d5",
+    "number": "02",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 238440
+  },
+  {
+    "id": "audio-02-zh",
+    "lesson": "be5cbeb5-c433-4f35-b641-71b17b2ca6d5",
+    "number": "02",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 255936
+  },
+  {
+    "id": "audio-03-en",
+    "lesson": "ed3bbdd1-2293-4a11-9052-75ffdc3103b2",
+    "number": "03",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 321336
+  },
+  {
+    "id": "audio-03-zh",
+    "lesson": "ed3bbdd1-2293-4a11-9052-75ffdc3103b2",
+    "number": "03",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 345288
+  },
+  {
+    "id": "audio-04-en",
+    "lesson": "a41c93e7-0931-4707-a441-6140c7d4bbae",
+    "number": "04",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 466920
+  },
+  {
+    "id": "audio-04-zh",
+    "lesson": "a41c93e7-0931-4707-a441-6140c7d4bbae",
+    "number": "04",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 508872
+  },
+  {
+    "id": "audio-05-en",
+    "lesson": "b4b27097-0639-467b-837c-6690bf281b9b",
+    "number": "05",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 241968
+  },
+  {
+    "id": "audio-05-zh",
+    "lesson": "b4b27097-0639-467b-837c-6690bf281b9b",
+    "number": "05",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 267216
+  },
+  {
+    "id": "audio-06-en",
+    "lesson": "1dd4646a-451a-4189-843e-9d6331287b21",
+    "number": "06",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 251880
+  },
+  {
+    "id": "audio-06-zh",
+    "lesson": "1dd4646a-451a-4189-843e-9d6331287b21",
+    "number": "06",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 250344
+  },
+  {
+    "id": "audio-07-en",
+    "lesson": "ead0a585-e390-44d8-8cc0-8b914d7b8318",
+    "number": "07",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 257640
+  },
+  {
+    "id": "audio-07-zh",
+    "lesson": "ead0a585-e390-44d8-8cc0-8b914d7b8318",
+    "number": "07",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 285264
+  },
+  {
+    "id": "audio-08-en",
+    "lesson": "f1396629-b32c-4379-ac50-8f7e4a0d6d70",
+    "number": "08",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 344040
+  },
+  {
+    "id": "audio-08-zh",
+    "lesson": "f1396629-b32c-4379-ac50-8f7e4a0d6d70",
+    "number": "08",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 356832
+  },
+  {
+    "id": "audio-09-en",
+    "lesson": "89126a48-6b5c-4e0f-b92f-5a3eddcfc3d0",
+    "number": "09",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 405168
+  },
+  {
+    "id": "audio-09-zh",
+    "lesson": "89126a48-6b5c-4e0f-b92f-5a3eddcfc3d0",
+    "number": "09",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 429456
+  },
+  {
+    "id": "audio-10-en",
+    "lesson": "28103906-4a09-4ddb-8568-aa944ffee3ca",
+    "number": "10",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 350136
+  },
+  {
+    "id": "audio-10-zh",
+    "lesson": "28103906-4a09-4ddb-8568-aa944ffee3ca",
+    "number": "10",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 374760
+  },
+  {
+    "id": "audio-11-en",
+    "lesson": "338d01ef-e9b0-4343-ac40-ce91aa445a92",
+    "number": "11",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 302136
+  },
+  {
+    "id": "audio-11-zh",
+    "lesson": "338d01ef-e9b0-4343-ac40-ce91aa445a92",
+    "number": "11",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 320016
+  },
+  {
+    "id": "audio-12-en",
+    "lesson": "4fbe33d8-499d-4569-9770-1b016e5a9353",
+    "number": "12",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 581808
+  },
+  {
+    "id": "audio-12-zh",
+    "lesson": "4fbe33d8-499d-4569-9770-1b016e5a9353",
+    "number": "12",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 636360
+  },
+  {
+    "id": "audio-13-en",
+    "lesson": "56e9dc1a-1ea7-4276-893b-e110331e669f",
+    "number": "13",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 540840
+  },
+  {
+    "id": "audio-13-zh",
+    "lesson": "56e9dc1a-1ea7-4276-893b-e110331e669f",
+    "number": "13",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 600384
+  },
+  {
+    "id": "audio-14-en",
+    "lesson": "a78a90ee-a15a-4fbd-ba13-dc942e12b06f",
+    "number": "14",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 327720
+  },
+  {
+    "id": "audio-14-zh",
+    "lesson": "a78a90ee-a15a-4fbd-ba13-dc942e12b06f",
+    "number": "14",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 357648
+  },
+  {
+    "id": "audio-15-en",
+    "lesson": "1d2796c6-3d82-4485-a876-ebf872a6fe20",
+    "number": "15",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 247080
+  },
+  {
+    "id": "audio-15-zh",
+    "lesson": "1d2796c6-3d82-4485-a876-ebf872a6fe20",
+    "number": "15",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 252936
+  },
+  {
+    "id": "audio-16-en",
+    "lesson": "b04d0618-930b-4464-83ed-956157b362eb",
+    "number": "16",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 193008
+  },
+  {
+    "id": "audio-16-zh",
+    "lesson": "b04d0618-930b-4464-83ed-956157b362eb",
+    "number": "16",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 194112
+  },
+  {
+    "id": "audio-17-en",
+    "lesson": "1aade812-9c22-472a-89b9-c7c127be4cf0",
+    "number": "17",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 185640
+  },
+  {
+    "id": "audio-17-zh",
+    "lesson": "1aade812-9c22-472a-89b9-c7c127be4cf0",
+    "number": "17",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 188760
+  },
+  {
+    "id": "audio-18-en",
+    "lesson": "c73670e4-0bd0-46e8-985e-fc4a140bc0cb",
+    "number": "18",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 233640
+  },
+  {
+    "id": "audio-18-zh",
+    "lesson": "c73670e4-0bd0-46e8-985e-fc4a140bc0cb",
+    "number": "18",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 229848
+  },
+  {
+    "id": "audio-19-en",
+    "lesson": "0e969331-7942-435b-bbaa-f5ba3aad308a",
+    "number": "19",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 457320
+  },
+  {
+    "id": "audio-19-zh",
+    "lesson": "0e969331-7942-435b-bbaa-f5ba3aad308a",
+    "number": "19",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 484584
+  },
+  {
+    "id": "audio-20-en",
+    "lesson": "f69dd81e-91ba-4773-a16f-82bb6baac477",
+    "number": "20",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 400056
+  },
+  {
+    "id": "audio-20-zh",
+    "lesson": "f69dd81e-91ba-4773-a16f-82bb6baac477",
+    "number": "20",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 441288
+  },
+  {
+    "id": "audio-21-en",
+    "lesson": "57fa71dd-e7e5-4868-a01c-9c03ca3be3c3",
+    "number": "21",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 167736
+  },
+  {
+    "id": "audio-21-zh",
+    "lesson": "57fa71dd-e7e5-4868-a01c-9c03ca3be3c3",
+    "number": "21",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 182328
+  },
+  {
+    "id": "audio-22-en",
+    "lesson": "9989ad58-318c-46b3-9bde-e9fdd48d7bde",
+    "number": "22",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 308208
+  },
+  {
+    "id": "audio-22-zh",
+    "lesson": "9989ad58-318c-46b3-9bde-e9fdd48d7bde",
+    "number": "22",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 321456
+  },
+  {
+    "id": "audio-23-en",
+    "lesson": "a75d33a4-2b0b-4cf0-b15b-9a0177b8be0a",
+    "number": "23",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 318456
+  },
+  {
+    "id": "audio-23-zh",
+    "lesson": "a75d33a4-2b0b-4cf0-b15b-9a0177b8be0a",
+    "number": "23",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 347640
+  },
+  {
+    "id": "audio-24-en",
+    "lesson": "8862d558-7cf6-4c7e-b2fb-420977e0da5b",
+    "number": "24",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 121968
+  },
+  {
+    "id": "audio-24-zh",
+    "lesson": "8862d558-7cf6-4c7e-b2fb-420977e0da5b",
+    "number": "24",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 115800
+  },
+  {
+    "id": "audio-25-en",
+    "lesson": "3b67e9da-5781-4d59-8c04-cd994a4d70a1",
+    "number": "25",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 387240
+  },
+  {
+    "id": "audio-25-zh",
+    "lesson": "3b67e9da-5781-4d59-8c04-cd994a4d70a1",
+    "number": "25",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 423168
+  },
+  {
+    "id": "audio-26-en",
+    "lesson": "bd963c62-f25c-4193-9c7f-1f0ec0898bbc",
+    "number": "26",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 201384
+  },
+  {
+    "id": "audio-26-zh",
+    "lesson": "bd963c62-f25c-4193-9c7f-1f0ec0898bbc",
+    "number": "26",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 200520
+  },
+  {
+    "id": "audio-27-en",
+    "lesson": "113d1b34-4705-4cd7-b359-ca3c43994b2b",
+    "number": "27",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 187464
+  },
+  {
+    "id": "audio-27-zh",
+    "lesson": "113d1b34-4705-4cd7-b359-ca3c43994b2b",
+    "number": "27",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 203472
+  },
+  {
+    "id": "audio-28-en",
+    "lesson": "05770637-417e-4902-9999-137f699387b6",
+    "number": "28",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 161640
+  },
+  {
+    "id": "audio-28-zh",
+    "lesson": "05770637-417e-4902-9999-137f699387b6",
+    "number": "28",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 168744
+  },
+  {
+    "id": "audio-29-en",
+    "lesson": "45da7531-1b99-4809-8795-91a5bb94ab94",
+    "number": "29",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 125496
+  },
+  {
+    "id": "audio-29-zh",
+    "lesson": "45da7531-1b99-4809-8795-91a5bb94ab94",
+    "number": "29",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 120600
+  },
+  {
+    "id": "audio-30-en",
+    "lesson": "36723bd4-e24a-44a1-8abb-9d34f5241d93",
+    "number": "30",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 23424
+  },
+  {
+    "id": "audio-30-zh",
+    "lesson": "36723bd4-e24a-44a1-8abb-9d34f5241d93",
+    "number": "30",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 23136
+  },
+  {
+    "id": "audio-31-en",
+    "lesson": "2d26c953-493a-48a6-919d-c6f9080e8ac7",
+    "number": "31",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 145752
+  },
+  {
+    "id": "audio-31-zh",
+    "lesson": "2d26c953-493a-48a6-919d-c6f9080e8ac7",
+    "number": "31",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 146112
+  },
+  {
+    "id": "audio-32-en",
+    "lesson": "1522dfad-3039-4952-913e-6f50fdc25c84",
+    "number": "32",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 153000
+  },
+  {
+    "id": "audio-32-zh",
+    "lesson": "1522dfad-3039-4952-913e-6f50fdc25c84",
+    "number": "32",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 160992
+  },
+  {
+    "id": "audio-33-en",
+    "lesson": "03e0df4f-c52d-4fc3-8911-295489e2e831",
+    "number": "33",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 128352
+  },
+  {
+    "id": "audio-33-zh",
+    "lesson": "03e0df4f-c52d-4fc3-8911-295489e2e831",
+    "number": "33",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 102960
+  },
+  {
+    "id": "audio-34-en",
+    "lesson": "bbc61dda-0d33-4071-9cf8-5e000bca3855",
+    "number": "34",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 79560
+  },
+  {
+    "id": "audio-34-zh",
+    "lesson": "bbc61dda-0d33-4071-9cf8-5e000bca3855",
+    "number": "34",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 96864
+  },
+  {
+    "id": "audio-35-en",
+    "lesson": "25a11462-6344-4adc-9201-999dc3321856",
+    "number": "35",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 16344
+  },
+  {
+    "id": "audio-35-zh",
+    "lesson": "25a11462-6344-4adc-9201-999dc3321856",
+    "number": "35",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 13464
+  },
+  {
+    "id": "audio-36-en",
+    "lesson": "7b08239c-d33c-4fac-8ec1-9be0ca091ab2",
+    "number": "36",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 16008
+  },
+  {
+    "id": "audio-36-zh",
+    "lesson": "7b08239c-d33c-4fac-8ec1-9be0ca091ab2",
+    "number": "36",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 13800
+  },
+  {
+    "id": "audio-37-en",
+    "lesson": "a9d2fccd-4f89-439d-853f-9d8fc5448b8e",
+    "number": "37",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 151200
+  },
+  {
+    "id": "audio-37-zh",
+    "lesson": "a9d2fccd-4f89-439d-853f-9d8fc5448b8e",
+    "number": "37",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 132624
+  },
+  {
+    "id": "audio-38-en",
+    "lesson": "88741f62-a757-46b6-aad9-80120a241e84",
+    "number": "38",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 164112
+  },
+  {
+    "id": "audio-38-zh",
+    "lesson": "88741f62-a757-46b6-aad9-80120a241e84",
+    "number": "38",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 194904
+  },
+  {
+    "id": "audio-39-en",
+    "lesson": "61049475-fe5d-4606-9377-dda82544c0f2",
+    "number": "39",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 105744
+  },
+  {
+    "id": "audio-39-zh",
+    "lesson": "61049475-fe5d-4606-9377-dda82544c0f2",
+    "number": "39",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 100992
+  },
+  {
+    "id": "audio-40-en",
+    "lesson": "316b4f4e-2c41-4eab-a715-208aaacf63ce",
+    "number": "40",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 32136
+  },
+  {
+    "id": "audio-40-zh",
+    "lesson": "316b4f4e-2c41-4eab-a715-208aaacf63ce",
+    "number": "40",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 21048
+  },
+  {
+    "id": "audio-41-en",
+    "lesson": "552775c7-efc8-4569-b8a6-16e9634daf71",
+    "number": "41",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 241752
+  },
+  {
+    "id": "audio-41-zh",
+    "lesson": "552775c7-efc8-4569-b8a6-16e9634daf71",
+    "number": "41",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 302640
+  },
+  {
+    "id": "audio-42-en",
+    "lesson": "e5a65ea7-2f3e-4d39-bea8-6a20288eec0d",
+    "number": "42",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 240768
+  },
+  {
+    "id": "audio-42-zh",
+    "lesson": "e5a65ea7-2f3e-4d39-bea8-6a20288eec0d",
+    "number": "42",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 286944
+  },
+  {
+    "id": "audio-43-en",
+    "lesson": "8620bfc5-5c86-4b0c-b005-5c613459f227",
+    "number": "43",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 135768
+  },
+  {
+    "id": "audio-43-zh",
+    "lesson": "8620bfc5-5c86-4b0c-b005-5c613459f227",
+    "number": "43",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 169680
+  },
+  {
+    "id": "audio-44-en",
+    "lesson": "5b31a45d-c0f7-4a4b-885c-057134d37bfe",
+    "number": "44",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 141864
+  },
+  {
+    "id": "audio-44-zh",
+    "lesson": "5b31a45d-c0f7-4a4b-885c-057134d37bfe",
+    "number": "44",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 170640
+  },
+  {
+    "id": "audio-45-en",
+    "lesson": "3084662d-ef3e-49b1-a069-b46c438cf793",
+    "number": "45",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 162024
+  },
+  {
+    "id": "audio-45-zh",
+    "lesson": "3084662d-ef3e-49b1-a069-b46c438cf793",
+    "number": "45",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 186960
+  },
+  {
+    "id": "audio-46-en",
+    "lesson": "e71ad9c1-7a38-44c2-9f75-3596eadb71f2",
+    "number": "46",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 137376
+  },
+  {
+    "id": "audio-46-zh",
+    "lesson": "e71ad9c1-7a38-44c2-9f75-3596eadb71f2",
+    "number": "46",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 150912
+  },
+  {
+    "id": "audio-47-en",
+    "lesson": "b95ef42b-fe1a-4303-a6ca-0e93e8f0eca7",
+    "number": "47",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 116568
+  },
+  {
+    "id": "audio-47-zh",
+    "lesson": "b95ef42b-fe1a-4303-a6ca-0e93e8f0eca7",
+    "number": "47",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 136416
+  },
+  {
+    "id": "audio-48-en",
+    "lesson": "ca65d415-8747-44d0-bcc5-086806b151f3",
+    "number": "48",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 102816
+  },
+  {
+    "id": "audio-48-zh",
+    "lesson": "ca65d415-8747-44d0-bcc5-086806b151f3",
+    "number": "48",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 119016
+  },
+  {
+    "id": "audio-49-en",
+    "lesson": "8b7636e7-edfd-4144-bc0b-03da4c64e856",
+    "number": "49",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 134496
+  },
+  {
+    "id": "audio-49-zh",
+    "lesson": "8b7636e7-edfd-4144-bc0b-03da4c64e856",
+    "number": "49",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 168192
+  },
+  {
+    "id": "audio-50-en",
+    "lesson": "1d502d1d-ad8f-4fd1-8faf-1498720c9c24",
+    "number": "50",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 101208
+  },
+  {
+    "id": "audio-50-zh",
+    "lesson": "1d502d1d-ad8f-4fd1-8faf-1498720c9c24",
+    "number": "50",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 133056
+  },
+  {
+    "id": "audio-51-en",
+    "lesson": "fe3ee25e-c87e-4c46-b8c0-439108e6d8e6",
+    "number": "51",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 104736
+  },
+  {
+    "id": "audio-51-zh",
+    "lesson": "fe3ee25e-c87e-4c46-b8c0-439108e6d8e6",
+    "number": "51",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 124392
+  },
+  {
+    "id": "audio-52-en",
+    "lesson": "63bed0bf-022e-48ad-a41c-3226334a69f9",
+    "number": "52",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 108264
+  },
+  {
+    "id": "audio-52-zh",
+    "lesson": "63bed0bf-022e-48ad-a41c-3226334a69f9",
+    "number": "52",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 126504
+  },
+  {
+    "id": "audio-53-en",
+    "lesson": "69a8d270-577d-4884-925c-7b5b9ba1645f",
+    "number": "53",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 90984
+  },
+  {
+    "id": "audio-53-zh",
+    "lesson": "69a8d270-577d-4884-925c-7b5b9ba1645f",
+    "number": "53",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 100416
+  },
+  {
+    "id": "audio-54-en",
+    "lesson": "372307e5-0212-444f-8b95-f90a11db2e6b",
+    "number": "54",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 98016
+  },
+  {
+    "id": "audio-54-zh",
+    "lesson": "372307e5-0212-444f-8b95-f90a11db2e6b",
+    "number": "54",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 131208
+  },
+  {
+    "id": "audio-55-en",
+    "lesson": "ab7d5aef-66ec-4d69-8ffa-c561810b89ed",
+    "number": "55",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 112728
+  },
+  {
+    "id": "audio-55-zh",
+    "lesson": "ab7d5aef-66ec-4d69-8ffa-c561810b89ed",
+    "number": "55",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 130200
+  },
+  {
+    "id": "audio-56-en",
+    "lesson": "3bbf1529-63a5-4bf4-8a97-828c300b1ace",
+    "number": "56",
+    "lang": "en",
+    "slot": "audio",
+    "durationMs": 154656
+  },
+  {
+    "id": "audio-56-zh",
+    "lesson": "3bbf1529-63a5-4bf4-8a97-828c300b1ace",
+    "number": "56",
+    "lang": "zh",
+    "slot": "audio",
+    "durationMs": 184992
+  }
+]

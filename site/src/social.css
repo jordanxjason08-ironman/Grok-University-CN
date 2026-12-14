@@ -1,0 +1,94 @@
+@layer learning {
+  .discussion-jump { display:inline-flex; align-items:center; gap:4px; font-size:14px; white-space:nowrap; }
+  .discussion-jump svg { width:15px; height:15px; }
+  .reader-header .discussion-jump { margin-left:auto; border:0; padding:4px 0; min-height:36px; }
+  .reader-header .discussion-jump+.home-sign-in { margin-left:0; }
+  .social-row,.social-picture,.discussion-heading,.discussion-tabs,.post-line,.post-tools,
+  .composer-foot,.composer-foot a,.reply-target { display:flex; align-items:center; }
+  .discussion,.social-profile { overflow-wrap:anywhere; }
+  .social-profile label span,.social-row span,.discussion-status,.discussion-hint,.post-line span,
+  .post-line time,.post-tools,.composer-foot>span,.social-fields>p { color:var(--muted); }
+  .post-tools button,.discussion-tabs button { background:none; padding:0; border:none; }
+  .composer-foot a { gap:9px; min-width:0; }
+  .social-avatar { width:36px; height:36px; border-radius:50%; background:#eee; display:inline-grid; place-items:center;
+    color:var(--text); font-size:12px; font-weight:550; line-height:1; flex-shrink:0; }
+  .composer-foot .social-avatar { width:30px; height:30px; font-size:11px; background:#e4e4e4; }
+  .my-courses .social-profile { margin-top:28px; border-block:1px solid var(--line); padding-block:28px; }
+  .my-courses .social-profile h2 { font-size:20px; margin:0 0 20px; }
+  .social-profile form { display:grid; grid-template-columns:140px minmax(0,460px); gap:32px; }
+  .social-picture { gap:10px; flex-direction:column; align-self:start; }
+  .social-picture canvas,.social-picture .social-avatar { width:82px; height:82px; border-radius:50%; font-size:24px; }
+  .social-picture>div { display:flex; flex-wrap:wrap; justify-content:center; gap:0 14px; }
+  .social-picture button { font-size:13px; min-height:36px; }
+  .social-fields label { display:flex; align-items:baseline; gap:10px; font-weight:550; font-size:15px; }
+  .social-fields label span,.social-fields p,.social-row span { font-size:13px; font-weight:400; }
+  .social-fields input { width:100%; border:1px solid #cfcfcf; border-radius:8px; font-size:16px;
+    margin:8px 0; padding:8px 12px; }
+  .social-row { margin-top:20px; gap:16px; flex-wrap:wrap; font-size:14px; }
+  .social-row button { min-height:42px; }
+  .social-profile [role=alert],.discussion [role=alert] { color:#9a2a15; font-size:14px; margin-top:10px; }
+  .social-profile input[aria-invalid=true],.composer textarea[aria-invalid=true] { border-color:#9a2a15; }
+  .discussion { margin-top:42px; padding-top:30px; border-top:1px solid var(--line); scroll-margin-top:0; }
+  .discussion:focus { outline:none; }
+  .discussion h2 { font-size:22px; letter-spacing:-.02em; margin:0; }
+  .discussion-heading,.composer-foot,.reply-target { justify-content:space-between; gap:14px; }
+  .course-like { font-size:13px; min-height:40px; padding:8px 16px; gap:8px; }
+  .course-like svg { width:18px; height:18px; }
+  .course-like[aria-pressed=true] { background:var(--surface); border-color:transparent; }
+  .discussion-tabs { gap:26px; border-bottom:1px solid var(--line); margin:14px 0 20px; }
+  .discussion-tabs button { min-height:46px; color:var(--muted); border-bottom:2px solid transparent; }
+  .discussion-tabs button[aria-pressed=true] { color:var(--text); border-color:currentColor; font-weight:600; }
+  .discussion-hint { font-size:14px; margin:14px 0 20px; }
+  .discussion-status { margin-top:10px; font-size:13px; min-height:22px; }
+  .composer { border:1px solid #d6d6d6; border-radius:var(--radius); padding:14px 16px; }
+  .composer:focus-within { border-color:#666; }
+  .composer textarea { display:block; width:100%; resize:vertical; font:inherit; color:inherit; padding:4px 0;
+    line-height:1.7; font-size:16px; min-height:64px; max-height:45vh; border:none; }
+  .composer textarea::placeholder { color:var(--muted); }
+  .composer textarea:focus-visible { outline:none; }
+  .composer-foot { margin-top:10px; flex-wrap:wrap; font-size:13px; }
+  .composer-foot a { flex:1; }
+  .composer-foot a span:last-child { text-overflow:ellipsis; overflow:hidden; white-space:nowrap; }
+  .composer-foot>span { font-variant-numeric:tabular-nums; }
+  #discussion-keys { font-size:12px; }
+  .composer-foot .button { padding:8px 18px; min-height:38px; }
+  .reply-target { padding:8px 12px; margin-bottom:12px; background:var(--surface); font-size:14px; }
+  .reply-target p { display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+  .reply-target button { flex-shrink:0; min-height:36px; }
+  .chat-stream { max-height:clamp(200px,40vh,420px); overflow-y:auto; overscroll-behavior:contain; margin-bottom:14px; }
+  .chat-stream .post { padding-block:10px; }
+  .topic { padding-block:22px; }
+  .topic+.topic { border-top:1px solid var(--line); }
+  .post { display:grid; grid-template-columns:auto minmax(0,1fr); align-items:start; gap:12px; }
+  .post-line { gap:5px 10px; flex-wrap:wrap; line-height:1.5; font-size:14px; }
+  .post-line time,.post-line span { font-size:12px; }
+  .post-copy p { white-space:pre-wrap; margin:5px 0 0; line-height:1.7; }
+  .post-tools { gap:0 16px; flex-wrap:wrap; font-size:13px; }
+  .post-tools button { min-height:36px; }
+  .post-tools button:first-child { color:var(--text); }
+  .thread { margin:12px 0 0 48px; padding-left:18px; }
+  .thread .social-avatar { width:30px; height:30px; font-size:11px; }
+  @media(hover:hover) {
+    .post-tools button:hover,.composer-foot a:hover,.reader-header .discussion-jump:hover { color:var(--text); text-decoration:underline; text-underline-offset:4px; }
+  }
+  @media(max-width:420px) {
+    .reader-header:has(.discussion-jump) .header-course { display:none; }
+  }
+  @media(max-width:640px){
+    .reader-header .discussion-jump { min-height:40px; }
+    #discussion-keys { order:1; flex-basis:100%; }
+    .composer-foot a { min-width:38px; }
+    .social-profile form { grid-template-columns:100%; gap:18px; }
+    .social-picture { flex-direction:row; gap:18px; }
+    .social-picture .social-avatar,.social-picture canvas { width:64px; height:64px; font-size:20px; }
+    .social-picture button,.post-tools button,.reply-target button { min-height:40px; }
+    .composer { padding:12px; }
+    .composer-foot { gap:8px; }
+    .composer-foot .button,.course-like { min-height:42px; padding-inline:14px; }
+    .post { gap:10px; }
+    .thread { margin-left:14px; padding-left:12px; }
+    .discussion-heading { gap:8px; }
+    .discussion h2 { font-size:20px; }
+    .discussion { padding-top:22px; margin-top:30px; }
+  }
+}

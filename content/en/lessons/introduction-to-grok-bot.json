@@ -1,0 +1,4610 @@
+{
+  "meet-grok-bot": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "Your real work already lives across Slack, email, Docs, and follow-ups. Meet Grok Bot as a teammate that carries those multi-step jobs with you so you spend energy on the choices only you can make."
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "What is Grok Bot"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Grok Bot gives you AI teammates that do work for you. You message a Bot the way you message a colleague. Give it a task, and it does the work. You give each Bot a name, a role, and a standing brief. Tell it what it owns, what it reads, what it returns, and what it never does. "
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Give each workstream its own Bot, such as a researcher or a product marketer. Bots can message each other, so the product marketer can pull the analysis from the researcher without you in the middle. When they work together, you talk to a Bot that directs the rest."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Each Bot works on a cloud computer that your Bots share and uses the tools you connect. If a tool is a connected app, the Bot uses that connection. Otherwise, the Bot works in its own desktop window, and you sign in when it asks. It remembers what you tell it."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "A routine is a workflow that a Bot does on its own. You can set routines to work on a schedule or trigger when something changes in the connected tool. You can set the routine to run every Monday at 8:00 AM, when a lead changes stage, or when a doc gets a new comment. With routines, you can see last week's metrics in your chat, and you do not open a dashboard."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "A template is a Bot that another person built and packaged. You install it as your own Bot. The Marketplace lists Bots by role. You can install and customize the ones you want. Your team can also create and share them."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "className": "photo"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/3644d74c1e2a57557af7.png",
+                "width": 900,
+                "height": 701,
+                "labels": [],
+                "alt": "Connect Apps window showing the Bot templates button in the top right corner."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "Open Connect Apps and select Bot templates in the top right corner."
+              ]
+            ]
+          ]
+        ],
+        [
+          "figure",
+          {
+            "className": "photo"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/25e3beea024700500b7e.png",
+                "width": 1920,
+                "height": 1000,
+                "labels": [],
+                "alt": "Grok Bot Marketplace page listing Bot templates with role filters across the top."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "The Marketplace lists Bot templates by role."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "How Grok Bot works"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Grok Bot does your work even when you are not at your computer. All your Bots work on a shared cloud computer, and each Bot has its own desktop window on that computer. The Bots share files, programs, and logins on that computer. If one Bot downloads a spreadsheet or saves a draft, another Bot on your account can open it. The Bots do not share the screen. Each Bot has its own browser and its own desktop, so 2 Bots never work in the same window. Bots share files and logins, and they do not fight over the same screen."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "className": "photo"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/17ec1fbf39949b73ba6c.png",
+                "width": 360,
+                "height": 600,
+                "labels": [],
+                "alt": "Right details panel under Activity showing the Bot's computer section."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "Activity in the details panel shows the Bot's computer."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "The computer runs in the cloud, not on your laptop. Your laptop can be in your bag, and the work continues."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "When a Bot must sign in to a tool:"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "It gives you a card."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Click ",
+                [
+                  "strong",
+                  {},
+                  [
+                    "Take control"
+                  ]
+                ],
+                ".",
+                [
+                  "figure",
+                  {
+                    "className": "photo"
+                  },
+                  [
+                    [
+                      "img",
+                      {
+                        "src": "/course-images/aea5fea3bfc378075eb8.png",
+                        "width": 1920,
+                        "height": 1160,
+                        "labels": [],
+                        "alt": "The Bot's desktop screen showing the Take control button at the bottom."
+                      },
+                      []
+                    ],
+                    [
+                      "figcaption",
+                      {},
+                      [
+                        "The Bot's desktop screen displays Take control at the bottom."
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Sign in."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "The browser session persists between tasks, so the next task starts with an active sign-in."
+          ]
+        ],
+        [
+          "h3",
+          {},
+          [
+            "Connected apps and the computer"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "A Bot reaches your tools in 2 ways. A connected app gives the Bot a structured connection to a supported service, such as your shared doc, ad platform, or team chat. When a tool is not a connected app, the Bot uses the computer. It opens the site in its browser and works the way a person would. Enter secrets on the computer or in the Vault. Never enter them in the chat. If your team has a password manager, connect it to the Bot so a routine can renew a login from the vault."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Approvals"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "You stay in control with 2 layers that stop risky actions. Auto-review rates each proposed action for risk and stops the risky ones on its own. Your rules take precedence over Auto-review."
+          ]
+        ],
+        [
+          "ul",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "An Always Ask rule always stops a matching action, such as an ad spend or a page publish. "
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "An Allow without Asking rule lets a matching action continue when Auto-review finds no other reason to stop. ",
+                [
+                  "figure",
+                  {
+                    "className": "photo"
+                  },
+                  [
+                    [
+                      "img",
+                      {
+                        "src": "/course-images/acdcd512487dbefc4489.png",
+                        "width": 920,
+                        "height": 720,
+                        "labels": [],
+                        "alt": "Settings Permissions tab showing Approvals, Always Ask, and Allow without Asking rule lists."
+                      },
+                      []
+                    ],
+                    [
+                      "figcaption",
+                      {},
+                      [
+                        "Settings Permissions holds Approvals, Always Ask, and Allow without Asking rules."
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "A stopped action shows a card that says ",
+            [
+              "em",
+              {},
+              [
+                "Paused by your Ask first rule"
+              ]
+            ],
+            ". Click Allow to let that action continue, or click Not now to stop it. To stop being asked about an action, tell your Bot to update its rules. Keep spend, publishing, and sends behind approvals."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "className": "photo"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/2dfbaa51d4c8fc12cdc5.png",
+                "width": 550,
+                "height": 320,
+                "labels": [],
+                "alt": "An approval card stating a rule paused the action, with Not now and Allow buttons."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "An approval card shows Not now and Allow buttons."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Install and sign in"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Start by ",
+            [
+              "a",
+              {
+                "href": "https://x.ai/bot"
+              },
+              [
+                "downloading Grok Bot"
+              ]
+            ],
+            " and signing in. If your organization uses SSO, that sign-in still applies, so you don't need a new account or a separate password. Because you sign in with an account you already use, you can move straight to the part that matters most: setting up a Bot for your job."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "className": "photo"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/a600a31929a7e9aa5221.png",
+                "width": 1440,
+                "height": 960,
+                "labels": [],
+                "alt": "The Grok Bot welcome screen with the Sign in button."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "The welcome screen displays the Sign in button."
+              ]
+            ]
+          ]
+        ],
+        [
+          "figure",
+          {
+            "className": "photo"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/6d9c4b1d1cb1b8a2540a.png",
+                "width": 800,
+                "height": 520,
+                "labels": [],
+                "alt": "Browser confirmation screen showing that Grok Bot sign-in succeeded and users can return to the app."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "The browser confirms sign-in is complete so users can return to the app."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Try this"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Install Grok Bot."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Open the app and find where you talk to a Bot, connect tools, and manage settings or approvals.",
+                [
+                  "figure",
+                  {
+                    "className": "photo"
+                  },
+                  [
+                    [
+                      "img",
+                      {
+                        "src": "/course-images/ec1231993c1c95562992.png",
+                        "width": 520,
+                        "height": 300,
+                        "labels": [],
+                        "alt": "The account menu at the bottom left listing Settings, Add account, and Log out."
+                      },
+                      []
+                    ],
+                    [
+                      "figcaption",
+                      {},
+                      [
+                        "The account menu gives access to Settings, Add account, and Log out."
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "List 3 jobs you want help with this week."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "set-up-your-primary-bot": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "Your day already brings quick questions, small rewrites, and reminders you wish someone else would catch. Your primary Bot gives a home. Grok Bot sets up your first Bot after you sign in, and that Bot becomes your primary Bot. Your primary Bot can also be your Chief of Staff. It looks across your work, reaches out when it spots something it can take off your plate, and handles one-off asks until a job needs a focused Bot of its own."
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Meet your primary Bot"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "After you sign in and click through a short intro, Grok Bot sets up your first Bot and opens a chat with it, so you can start working right away. Every Grok Bot account has 1 primary Bot. A small badge on its sidebar icon marks your primary Bot. Otherwise, your primary Bot works like any other Bot. It keeps its own memory, runs routines, and uses the same shared computer and connected apps as the rest of your Bots. To name your primary Bot:"
+          ]
+        ],
+        [
+          "figure",
+          {
+            "className": "photo"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/de1c64b130ca78e75758.png",
+                "width": 210,
+                "height": 210,
+                "labels": [],
+                "alt": "Inky's sidebar icon with a small orange star primary Bot badge in the lower-right corner."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "Inky's sidebar icon with the orange star primary Bot badge."
+              ]
+            ]
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Click the Bot name at the top of chat.",
+                [
+                  "figure",
+                  {
+                    "className": "photo"
+                  },
+                  [
+                    [
+                      "img",
+                      {
+                        "src": "/course-images/a913d7c6e0801f5ea3b7.png",
+                        "width": 1000,
+                        "height": 260,
+                        "labels": [],
+                        "alt": "Chat header showing the Bot name at the top of the conversation."
+                      },
+                      []
+                    ],
+                    [
+                      "figcaption",
+                      {},
+                      [
+                        "Select the Bot name at the top of the chat."
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "In the right panel, double-click the Bot name.",
+                [
+                  "figure",
+                  {
+                    "className": "photo"
+                  },
+                  [
+                    [
+                      "img",
+                      {
+                        "src": "/course-images/2f323b03eed58d888da0.png",
+                        "width": 360,
+                        "height": 600,
+                        "labels": [],
+                        "alt": "Right details panel highlighting the Bot name ready to edit."
+                      },
+                      []
+                    ],
+                    [
+                      "figcaption",
+                      {},
+                      [
+                        "Double-click the Bot name in the right panel."
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Enter a new name.",
+                [
+                  "figure",
+                  {
+                    "className": "photo"
+                  },
+                  [
+                    [
+                      "img",
+                      {
+                        "src": "/course-images/0541ab63c0c44c6b7ea1.png",
+                        "width": 360,
+                        "height": 600,
+                        "labels": [],
+                        "alt": "Right details panel with a new name typed into the Bot name field."
+                      },
+                      []
+                    ],
+                    [
+                      "figcaption",
+                      {},
+                      [
+                        "Type the new name in the field."
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Press Enter to save.",
+                [
+                  "figure",
+                  {
+                    "className": "photo"
+                  },
+                  [
+                    [
+                      "img",
+                      {
+                        "src": "/course-images/fed897b0f43fab983e60.png",
+                        "width": 360,
+                        "height": 600,
+                        "labels": [],
+                        "alt": "Right details panel showing the saved new Bot name."
+                      },
+                      []
+                    ],
+                    [
+                      "figcaption",
+                      {},
+                      [
+                        "The updated name appears in the details panel."
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Then tell it in chat what it must ask you before it sends, publishes, buys, deletes, or signs anything. A Bot should still stop for your approval on actions other people see. The Bot remembers a chat instruction as a preference, while an Always Ask rule in Settings > Permissions always stops a matching action, so add a rule for any action that must wait for you."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "className": "photo"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/8e525423162e0d7019f6.png",
+                "width": 1005,
+                "height": 130,
+                "labels": [],
+                "alt": "Chat message telling the primary Bot which actions require approval before sending or changing anything."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "Tell the primary Bot in chat which actions require approval."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Let your primary Bot reach out first"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Your other Bots work on the asks and routines you give them and the jobs other Bots hand them, while your primary Bot acts proactively. It looks across your work for tasks it can take off your plate and offers to handle them. It also suggests ways to get more out of Grok Bot and points out new things it can do. A few hours before a meeting, it might send you prep notes drawn from your calendar and earlier notes, so you walk in ready without writing a single prompt."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "className": "photo"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/11e5d9fa3d7d7e28237b.png",
+                "width": 650,
+                "height": 150,
+                "labels": [],
+                "alt": "Primary Bot message proactively offering to handle a task without being asked."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "A primary Bot proactively offers to take on a task."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "These suggestions don't count against your usage. When a suggestion fits, say yes and let the Bot do the work. When one misses, tell the Bot what you'd rather see, because it remembers your stable preferences and brings them to the next suggestion."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Keep one-off asks with your primary Bot"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "When a clear question needs only a short reply, ask your primary Bot. A definition, a rewritten sentence, or a simple yes or no usually wraps up in 1 reply, so you get your answer and get back to work. For a quick ask, you don't need to set up instructions ahead of time or save the answer anywhere. Because your primary Bot already knows your preferences, even a quick answer starts from how you like to work."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Change your primary Bot"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "You can create a new primary Bot or use an existing Bot you already rely on, such as a Chief of Staff Bot. Promoting a Bot you already use keeps the context it has built, so its proactive work starts from what it already knows. "
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "To switch later:"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Right-click your primary Bot."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Click ",
+                [
+                  "strong",
+                  {},
+                  [
+                    "Replace with different Bot"
+                  ]
+                ],
+                ".",
+                [
+                  "figure",
+                  {
+                    "className": "photo"
+                  },
+                  [
+                    [
+                      "img",
+                      {
+                        "src": "/course-images/11e38ab5eab9e9fc8988.png",
+                        "width": 560,
+                        "height": 360,
+                        "labels": [],
+                        "alt": "Right-click menu on the primary Bot showing Replace with different Bot and no Delete option."
+                      },
+                      []
+                    ],
+                    [
+                      "figcaption",
+                      {},
+                      [
+                        "The primary Bot menu shows Replace with different Bot and hides Delete."
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Click another Bot."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Click ",
+                [
+                  "strong",
+                  {},
+                  [
+                    "Confirm"
+                  ]
+                ],
+                ".",
+                [
+                  "figure",
+                  {
+                    "className": "photo"
+                  },
+                  [
+                    [
+                      "img",
+                      {
+                        "src": "/course-images/3cf49364b2e71d32aee3.png",
+                        "width": 520,
+                        "height": 260,
+                        "labels": [],
+                        "alt": "Choose a primary Bot dialog listing another Bot with the Confirm button."
+                      },
+                      []
+                    ],
+                    [
+                      "figcaption",
+                      {},
+                      [
+                        "Select another Bot in Choose a primary Bot and select Confirm."
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "The app shows Replace with different Bot only once you have 2 or more Bots. Your account keeps 1 primary Bot at a time, so the app hides Delete on whichever Bot holds that role until you replace it."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "className": "photo"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/b205f9913f29a4f424c8.png",
+                "width": 560,
+                "height": 460,
+                "labels": [],
+                "alt": "Right-click menu on a non-primary Bot showing the Delete option."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "Other Bots show Delete in their right-click menu."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Send bigger jobs to a focused Bot"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Your primary Bot does most work itself, which makes it a great home for quick asks and a poor fit for every job you own. It can hand a job to another Bot on its own, and you can also @-mention a focused Bot to hand that Bot work directly. When a Bot carries every kind of work, its context gets muddy, and routing everything through it to direct your other Bots can get expensive. So keep short asks with your primary Bot, and when a bigger job clearly belongs to a focused Bot, send it straight to that Bot."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Try this"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Open your primary Bot, find its badge, and send it a quick work question."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Tell your primary Bot what it must ask before it sends, publishes, buys, deletes, or signs anything."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "When your primary Bot reaches out with a suggestion, review it, and either let it do the work or tell it what you'd rather see."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "decide-when-to-use-a-focused-bot": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "Your primary Bot now handles your quick asks and reaches out with work it can handle for you, yet some of your asks need more than a quick reply. Those jobs need a teammate with its own brief, its own context, and a clear place to deliver finished work. Spot those jobs early so a focused Bot takes on the work that saves you the most effort. Start by picking a real job for a focused Bot and writing down what done looks like."
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Give ongoing work to a focused Bot"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "When the work spans several tools, waits on follow-ups, or needs context that carries across steps, hand it to a focused Bot. The Bot holds the brief, reads the sources you name, and delivers the result where you want it, so you can focus on the decisions only you can make."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Look for jobs like these. Have a Bot pull research from several sources into a summary, or build a draft from a folder of docs and notes. Set up a routine so it tracks follow-ups that wait on a reply or a status change. You can also have it prepare the agenda and background notes for a recurring meeting or a launch. Digests and watches fit well too. A digest sends you a summary on a schedule, and a watch runs when something changes in a connected tool, so you stop opening every dashboard yourself."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Decide when a job outgrows your primary Bot"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Before you start a task, ask yourself a question. Would you normally copy and paste between apps, explain the same request again, or return later for a follow-up? If the answer is yes, the job has outgrown a quick ask with your primary Bot, so give it to a focused Bot."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "className": "diagram"
+          },
+          [
+            [
+              "svg",
+              {
+                "viewBox": "0 0 720 260"
+              },
+              [
+                [
+                  "title",
+                  {},
+                  [
+                    "Primary Bot compared with a focused Bot"
+                  ]
+                ],
+                [
+                  "desc",
+                  {},
+                  [
+                    "Two side-by-side cards compare when to use your primary Bot for quick one-off asks versus when to create a focused Bot for multi-step jobs, recurring briefs, and follow-ups."
+                  ]
+                ],
+                [
+                  "rect",
+                  {
+                    "x": "8",
+                    "y": "8",
+                    "width": "336",
+                    "height": "244",
+                    "rx": "8",
+                    "fill": "#F5F7FA",
+                    "stroke": "#E8E8E8",
+                    "strokeWidth": "1.5"
+                  },
+                  []
+                ],
+                [
+                  "rect",
+                  {
+                    "x": "8",
+                    "y": "8",
+                    "width": "336",
+                    "height": "6",
+                    "rx": "3",
+                    "fill": "#000000"
+                  },
+                  []
+                ],
+                [
+                  "text",
+                  {
+                    "x": "28",
+                    "y": "48",
+                    "fontSize": "20",
+                    "fontWeight": "600",
+                    "fill": "#000000"
+                  },
+                  [
+                    "Primary Bot"
+                  ]
+                ],
+                [
+                  "text",
+                  {
+                    "x": "28",
+                    "y": "74",
+                    "fontSize": "14",
+                    "fill": "#525252"
+                  },
+                  [
+                    "Quick asks and proactive suggestions"
+                  ]
+                ],
+                [
+                  "circle",
+                  {
+                    "cx": "34",
+                    "cy": "112",
+                    "r": "3.5",
+                    "fill": "#000000"
+                  },
+                  []
+                ],
+                [
+                  "text",
+                  {
+                    "x": "48",
+                    "y": "117",
+                    "fontSize": "15",
+                    "fill": "#000000"
+                  },
+                  [
+                    "Wraps up in 1 reply"
+                  ]
+                ],
+                [
+                  "circle",
+                  {
+                    "cx": "34",
+                    "cy": "148",
+                    "r": "3.5",
+                    "fill": "#000000"
+                  },
+                  []
+                ],
+                [
+                  "text",
+                  {
+                    "x": "48",
+                    "y": "153",
+                    "fontSize": "15",
+                    "fill": "#000000"
+                  },
+                  [
+                    "Needs no standing brief"
+                  ]
+                ],
+                [
+                  "circle",
+                  {
+                    "cx": "34",
+                    "cy": "184",
+                    "r": "3.5",
+                    "fill": "#000000"
+                  },
+                  []
+                ],
+                [
+                  "text",
+                  {
+                    "x": "48",
+                    "y": "189",
+                    "fontSize": "15",
+                    "fill": "#000000"
+                  },
+                  [
+                    "Definitions, rewrites, quick answers"
+                  ]
+                ],
+                [
+                  "circle",
+                  {
+                    "cx": "34",
+                    "cy": "220",
+                    "r": "3.5",
+                    "fill": "#000000"
+                  },
+                  []
+                ],
+                [
+                  "text",
+                  {
+                    "x": "48",
+                    "y": "225",
+                    "fontSize": "15",
+                    "fill": "#000000"
+                  },
+                  [
+                    "Spots tasks it can take off your plate"
+                  ]
+                ],
+                [
+                  "rect",
+                  {
+                    "x": "376",
+                    "y": "8",
+                    "width": "336",
+                    "height": "244",
+                    "rx": "8",
+                    "fill": "#F5F7FA",
+                    "stroke": "#1084FE",
+                    "strokeWidth": "1.5"
+                  },
+                  []
+                ],
+                [
+                  "rect",
+                  {
+                    "x": "376",
+                    "y": "8",
+                    "width": "336",
+                    "height": "6",
+                    "rx": "3",
+                    "fill": "#1084FE"
+                  },
+                  []
+                ],
+                [
+                  "text",
+                  {
+                    "x": "396",
+                    "y": "48",
+                    "fontSize": "20",
+                    "fontWeight": "600",
+                    "fill": "#000000"
+                  },
+                  [
+                    "Focused Bot"
+                  ]
+                ],
+                [
+                  "text",
+                  {
+                    "x": "396",
+                    "y": "74",
+                    "fontSize": "14",
+                    "fill": "#525252"
+                  },
+                  [
+                    "Ongoing work with its own context"
+                  ]
+                ],
+                [
+                  "circle",
+                  {
+                    "cx": "402",
+                    "cy": "112",
+                    "r": "3.5",
+                    "fill": "#1084FE"
+                  },
+                  []
+                ],
+                [
+                  "text",
+                  {
+                    "x": "416",
+                    "y": "117",
+                    "fontSize": "15",
+                    "fill": "#000000"
+                  },
+                  [
+                    "Spans several apps or sources"
+                  ]
+                ],
+                [
+                  "circle",
+                  {
+                    "cx": "402",
+                    "cy": "148",
+                    "r": "3.5",
+                    "fill": "#1084FE"
+                  },
+                  []
+                ],
+                [
+                  "text",
+                  {
+                    "x": "416",
+                    "y": "153",
+                    "fontSize": "15",
+                    "fill": "#000000"
+                  },
+                  [
+                    "Carries its own brief and memory"
+                  ]
+                ],
+                [
+                  "circle",
+                  {
+                    "cx": "402",
+                    "cy": "184",
+                    "r": "3.5",
+                    "fill": "#1084FE"
+                  },
+                  []
+                ],
+                [
+                  "text",
+                  {
+                    "x": "416",
+                    "y": "189",
+                    "fontSize": "15",
+                    "fill": "#000000"
+                  },
+                  [
+                    "Tracks follow-ups, digests, and watches"
+                  ]
+                ],
+                [
+                  "circle",
+                  {
+                    "cx": "402",
+                    "cy": "220",
+                    "r": "3.5",
+                    "fill": "#1084FE"
+                  },
+                  []
+                ],
+                [
+                  "text",
+                  {
+                    "x": "416",
+                    "y": "225",
+                    "fontSize": "15",
+                    "fill": "#000000"
+                  },
+                  [
+                    "Saves outputs to a set folder"
+                  ]
+                ]
+              ]
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "Use your primary Bot for quick asks and a focused Bot for multi-step or recurring work."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Pick a real job"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Choose a concrete job from your own week, because real work shows you how much time a Bot can save. Then write 1 or 2 lines of clear expectations that describe what done looks like, where the output lands, and what must wait for your approval. Use those lines as your starting point when you brief a Bot, so the job stays clear from the first message."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Try this"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "List 3 tasks from your past week that crossed more than 1 app or needed a follow-up."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "For each task, ask whether you would otherwise copy and paste between apps, explain the same brief again, or chase a follow-up. Pick a task that gets a yes as the job for your focused Bot."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Write 1 or 2 lines of clear expectations that cover the outcome, where the output lands, and what needs your approval."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "create-a-focused-bot": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "You've picked a real job and written a line or two about what done looks like, and now that job needs a home. When you explain the same work from scratch in every new chat, you lose time and the details drift, so the job deserves a place with a name, a role, and a brief that carries over between chats. Once you create a focused Bot for the job you picked, you can stop re-explaining it on every ask and start building on what the Bot already knows."
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Create a focused Bot"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "When you click Create a Bot, Grok Bot opens a Create New Bot dialog, where you name the Bot for the job you picked and click Create to start right away. Its chat opens with a card that asks about the Bot's job. Click an option or enter your own answer. You can also hand the Bot a real task."
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Click ",
+                [
+                  "strong",
+                  {},
+                  [
+                    "+"
+                  ]
+                ],
+                ", and then click ",
+                [
+                  "strong",
+                  {},
+                  [
+                    "Create a Bot"
+                  ]
+                ],
+                ".",
+                [
+                  "figure",
+                  {
+                    "className": "photo"
+                  },
+                  [
+                    [
+                      "img",
+                      {
+                        "src": "/course-images/f1d72f1b80933a9e7d77.png",
+                        "width": 560,
+                        "height": 280,
+                        "labels": [],
+                        "alt": "Plus button menu showing Create a Bot."
+                      },
+                      []
+                    ],
+                    [
+                      "figcaption",
+                      {},
+                      [
+                        "Open the plus menu and select Create a Bot."
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "In the Create New Bot dialog, enter a name that matches that job in the Name your Bot field, and then click ",
+                [
+                  "strong",
+                  {},
+                  [
+                    "Create"
+                  ]
+                ],
+                ".",
+                [
+                  "figure",
+                  {
+                    "className": "photo"
+                  },
+                  [
+                    [
+                      "img",
+                      {
+                        "src": "/course-images/35b51d86775f7ff5b495.png",
+                        "width": 465,
+                        "height": 620,
+                        "labels": [],
+                        "alt": "Create New Bot dialog with the Name your Bot field and Create button."
+                      },
+                      []
+                    ],
+                    [
+                      "figcaption",
+                      {},
+                      [
+                        "Enter a name in Create New Bot and select Create."
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Answer the first card's questions. Click an option or enter your own answer.",
+                [
+                  "figure",
+                  {
+                    "className": "photo"
+                  },
+                  [
+                    [
+                      "img",
+                      {
+                        "src": "/course-images/573207e48af4166c3ffc.png",
+                        "width": 1000,
+                        "height": 470,
+                        "labels": [],
+                        "alt": "New Bot chat showing the opening card that asks about the Bot's job."
+                      },
+                      []
+                    ],
+                    [
+                      "figcaption",
+                      {},
+                      [
+                        "The opening card asks about the Bot's job."
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Specific details help you spot the right Bot at a glance, and they keep the Bot tied to a clear role instead of every task that crosses your desk. That focus pays off later, when you want a quick way to tell which Bot owns which work."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Brief like a colleague"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Now write the brief the way you'd brief a new colleague who wants to do great work but doesn't know your job yet. Tell the Bot its name, its one job, what it reads and returns, and what it never does. The expectations you wrote for the job you picked already cover much of this, so start from those lines and fill the gaps. Send the brief as a chat message, and ask the Bot to remember it for future work."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Clarity up front saves you steering later. A Bot that understands the goal from the start needs fewer corrections as it works."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "After you send the brief, confirm you can close the chat and reopen the same Bot later without starting over. That quick check shows the Bot keeps its brief between sessions, which means the effort you put in now keeps paying off every time you return."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Try this"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Click ",
+                [
+                  "strong",
+                  {},
+                  [
+                    "+"
+                  ]
+                ],
+                ", click ",
+                [
+                  "strong",
+                  {},
+                  [
+                    "Create a Bot"
+                  ]
+                ],
+                ", enter a name that matches the job you picked in the Name your Bot field, click ",
+                [
+                  "strong",
+                  {},
+                  [
+                    "Create"
+                  ]
+                ],
+                ", and then answer the first card's questions."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Start from your expectations. Write a brief with the Bot's name, its job, what it reads and returns, and what it never does."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Close and reopen the Bot to confirm the same brief still loads."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "point-the-bot-at-your-work": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "The Bot you created knows its job, but the material for that job still sits in Slack, email, Drive, and your calendar. When you copy pieces into chat by hand, you become the go-between, and the Bot sees only what you remember to paste. So connect those tools once and tell the Bot where to find sources and where to save finished work, which lets every ask start from real context instead of a blank chat."
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Connect the tools the job needs"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Ask the Bot you created to connect the tools your job touches, such as Slack, email, calendar, Drive, or GitHub. Think about the job you picked and list the apps you'd open to finish it yourself, because those apps show you which connections matter. When a Connect card appears, read it and approve it, so the Bot gains access only when you agree."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "className": "photo"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/4e1216680e35a182bc2c.png",
+                "width": 1000,
+                "height": 300,
+                "labels": [],
+                "alt": "A Connect card in chat asking users to approve access to a tool."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "Review and approve each Connect card when a Bot requests tool access."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Each connection gives the Bot a connected app it uses on every later ask. That way you connect once and stop pasting content into chat, and the Bot pulls what it needs straight from the tools where your work already lives."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Point at sources and a landing place"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Next, share a Drive folder or attach the source Docs the Bot should read. When you name the sources up front, the Bot starts from the same material you'd use, so its drafts reflect your real work rather than guesses."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Then name the folder where finished drafts land. Your expectations already say where the output belongs, so carry that answer into the brief, and the work never disappears into chat history. A fixed landing place also makes review easy, because you always know where to look."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "When the job needs files on your own laptop, set Execution on this computer under Settings > Computer > Your computer. By default the Bot asks you each time before it runs a command there, and you can change that setting to Always allow or Never allow, so you decide how much control you keep over your own machine."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "className": "photo"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/d81a2f515dac719612e6.png",
+                "width": 900,
+                "height": 301,
+                "labels": [],
+                "alt": "Settings Computer Your computer view showing the 3 choices for Execution on this computer."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "Execution on this computer offers 3 permission choices."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Put standing preferences in the brief"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Finally, send your standing preferences to the Bot in chat, and ask it to remember them. Tell it your preferred tone and format, and spell out which actions need your approval first, using the approval line from your expectations as a guide. These lines guide the Bot, and an Always Ask rule in Settings > Permissions always stops a matching action."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Because the Bot applies those rules on every ask, later work stays close to what you want without new reminders. That way you spend your review time on substance instead of repeating the same corrections."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Try this"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Ask the Bot you created to connect 2 tools the job you picked needs, then approve each Connect card."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Share the Drive folder or source Doc the Bot should read for that job."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Name where finished drafts land and which external changes need your approval first."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Add your preferred tone and format to the brief so every later ask follows them."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "finish-one-real-task-end-to-end": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "Your Bot now knows its job, reads from the tools where your work lives, and has a folder for finished drafts, so it's ready for a real ask. When you carry the job you picked from the first message to a reviewed result, you see firsthand how much the Bot can handle, and that result builds real confidence. You'll send the job in chat, answer the Bot's clarifying questions, steer while it runs, and review the result in the place you named, which keeps you in control without doing the work yourself."
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Write an ask that can finish"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Name the outcome, sources, constraints, deliverable, and review point in an ask, so the Bot can plan before it starts. Your expectations already describe what done looks like and where the output lands, so lift those lines straight into the message. Keep the ask short and decisive, which keeps the destination clear and gives the Bot fewer reasons to guess. Your ask doesn't need to be perfect, but cover all 5 parts."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Clarify and steer"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "When the Bot asks clarifying questions, answer briefly and decisively. Each answer fills a gap the brief didn't cover, so the Bot moves ahead with the details it needs instead of guessing."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "If the path drifts while the Bot works, send a steer or stop message rather than starting from scratch. A steer redirects the work from where it stands, so you keep the progress so far and change only the part that went off track. That way you stay the decision-maker, and the Bot keeps moving across your tools for you."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "className": "photo"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/2bd78a05ee0f858dbc1c.png",
+                "width": 1000,
+                "height": 305,
+                "labels": [],
+                "alt": "Chat exchange showing a user sending a short steer mid-task and the Bot adjusting its plan."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "Send a short steer while the Bot works to redirect the plan."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Review the result"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "When the Bot finishes, open the saved artifact in the place where you asked it to land. Check it against your expectations line by line, because those lines turn review into a quick comparison instead of a vague impression."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Then tell the Bot in its chat what you'd change, such as a missing source, a format tweak, or a step it should ask you about first. Because the Bot keeps its own memory, a small update now means the next run starts closer to right."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Try this"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Send the job you picked as an ask with the outcome, sources, constraints, deliverable, and review point."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Answer any clarifying questions with short, decisive replies."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "If the path drifts, send a steer or stop message instead of starting from scratch."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Open the saved artifact, check it against your expectations, and tell the Bot in its chat a change for next time."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "write-standing-preferences-that-stick": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "You've reviewed a real result and noted what you'd change, and those notes hold some of your most useful guidance. When a preference lives only in a chat, it resets the moment you start a new task, so you end up making the same edits again. Turn those review notes into standing preferences the Bot applies on every future ask, and you'll cut rework and spend your time on the parts of the job that need you."
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Turn feedback into rules"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Start with what you fixed during your last review, and convert each fix into a clear do or don't rule. A rule such as ",
+            [
+              "em",
+              {},
+              [
+                "Do lead with the recommendation"
+              ]
+            ],
+            " or ",
+            [
+              "em",
+              {},
+              [
+                "Don't go past 1 page"
+              ]
+            ],
+            " gives the Bot something concrete to follow, which a general wish for better drafts can't do. Write each rule the way you'd brief a new colleague on day one, because plain, specific wording leaves little room for guesswork."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Then add a rule that says what the Bot must ask you before it makes external changes, such as sending a message or updating a shared file. The approval line from your expectations already points the way, so build on it. Save the same line as an Always Ask rule in Settings > Permissions, because that rule always stops a matching action. Together they protect the work other people see while the Bot handles the rest."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Confirm and verify"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Once your rules read clearly, ask the Bot in chat to remember the preferences so it keeps them beyond the current conversation. Then re-run a small ask and check that the preferences held, because a quick test shows you what the Bot applies."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "className": "photo"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/3369392b9c4a15f2e0fd.png",
+                "width": 1000,
+                "height": 190,
+                "labels": [],
+                "alt": "Chat reply where the Bot confirms it saved the user's standing preferences."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "The Bot confirms it saved your standing preferences."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "If something slipped, tighten the wording and try again. A sharper rule usually fixes the miss on the next run, and each fix keeps paying off on every later ask."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Try this"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "From your last review notes, write 3 do or don't preferences for your Bot."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Add a rule for what Bots must ask you before they make external changes."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Ask the Bot in chat to remember the preferences."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Re-run a small ask, check that the preferences held, and tighten any rule that slipped."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "turn-a-workflow-into-a-skill": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "Your preferences now shape every ask, and some of the work you hand the Bot follows the same steps each time. When those steps live only in a chat thread or in your memory, you write the same prompt again every time. So once a process stays stable, ask the Bot to save it as a skill, which lets good work carry across days without a rewritten prompt."
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Choose a workflow worth repeating"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Look at the job you picked and find a workflow with about 2 to 7 clear steps, such as gathering updates, drafting a summary, and saving it to your folder. A workflow of that size stays easy to describe and easy to check, so a skill can capture it cleanly."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "If the path still changes every time you run it, refine it in chat before you save a skill. A settled process gives the skill a reliable set of steps, while a moving one would lock in steps you plan to change anyway."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Save and run the skill"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "When the workflow feels steady, ask the Bot to save it as a skill with a clear name and a when-to-use description. The name helps you find the skill later, and the when-to-use description spells out which asks it fits, so you reach for the right steps at the right moment."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "className": "photo"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/215952b66b333ce182ae.png",
+                "width": 1000,
+                "height": 495,
+                "labels": [],
+                "alt": "Chat confirmation showing the Bot saved a new skill with a clear name."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "The Bot confirms the new skill name in chat."
+              ]
+            ]
+          ]
+        ],
+        [
+          "figure",
+          {
+            "className": "photo"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/03fa829d875574c6e5b6.png",
+                "width": 660,
+                "height": 530,
+                "labels": [],
+                "alt": "Skill details view displaying the skill name, when-to-use description, and saved steps."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "The saved skill displays its when-to-use description and steps."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Then run the skill once on a fresh ask to confirm the steps hold up outside the original chat. As it runs, note which steps still need a human decision, because judgment calls stay with you even when automation covers the routine parts. That way the skill speeds up the repeatable work and leaves the real decisions in your hands."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Try this"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Identify a stable workflow from the job you picked with 2 to 7 clear steps."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Ask the Bot to save it as a skill with a clear name and a when-to-use description."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Run the skill on a fresh ask and note any step that still needs a human decision."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "create-a-routine-that-runs-alone": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "You've saved a skill for steps that repeat, and some of that repeat work needs to happen at a set time or the moment something changes. Digests, watches, and follow-ups often slip when nobody can jump in at the right minute, especially on days packed with meetings. A routine runs a stable job on a schedule or listens for an event, so that work keeps moving while you're in meetings or offline."
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Choose schedule or event"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Pick a schedule when the work should land on a weekday cadence, such as a Monday digest of last week's updates. A schedule suits work that follows the calendar, so the result shows up when you're ready to read it."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Pick an event trigger when something arriving, such as a message, a file, or a status change, should start the job. An event trigger responds when the change happens, which suits follow-ups and watches that lose value when they wait."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "className": "photo"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/949105b4fd77441dc850.png",
+                "width": 1000,
+                "height": 285,
+                "labels": [],
+                "alt": "Chat reply confirming an event-triggered routine."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "The Bot confirms an event-triggered routine in chat."
+              ]
+            ]
+          ]
+        ],
+        [
+          "figure",
+          {
+            "className": "photo"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/5039214dd40a64ff99dc.png",
+                "width": 320,
+                "height": 160,
+                "labels": [],
+                "alt": "Upcoming section in Activity listing the event-triggered routine."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "The event routine appears under Upcoming in Activity."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Create, review, and pause"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Ask the Bot in chat to create the routine with a plain request, such as ",
+            [
+              "em",
+              {},
+              [
+                "Every weekday at 8 AM, summarize my inbox"
+              ]
+            ],
+            ", and say what the job produces and where the result lands. The Bot confirms the routine in chat, and the routine runs around the time you set rather than on the exact minute. For office work, prefer a weekday-friendly cadence, because results that arrive on workdays match your team's rhythm and don't pile up over the weekend."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "className": "photo"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/f26dd4fa8cc5a978aac8.png",
+                "width": 1000,
+                "height": 215,
+                "labels": [],
+                "alt": "Chat reply confirming a scheduled weekday routine."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "The Bot confirms a scheduled weekday routine in chat."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Watch the first 3 runs closely and adjust the routine if one misses, since those runs show you how it behaves in practice."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "When a routine no longer serves you:"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Click the Bot's name in the chat header."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Open Activity."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Find the routine under Upcoming.",
+                [
+                  "figure",
+                  {
+                    "className": "photo"
+                  },
+                  [
+                    [
+                      "img",
+                      {
+                        "src": "/course-images/754b52f713dc99d66db8.png",
+                        "width": 340,
+                        "height": 480,
+                        "labels": [],
+                        "alt": "Activity panel under Upcoming showing active routines with enabled toggles."
+                      },
+                      []
+                    ],
+                    [
+                      "figcaption",
+                      {},
+                      [
+                        "Active routines appear under Upcoming with enabled toggles."
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Turn it off with its toggle.",
+                [
+                  "figure",
+                  {
+                    "className": "photo"
+                  },
+                  [
+                    [
+                      "img",
+                      {
+                        "src": "/course-images/8ca0705d5372fb84f3f7.png",
+                        "width": 320,
+                        "height": 160,
+                        "labels": [],
+                        "alt": "Activity panel under Upcoming showing a routine switched off and marked Paused."
+                      },
+                      []
+                    ],
+                    [
+                      "figcaption",
+                      {},
+                      [
+                        "Switching the toggle off marks the routine as Paused."
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Or ask the Bot in chat to stop it. That way only the routines that still earn their place keep running."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Try this"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Choose a job that should run without waiting for you, such as a digest, a follow-up, or a watch."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Ask the Bot in chat to create a routine with either a schedule or an event trigger and a clear intent, such as ",
+                [
+                  "em",
+                  {},
+                  [
+                    "Every weekday at 8 AM, summarize my inbox"
+                  ]
+                ],
+                ", and check that the Bot confirms it in chat."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Watch the first 3 runs and adjust the routine if needed."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Click the Bot's name in the chat header, open Activity, find the routine under Upcoming, and practice turning it off and back on with its toggle, so you're ready when a routine no longer serves you."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "build-a-small-specialist-roster": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "Your first focused Bot now handles its job with preferences, a skill, and a routine, and other jobs in your week could use the same kind of help. When a Bot takes on every kind of work, its context gets muddy, and details from one job start to blur into another. Specialists keep context clean and make it obvious where to send the next request, so add a second focused Bot for a different job and decide which Bot owns which asks."
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Add a second specialist"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Pick a job that differs clearly from the one your first focused Bot owns, then create a second Bot for it. Answer its setup questions for that job. To rename it, double-click its name in the details panel. Pick a name that differs from your first focused Bot's. A distinct job and name keep each Bot focused and help you tell them apart at a glance. Then brief it the way you briefed your first focused Bot, so it starts with a clear sense of whom it serves and what good output looks like."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Write a simple roster"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Save a roster skill that says which Bot owns which asks. A few lines answer that question ahead of time, so each new request goes straight to the right specialist and every Bot keeps its context clean."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "className": "diagram"
+          },
+          [
+            [
+              "svg",
+              {
+                "viewBox": "0 0 720 220"
+              },
+              [
+                [
+                  "title",
+                  {},
+                  [
+                    "A small specialist roster with clean context"
+                  ]
+                ],
+                [
+                  "desc",
+                  {},
+                  [
+                    "Three separate cards show a primary Bot for quick asks alongside Specialist Bot 1 and Specialist Bot 2, each with its own brief, sources, and output folder."
+                  ]
+                ],
+                [
+                  "rect",
+                  {
+                    "x": "8",
+                    "y": "16",
+                    "width": "216",
+                    "height": "188",
+                    "rx": "8",
+                    "fill": "#F5F7FA",
+                    "stroke": "#E8E8E8",
+                    "strokeWidth": "1.5"
+                  },
+                  []
+                ],
+                [
+                  "rect",
+                  {
+                    "x": "8",
+                    "y": "16",
+                    "width": "216",
+                    "height": "6",
+                    "rx": "3",
+                    "fill": "#000000"
+                  },
+                  []
+                ],
+                [
+                  "text",
+                  {
+                    "x": "24",
+                    "y": "54",
+                    "fontSize": "18",
+                    "fontWeight": "600",
+                    "fill": "#000000"
+                  },
+                  [
+                    "Primary Bot"
+                  ]
+                ],
+                [
+                  "text",
+                  {
+                    "x": "24",
+                    "y": "84",
+                    "fontSize": "14",
+                    "fill": "#525252"
+                  },
+                  [
+                    "One-off questions"
+                  ]
+                ],
+                [
+                  "text",
+                  {
+                    "x": "24",
+                    "y": "108",
+                    "fontSize": "14",
+                    "fill": "#525252"
+                  },
+                  [
+                    "Short rewrites"
+                  ]
+                ],
+                [
+                  "text",
+                  {
+                    "x": "24",
+                    "y": "132",
+                    "fontSize": "14",
+                    "fill": "#525252"
+                  },
+                  [
+                    "Proactive suggestions"
+                  ]
+                ],
+                [
+                  "text",
+                  {
+                    "x": "24",
+                    "y": "176",
+                    "fontSize": "13",
+                    "fill": "#000000"
+                  },
+                  [
+                    "Scope: general help"
+                  ]
+                ],
+                [
+                  "rect",
+                  {
+                    "x": "252",
+                    "y": "16",
+                    "width": "216",
+                    "height": "188",
+                    "rx": "8",
+                    "fill": "#F5F7FA",
+                    "stroke": "#1084FE",
+                    "strokeWidth": "1.5"
+                  },
+                  []
+                ],
+                [
+                  "rect",
+                  {
+                    "x": "252",
+                    "y": "16",
+                    "width": "216",
+                    "height": "6",
+                    "rx": "3",
+                    "fill": "#1084FE"
+                  },
+                  []
+                ],
+                [
+                  "text",
+                  {
+                    "x": "268",
+                    "y": "54",
+                    "fontSize": "18",
+                    "fontWeight": "600",
+                    "fill": "#000000"
+                  },
+                  [
+                    "Focused Bot 1"
+                  ]
+                ],
+                [
+                  "text",
+                  {
+                    "x": "268",
+                    "y": "84",
+                    "fontSize": "14",
+                    "fill": "#525252"
+                  },
+                  [
+                    "Distinct job and name"
+                  ]
+                ],
+                [
+                  "text",
+                  {
+                    "x": "268",
+                    "y": "108",
+                    "fontSize": "14",
+                    "fill": "#525252"
+                  },
+                  [
+                    "Own brief and skills"
+                  ]
+                ],
+                [
+                  "text",
+                  {
+                    "x": "268",
+                    "y": "132",
+                    "fontSize": "14",
+                    "fill": "#525252"
+                  },
+                  [
+                    "Own routines"
+                  ]
+                ],
+                [
+                  "text",
+                  {
+                    "x": "268",
+                    "y": "176",
+                    "fontSize": "13",
+                    "fill": "#0C64C1"
+                  },
+                  [
+                    "Scope: Job A"
+                  ]
+                ],
+                [
+                  "rect",
+                  {
+                    "x": "496",
+                    "y": "16",
+                    "width": "216",
+                    "height": "188",
+                    "rx": "8",
+                    "fill": "#F5F7FA",
+                    "stroke": "#1084FE",
+                    "strokeWidth": "1.5"
+                  },
+                  []
+                ],
+                [
+                  "rect",
+                  {
+                    "x": "496",
+                    "y": "16",
+                    "width": "216",
+                    "height": "6",
+                    "rx": "3",
+                    "fill": "#1084FE"
+                  },
+                  []
+                ],
+                [
+                  "text",
+                  {
+                    "x": "512",
+                    "y": "54",
+                    "fontSize": "18",
+                    "fontWeight": "600",
+                    "fill": "#000000"
+                  },
+                  [
+                    "Focused Bot 2"
+                  ]
+                ],
+                [
+                  "text",
+                  {
+                    "x": "512",
+                    "y": "84",
+                    "fontSize": "14",
+                    "fill": "#525252"
+                  },
+                  [
+                    "Second distinct job"
+                  ]
+                ],
+                [
+                  "text",
+                  {
+                    "x": "512",
+                    "y": "108",
+                    "fontSize": "14",
+                    "fill": "#525252"
+                  },
+                  [
+                    "Separate context"
+                  ]
+                ],
+                [
+                  "text",
+                  {
+                    "x": "512",
+                    "y": "132",
+                    "fontSize": "14",
+                    "fill": "#525252"
+                  },
+                  [
+                    "Clear routing rules"
+                  ]
+                ],
+                [
+                  "text",
+                  {
+                    "x": "512",
+                    "y": "176",
+                    "fontSize": "13",
+                    "fill": "#0C64C1"
+                  },
+                  [
+                    "Scope: Job B"
+                  ]
+                ]
+              ]
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "Each specialist Bot holds 1 job and its own brief so context stays clean."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "If it matches your workflow, you can route asks through a Bot that hands them to specialists. Routing everything through 1 Bot muddies its context and can get expensive. When your team already uses a Bot that routes asks this way, you can route through that Bot as well. Then send an ask to the right specialist on purpose, so the habit takes hold."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Try this"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Create a second focused Bot for a different job than the one your first focused Bot owns."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Save a 3-line roster skill that says which Bot owns which asks."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Send a real ask to the specialist that should own it."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "add-connected-apps-and-accounts": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "With 2 specialists on your roster, each Bot reaches into the tools its job needs, and those jobs don't always stay inside 1 account. Your jobs might span work and personal contexts, or more than 1 Slack or Drive, and research stalls halfway when the Bot can reach only some of the places your information lives. So add the connected apps your jobs need and, when a job calls for it, a second account for apps that support one, such as Gmail, which lets each Bot finish the research it starts."
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Connect what the jobs need"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Start with the high-value connected apps that link the tools your 2 specialists touch most often. Add a second account only when a job truly needs it, because a lean set of connections keeps each job's sources clear. To add one:"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Click the grid icon.",
+                [
+                  "figure",
+                  {
+                    "className": "photo"
+                  },
+                  [
+                    [
+                      "img",
+                      {
+                        "src": "/course-images/8bee78df30a6dc704f2e.png",
+                        "width": 115,
+                        "height": 190,
+                        "labels": [],
+                        "alt": "Bottom left of the sidebar highlighting the grid icon that opens Connect Apps."
+                      },
+                      []
+                    ],
+                    [
+                      "figcaption",
+                      {},
+                      [
+                        "The grid icon at the bottom left opens Connect Apps."
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Click the app.",
+                [
+                  "figure",
+                  {
+                    "className": "photo"
+                  },
+                  [
+                    [
+                      "img",
+                      {
+                        "src": "/course-images/fe65dd29793ea4236900.png",
+                        "width": 900,
+                        "height": 701,
+                        "labels": [],
+                        "alt": "The Connect Apps window displaying available and installed apps."
+                      },
+                      []
+                    ],
+                    [
+                      "figcaption",
+                      {},
+                      [
+                        "Connect Apps lists available and installed integrations."
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Click ",
+                [
+                  "strong",
+                  {},
+                  [
+                    "Connect"
+                  ]
+                ],
+                "."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "After you connect an app once, your Bots share that connection, so you don't repeat the setup for every specialist. That way each new Bot you add can start from the tools you already connected."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "className": "photo"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/0722e7048064c37a8c43.png",
+                "width": 900,
+                "height": 411,
+                "labels": [],
+                "alt": "App account panel showing the Add Another Account button."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "Select Add Another Account when a job needs a second account."
+              ]
+            ]
+          ]
+        ],
+        [
+          "figure",
+          {
+            "className": "photo"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/5c82feb38baccef50b0e.png",
+                "width": 900,
+                "height": 431,
+                "labels": [],
+                "alt": "Dialog to label a second account and select Connect."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "Label the second account and select Connect."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Troubleshoot without secrets"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "If a Connect card fails:"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Open Connect Apps."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "If the app's account shows a sign-in error, click ",
+                [
+                  "strong",
+                  {},
+                  [
+                    "Connect"
+                  ]
+                ],
+                ".",
+                [
+                  "figure",
+                  {
+                    "className": "photo"
+                  },
+                  [
+                    [
+                      "img",
+                      {
+                        "src": "/course-images/d4d406966a27ccac67b7.png",
+                        "width": 900,
+                        "height": 701,
+                        "labels": [],
+                        "alt": "Installed app page showing the Accounts section and Connect button."
+                      },
+                      []
+                    ],
+                    [
+                      "figcaption",
+                      {},
+                      [
+                        "Check the Accounts section on the installed app page to reconnect."
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "If that fails, remove the account and connect again."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Never paste passwords, API keys, or tokens into chat to force a connection, even when a quick fix feels tempting. Chat messages aren't a safe place for secrets, so use the Connect card or the secure prompt every time."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "className": "photo"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/22fec4cfaf97dece761d.png",
+                "width": 1000,
+                "height": 301,
+                "labels": [],
+                "alt": "A Connect card in chat for approving an app connection securely."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "Use the Connect card rather than pasting credentials into chat."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Try this"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "List the connected apps your 2 specialist Bots need."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Add any missing high-value connected apps, and add a second account only if a job truly needs it."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Confirm that more than 1 of your Bots can use each connection."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "finish-jobs-without-a-connected-app": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "Your connected apps now cover the tools your specialists use most, yet some steps in a job still run through a website, a portal, or a form that has no connected app. Those steps can stall a job at a login screen, and you shouldn't have to babysit every click to finish them. So let the Bot use the shared cloud computer and its browser for those sites, and handle the sign-in steps yourself when the Bot asks, which keeps the job moving to the finish."
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Connected app first, computer when needed"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "When a connected app exists for the service, prefer it, because a connected app gives the Bot a structured connection to that tool. When the path runs through a site or screen that has no connected app, have the Bot use the browser or the shared computer instead. The Bot then opens the site and works the way a person would, so the job still finishes without a connected app."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "className": "photo"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/57a44478c091933cd08f.png",
+                "width": 1920,
+                "height": 1160,
+                "labels": [],
+                "alt": "The Bot's own desktop window running on the shared cloud computer."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "The Bot opens sites in its own desktop window on the shared computer."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Human steps and shared sessions"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Some steps need a person, such as a CAPTCHA, two-factor authentication, or a secure form."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "When the Bot asks:"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Click ",
+                [
+                  "strong",
+                  {},
+                  [
+                    "Take over"
+                  ]
+                ],
+                ".",
+                [
+                  "figure",
+                  {
+                    "className": "photo"
+                  },
+                  [
+                    [
+                      "img",
+                      {
+                        "src": "/course-images/467f11d0ceb03457a110.png",
+                        "width": 1000,
+                        "height": 750,
+                        "labels": [],
+                        "alt": "Chat card asking the user to solve a CAPTCHA with a Take over button."
+                      },
+                      []
+                    ],
+                    [
+                      "figcaption",
+                      {},
+                      [
+                        "When a site needs a person, the Bot shows a Take over card."
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Complete the step."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Click ",
+                [
+                  "strong",
+                  {},
+                  [
+                    "I'm done"
+                  ]
+                ],
+                ".",
+                [
+                  "figure",
+                  {
+                    "className": "photo"
+                  },
+                  [
+                    [
+                      "img",
+                      {
+                        "src": "/course-images/2f6a6e98d2f66aff10b0.png",
+                        "width": 1920,
+                        "height": 1160,
+                        "labels": [],
+                        "alt": "Shared desktop control bar showing the user is in control with an I'm done button."
+                      },
+                      []
+                    ],
+                    [
+                      "figcaption",
+                      {},
+                      [
+                        "Finish the step and select I'm done to hand control back."
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Never paste passwords or API keys into chat, even when it seems faster. You can enter them on a card or on the computer when the Bot asks, so your secrets stay out of the conversation."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "className": "photo"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/e49c42291cb3721ddf8a.png",
+                "width": 1000,
+                "height": 330,
+                "labels": [],
+                "alt": "Secure input card in chat for entering a key or credential outside the message thread."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "Enter keys on the secure card rather than in chat."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Remember that your other Bots can reach a site login on the shared computer too, so treat those sessions as shared context. Sign in only where you're comfortable with every Bot on your account using that session, which keeps shared access a deliberate choice."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Try this"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Pick a step in your job that has no connected app, such as a website, a portal, or a form."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Ask the Bot to use the shared computer or browser for that step."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Complete any sign-in or CAPTCHA step yourself when the Bot asks, and keep secrets out of chat."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "keep-work-moving-from-mobile": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "Your Bots can now reach connected apps, extra accounts, and the shared computer, while your own day takes you to meetings, trips, and evenings away from the keyboard. Your work doesn't stop at a desk, so progress shouldn't stop when your laptop sleeps. Otherwise you remain the bottleneck for every next step. So check results and send steers from mobile, and let routines carry the work while you're away."
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Review and steer from mobile"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Install Grok Bot from the App Store on iOS or Google Play on Android, and sign in with the same account you use on desktop. Then open the same Bot on mobile and review a recent result, since it's the same Bot with the same job and brief. When something needs a nudge, send a short steer, just as you would from your desk. Keep mobile messages short so you can act between meetings and get back to your day."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Pair mobile with routines"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Pair mobile review with routines for overnight or weekday digests, so results arrive on schedule and you can read them from anywhere. That pairing moves a job forward while you're away and gives you a quick way to check it when you have a free minute."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Then decide which jobs can run unattended and which should stay draft-only. For high-stakes jobs, a draft-only setup means nothing ships without your eyes on it, while lower-stakes jobs can finish on their own."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Try this"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Open your focused Bot on mobile and review a recent result."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Send a short steer from mobile."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Decide which of your routines can run unattended and which should stay draft-only."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "set-allow-and-ask-rules": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "Your Bots now keep work moving while you're away, and that reach means a Bot with real tool access can change shared systems your whole team uses. Clear rules and a steady habit of reviewing approvals let you keep that speed without surprise side effects. So give your Bots allow and ask rules in plain language, and practice reviewing approvals before the Bot makes an external change."
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Write plain-language rules"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Go to Settings > Permissions."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Under Always Ask or Allow without Asking, click ",
+                [
+                  "strong",
+                  {},
+                  [
+                    "Add Rule"
+                  ]
+                ],
+                ".",
+                [
+                  "figure",
+                  {
+                    "className": "photo"
+                  },
+                  [
+                    [
+                      "img",
+                      {
+                        "src": "/course-images/9e24b4ed47ed19898f42.png",
+                        "width": 900,
+                        "height": 701,
+                        "labels": [],
+                        "alt": "Settings Permissions tab showing Always Ask and the Add Rule button."
+                      },
+                      []
+                    ],
+                    [
+                      "figcaption",
+                      {},
+                      [
+                        "Open Settings Permissions and select Add Rule under Always Ask or Allow without Asking."
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Write your rule in plain language, as you'd explain it to a new colleague.",
+                [
+                  "figure",
+                  {
+                    "className": "photo"
+                  },
+                  [
+                    [
+                      "img",
+                      {
+                        "src": "/course-images/40bae54e008d7b897776.png",
+                        "width": 900,
+                        "height": 701,
+                        "labels": [],
+                        "alt": "Add Rule form showing a draft-only rule written in plain language."
+                      },
+                      []
+                    ],
+                    [
+                      "figcaption",
+                      {},
+                      [
+                        "Write each rule in plain language in the Add Rule form."
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Say what the Bot may do on its own and what must wait for your approval. Start from the approval line in your expectations and the preferences you already wrote, because they name the actions that matter most to you. Plain wording leaves little room for misreading, so the Bot applies each rule the way you meant it."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Review before external changes"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "When an approval appears, review it before you allow the external change, because a quick look catches a wrong recipient or an unfinished draft before anyone else sees it. Prefer draft-only for outbound messages until you trust the pattern, which lets you watch how the Bot handles them before anything reaches your audience. Your organization's policy still sits on top of your personal rules, so your rules work inside the limits your team already sets."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "className": "photo"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/93643fe2113f3b228c75.png",
+                "width": 920,
+                "height": 720,
+                "labels": [],
+                "alt": "Settings Permissions Approvals menu showing Team Managed policy with Run everything disabled."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "Team Managed approvals sit on top of personal rules."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Try this"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Give your Bots 2 Allow without Asking rules and 2 Always Ask rules in plain language."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Add a rule that outbound messages stay draft-only until you approve them."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Ask the Bot to send a test, then click ",
+                [
+                  "strong",
+                  {},
+                  [
+                    "Discard"
+                  ]
+                ],
+                ".",
+                [
+                  "figure",
+                  {
+                    "className": "photo"
+                  },
+                  [
+                    [
+                      "img",
+                      {
+                        "src": "/course-images/311a0aa10df01e9a3db6.png",
+                        "width": 1025,
+                        "height": 553,
+                        "labels": [],
+                        "alt": "Mail draft approval card in chat showing Discard and Send buttons."
+                      },
+                      []
+                    ],
+                    [
+                      "figcaption",
+                      {},
+                      [
+                        "A Mail draft card shows Discard and Send buttons before anything goes out."
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "figure",
+                  {
+                    "className": "photo"
+                  },
+                  [
+                    [
+                      "img",
+                      {
+                        "src": "/course-images/46b7e501168d509a44b0.png",
+                        "width": 1005,
+                        "height": 365,
+                        "labels": [],
+                        "alt": "Mail draft card updated to Mail Discarded with the Bot confirming nothing was sent."
+                      },
+                      []
+                    ],
+                    [
+                      "figcaption",
+                      {},
+                      [
+                        "After selecting Discard, the card shows Mail Discarded and the Bot confirms."
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "test-a-workflow-before-you-trust-it": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "Your rules and approvals guard the actions that reach other people, and the skills and routines you built can now take on more of your week. A workflow that worked once can still fail loudly in front of a customer or teammate, though, so a short validation pass comes first. When you run the same inputs, compare each result with the expected output, try failure cases, and add human checkpoints, you can trust the automation with real work."
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Define test cases"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Define 2 to 3 test cases for a skill or routine you already built, and make at least 1 of them a failure or edge case. The usual inputs show whether the workflow handles everyday work, while the edge case shows what happens when something arrives incomplete or unexpected, which often reveals problems a single success hides."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "For each case, write the expected output in a line you can check quickly. A clear line turns review into a quick yes or no, so you spot misses without rereading every result in detail."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Run, note misses, add checkpoints"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Run the cases with the same inputs and note every miss, because a pattern of misses points to the step that needs work. Where a mistake would cost you, such as a message to a customer or a change to a shared file, add a human checkpoint so you review that step before it goes further."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Pause any routine that runs the workflow until it passes your test cases, and share the workflow only after it passes. By that point you've watched it handle everyday inputs and edge cases, so you can trust it in front of a customer."
+          ]
+        ],
+        [
+          "figure",
+          {
+            "className": "photo"
+          },
+          [
+            [
+              "img",
+              {
+                "src": "/course-images/ab2bbf2bd26e7e191562.png",
+                "width": 320,
+                "height": 160,
+                "labels": [],
+                "alt": "Activity Upcoming list showing routines paused while test cases run."
+              },
+              []
+            ],
+            [
+              "figcaption",
+              {},
+              [
+                "Pause routines under Upcoming until your test cases pass."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Try this"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Pick a skill or routine you already built."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Write 2 to 3 test cases, including 1 edge case, and the expected output for each."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Run the cases, note misses, and add a human checkpoint where a miss would cost you."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Pause any routine that runs the workflow until it passes your test cases, and share it only after it passes, so you can trust it with a customer."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "share-a-bot-with-your-team": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "You've tested a workflow until you trust it, and that proven pattern can help the people you work with too. A teammate who wants the same result needs a safe first run, not a chat transcript, because a transcript shows what happened once without showing how to repeat it. So prepare and share the Bot behind your win, which lets a teammate reach the same outcome without starting from zero."
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "What to include"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Include the job, the inputs, the outputs, the rules for when a human must approve, and where sources live and where drafts land. Each piece answers a question your teammate would otherwise ask you, so they can finish the first run on their own."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Add a short first-run checklist too, because a few ordered steps help your teammate succeed on the first try. When that first run works, they're far more likely to keep using the pattern and adapt it to their own jobs."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "What not to share"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Leave out secrets, private account sessions, and unsafe allow rules, because anything in the Bot goes to every person who uses it. The connected apps and secrets you add work the same for everyone who chats with the Bot, so check each one and remove any your teammates shouldn't use before you share. In a teammate's own chat, the Bot asks before it uses one of their personal accounts, and that connection is never used for anyone else."
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "When the Bot takes outbound actions, set them to draft-only before you share it, so your teammate's first run stays safe while they learn how the Bot behaves. That way nothing leaves their hands until they've reviewed it."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Share the Bot with a teammate"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Once you've added the checklist, removed secrets, and set outbound actions to draft-only, share the Bot so only 1 teammate gets access:"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "At the top of the chat, click ",
+                [
+                  "strong",
+                  {},
+                  [
+                    "Private"
+                  ]
+                ],
+                ".",
+                [
+                  "figure",
+                  {
+                    "className": "photo"
+                  },
+                  [
+                    [
+                      "img",
+                      {
+                        "src": "/course-images/97adfe982d40c5c3a994.png",
+                        "width": 1000,
+                        "height": 140,
+                        "labels": [],
+                        "alt": "Chat header showing the Private button at the top right."
+                      },
+                      []
+                    ],
+                    [
+                      "figcaption",
+                      {},
+                      [
+                        "The Private button at the top of the chat opens sharing."
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "In the Share this Bot panel, for Who has access, click ",
+                [
+                  "strong",
+                  {},
+                  [
+                    "People you invite"
+                  ]
+                ],
+                ".",
+                [
+                  "figure",
+                  {
+                    "className": "photo"
+                  },
+                  [
+                    [
+                      "img",
+                      {
+                        "src": "/course-images/29645f244cd4f650d4e8.png",
+                        "width": 500,
+                        "height": 480,
+                        "labels": [],
+                        "alt": "The Share this Bot panel displaying sharing controls."
+                      },
+                      []
+                    ],
+                    [
+                      "figcaption",
+                      {},
+                      [
+                        "The Share this Bot panel controls teammate access."
+                      ]
+                    ]
+                  ]
+                ],
+                [
+                  "figure",
+                  {
+                    "className": "photo"
+                  },
+                  [
+                    [
+                      "img",
+                      {
+                        "src": "/course-images/8b31b9a3467ccaeb3225.png",
+                        "width": 500,
+                        "height": 620,
+                        "labels": [],
+                        "alt": "Share this Bot panel showing People you invite selected under Who has access."
+                      },
+                      []
+                    ],
+                    [
+                      "figcaption",
+                      {},
+                      [
+                        "Choose People you invite under Who has access."
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Click ",
+                [
+                  "strong",
+                  {},
+                  [
+                    "Add people or groups"
+                  ]
+                ],
+                ", and then click your teammate in the list.",
+                [
+                  "figure",
+                  {
+                    "className": "photo"
+                  },
+                  [
+                    [
+                      "img",
+                      {
+                        "src": "/course-images/f5e3c720fc7a780c0bae.png",
+                        "width": 500,
+                        "height": 620,
+                        "labels": [],
+                        "alt": "Share this Bot panel showing Add people or groups with a teammate list."
+                      },
+                      []
+                    ],
+                    [
+                      "figcaption",
+                      {},
+                      [
+                        "Select Add people or groups and pick your teammate."
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Your teammate then:"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Clicks ",
+                [
+                  "strong",
+                  {},
+                  [
+                    "+"
+                  ]
+                ],
+                "."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Clicks ",
+                [
+                  "strong",
+                  {},
+                  [
+                    "Browse Team Bots"
+                  ]
+                ],
+                ".",
+                [
+                  "figure",
+                  {
+                    "className": "photo"
+                  },
+                  [
+                    [
+                      "img",
+                      {
+                        "src": "/course-images/981f01a3c18a849b23d2.png",
+                        "width": 560,
+                        "height": 280,
+                        "labels": [],
+                        "alt": "Plus button menu showing Browse Team Bots."
+                      },
+                      []
+                    ],
+                    [
+                      "figcaption",
+                      {},
+                      [
+                        "Your teammate opens the plus menu and selects Browse Team Bots."
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Finds the Bot and clicks ",
+                [
+                  "strong",
+                  {},
+                  [
+                    "Add"
+                  ]
+                ],
+                ".",
+                [
+                  "figure",
+                  {
+                    "className": "photo"
+                  },
+                  [
+                    [
+                      "img",
+                      {
+                        "src": "/course-images/60802fe37a54a4963473.png",
+                        "width": 639,
+                        "height": 561,
+                        "labels": [],
+                        "alt": "Team Bots dialog listing shared Bots with an Add button next to each."
+                      },
+                      []
+                    ],
+                    [
+                      "figcaption",
+                      {},
+                      [
+                        "Your teammate finds the Bot and selects Add."
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Keep exploring role patterns"
+          ]
+        ],
+        [
+          "p",
+          {},
+          [
+            "Once your teammate finishes a first run with the Bot you shared, send them to the ",
+            [
+              "a",
+              {
+                "href": "https://x.ai/bot/guides"
+              },
+              [
+                "Grok Bot Guides"
+              ]
+            ],
+            " for more role patterns. The guides offer fresh ideas for their own jobs, so the pattern you shared becomes a starting point rather than the only option."
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Try this"
+          ]
+        ],
+        [
+          "ol",
+          {},
+          [
+            [
+              "li",
+              {},
+              [
+                "Update the brief of the Bot for the job you picked so it covers the job, inputs, outputs, rules for when a human must approve, and where sources live and where drafts land."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Add a short first-run checklist, and remove any secrets and unsafe allow rules."
+              ]
+            ],
+            [
+              "li",
+              {},
+              [
+                "Share the draft-only Bot with a teammate and ask for feedback on their first run."
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,710 @@
+{
+  "intro-to-ai-models": [
+    [
+      "h2",
+      {},
+      [
+        "Deterministic vs. probabilistic"
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "Let’s talk about how AI models work."
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "You can think of them like super intelligent, general purpose API endpoints. Just like you would integrate the Stripe API to handle payments, or Twilio to send text messages, you can call an AI model to solve a variety of tasks."
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "The biggest difference is: ",
+        [
+          "strong",
+          {},
+          [
+            "you are not guaranteed to get the same results every time"
+          ]
+        ],
+        "."
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "Traditional software is deterministic. Given some input, if you run the program again, you will get the same output. A developer has explicitly written code to handle the paved path."
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "AI models are not this way. They are probabilistic. This means there are many different paths the model might take given the same input."
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        [
+          "img",
+          {
+            "src": "/course-images/5b128c3a4e0a36aa8abf.png",
+            "width": 1533,
+            "height": 1014,
+            "labels": [],
+            "alt": "Two different paths to take, deterministic vs probabilistic"
+          },
+          []
+        ]
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "The first piece of your AI mental model is to ",
+        [
+          "strong",
+          {},
+          [
+            "never assume you are guaranteed to get the same answer every time"
+          ]
+        ],
+        "."
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "When the AI model decides to pick a path, how does it determine what to output? Under the hood, these models are predicting the next chunk of text to respond based on two things:"
+      ]
+    ],
+    [
+      "ol",
+      {},
+      [
+        [
+          "li",
+          {},
+          [
+            "The information the model was “trained” on"
+          ]
+        ],
+        [
+          "li",
+          {},
+          [
+            "What you provide the model as an input, called a “prompt”"
+          ]
+        ]
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "Given a prompt like \"What is the meaning of life? Respond with a single word,\" the model predicts the next word to display. This has two important implications:"
+      ]
+    ],
+    [
+      "ol",
+      {},
+      [
+        [
+          "li",
+          {},
+          [
+            "The same model and prompt can give a ",
+            [
+              "strong",
+              {},
+              [
+                "different response to the same question"
+              ]
+            ]
+          ]
+        ],
+        [
+          "li",
+          {},
+          [
+            [
+              "strong",
+              {},
+              [
+                "Models don't always follow your instructions"
+              ]
+            ],
+            ", including a one-word constraint"
+          ]
+        ]
+      ]
+    ],
+    [
+      "h2",
+      {},
+      [
+        "Choosing a model"
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "How do you know which model to use?"
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "AI models vary in their level of intelligence, speed to respond, cost, and areas of expertise. Some models are fast and cheap, but cannot solve deeper technical problems which require more thinking."
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "Other models are slower and more expensive, but can “think” and work on problems for significantly longer when you have more complicated tasks."
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        [
+          "img",
+          {
+            "src": "/course-images/ae48609532272d0d0003.png",
+            "width": 1000,
+            "height": 1000,
+            "labels": [],
+            "alt": "AI model comparison chart showing different models plotted by intelligence vs speed vs cost"
+          },
+          []
+        ]
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "The ultimate goal is a model that is incredibly smart, extremely fast, and very affordable. Whether that model exists today is a question of your use case."
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "For building software, current models are very capable for a variety of coding tasks."
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "New models are released almost every month, and the state of the art in AI is continuously being redefined. This means you can expect to see even smarter models, which are more capable of solving coding, planning, or other tasks for building software in the future."
+      ]
+    ],
+    [
+      "h2",
+      {},
+      [
+        "Modalities"
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "You can also interact with models in different ways, or “modalities”. For example, through text into a chatbot, generating an image, talking to a virtual AI, or even generating video from prompts."
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "Model quality is improving rapidly, so it's important to pay attention to the latest model releases. For example, video generation models were not very good just a few years ago, but are now quite realistic."
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "For building software, using different modalities might look like:"
+      ]
+    ],
+    [
+      "ol",
+      {},
+      [
+        [
+          "li",
+          {},
+          [
+            "Using text to describe the product or feature you want to build, working with the AI together to define a plan"
+          ]
+        ],
+        [
+          "li",
+          {},
+          [
+            "Using images to share mockups or designs for the UI you’re trying to build, or providing feedback back to the AI model if the spacing or colors aren’t right"
+          ]
+        ],
+        [
+          "li",
+          {},
+          [
+            "Using voice to transcribe what you’re saying into an input for the AI model, saving you from needing to type out long or detailed instructions"
+          ]
+        ]
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "Before we talk about how to use AI models effectively, it’s helpful to understand their limitations. Let’s dig into that more in our next lesson."
+      ]
+    ]
+  ],
+  "spotting-hallucinations": [
+    [
+      "h2",
+      {},
+      [
+        "Why models hallucinate"
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "A model does not look a fact up and then answer. It continues a sequence, picking the next likely token from patterns in its training."
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "When those patterns are thin, the continuation can still sound specific and sure. That confident, wrong output is a hallucination. The model often fills the gap instead of saying it does not know."
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "Training also stops at a knowledge cutoff. A library released after that date, or a function renamed last month, is outside what the model memorized. It may still answer, using an older pattern that no longer matches the docs."
+      ]
+    ],
+    [
+      "h2",
+      {},
+      [
+        "Hallucinations in code"
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "When you ask for code, a hallucination often looks like a normal API. The name fits the library's style. The call looks like something you would write. It just is not real."
+      ]
+    ],
+    [
+      "ul",
+      {},
+      [
+        [
+          "li",
+          {},
+          [
+            "A method that matches the library's naming style but is not in the documentation"
+          ]
+        ],
+        [
+          "li",
+          {},
+          [
+            "An import pulled from the wrong package"
+          ]
+        ],
+        [
+          "li",
+          {},
+          [
+            "A configuration key that looks reasonable and is silently ignored"
+          ]
+        ]
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "Treat the suggestion as a draft. Run it. If the editor marks an import as missing, or a test fails, that error is better context than another guess. Hand the error back and ask for a fix that uses the real API."
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "The same check applies after the knowledge cutoff. A function renamed last month is not something the model can remember. The current docs can."
+      ]
+    ],
+    [
+      "h2",
+      {},
+      [
+        "Other limitations"
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "Models can agree with you when you are wrong. A reply that opens with praise is not evidence. It is a style of continuation, the same way a hallucination is."
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "They are also weak at jobs ordinary software already does well: counting characters, exact arithmetic, and producing a truly random value. Use code for those. Use the model to draft, explain, and revise."
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "The habit that makes the rest of this useful: every suggestion is a starting point. You still verify it. The next sections cover the mechanics behind that work: tokens, context, tools, and agents."
+      ]
+    ]
+  ],
+  "how-usage-is-measured": [
+    [
+      "h2",
+      {},
+      [
+        "What a token is"
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "Models do not read words the way you do. They split text into tokens: small chunks that may be a whole word, part of a word, or a piece of punctuation."
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "A short word might be one token. A longer word can be several. Spaces and punctuation can be tokens too."
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "You are billed and timed in tokens, not in words or characters. Price is per token. Speed is often described as tokens per second, how fast the reply streams back."
+      ]
+    ],
+    [
+      "h2",
+      {},
+      [
+        "Input, output, and cost"
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "A request has two buckets."
+      ]
+    ],
+    [
+      "ul",
+      {},
+      [
+        [
+          "li",
+          {},
+          [
+            "Input tokens: your prompt, the prior conversation, and any files or tool results you include."
+          ]
+        ],
+        [
+          "li",
+          {},
+          [
+            "Output tokens: what the model generates back."
+          ]
+        ]
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "Generating text costs more compute than reading it, so output tokens usually cost several times what input tokens cost. Long replies and huge pasted files are the usual surprise on a bill."
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "Ask for a short answer when you do not need a long one, and do not resend the whole project on every turn. What you choose to include is the next section: context."
+      ]
+    ],
+    [
+      "h2",
+      {},
+      [
+        "Streaming"
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "The model produces one token at a time, then uses that token to predict the next. That is why a chat reply appears to type itself."
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "Streaming means you can read the start of an answer before the end exists, and stop the run if it goes off track. You do not have to wait for a long reply to finish before you interrupt it."
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "Products also try to spend fewer tokens for you, for example by caching a repeated prompt prefix so later turns do not pay full price to resend it."
+      ]
+    ]
+  ],
+  "what-the-model-can-see": [
+    [
+      "h2",
+      {},
+      [
+        "Context is working memory"
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "A sharper sentence helps, but the bigger lever is what you put in front of the model. Context is the working list it can see for this conversation: instructions, your message, files, and earlier replies."
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "Think of a recipe. Ingredients go in, a plan is followed, and a result comes out. Two people can follow the same recipe and still not plate the same dish."
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "Coding with a model is similar. You supply the project and a goal, and you get a change to review. The ingredients decide the result more than the wording of one sentence."
+      ]
+    ],
+    [
+      "h2",
+      {},
+      [
+        "What goes in the list"
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "At the top is usually a system prompt. The product puts standing rules there: tone, which tools are allowed, and constraints the model should follow."
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "Then your message. The model is good at inferring intent, and a clear goal still helps. A screenshot or a mock can be attached, and the model reads that image as part of the same context."
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "After you send it, the reply is appended. Every turn stays on the list, and the list gets longer. Managing that list is a skill."
+      ]
+    ],
+    [
+      "h2",
+      {},
+      [
+        "Context limits"
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "Each model will accept only so much context. Past that, the product has to summarize, drop older turns, or refuse the next message. Many tools show you how full the window is."
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "So far this is context you choose to include. The next step is letting the model go get context itself. That is tool calling."
+      ]
+    ]
+  ],
+  "letting-the-model-act": [
+    [
+      "h2",
+      {},
+      [
+        "A tool is a skill the app runs"
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "A tool is a capability the application exposes so the model can ask for it by name. The model does not run the tool itself. It emits a structured request, and the app performs the action and returns the result."
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "Search, reading a file, and running a command are tools. The model decides which one fits the question, and the app is what actually does the work."
+      ]
+    ],
+    [
+      "h2",
+      {},
+      [
+        "What a tool definition contains"
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "A tool definition has a name, a description of when to use it, and a list of parameters. Those parameters are usually a JSON schema: which fields are required, and what type each one is."
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "The model fills in the parameters from the conversation. The app checks them, runs the tool, and puts the output back into context so the next reply can use it."
+      ]
+    ],
+    [
+      "h2",
+      {},
+      [
+        "Cost, and a shared plug"
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "Every tool result is more tokens. A long file or a noisy search can crowd out the rest of the conversation, so tools should return the smallest useful answer."
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "Tool definitions are also how different products share the same idea. One common plug is the Model Context Protocol, which lets an app offer the same tools to more than one model."
+      ]
+    ]
+  ],
+  "tools-in-a-loop": [
+    [
+      "h2",
+      {},
+      [
+        "An agent is tools in a loop"
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "An agent is a model that can call tools, read the result, and decide the next step without you prompting every action. The loop is: look at the goal, pick a tool, observe what came back, and repeat until the task is done or it needs you."
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "That is different from one reply. A single answer is a turn. An agent is a sequence of turns the product keeps going."
+      ]
+    ],
+    [
+      "h2",
+      {},
+      [
+        "How the work changes"
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "You still set the goal, the constraints, and what done looks like. The agent handles the middle: finding files, running checks, and revising after an error."
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "You review the outcome. A failing test, a diff, or a screenshot is better evidence than the agent’s description of what it did."
+      ]
+    ],
+    [
+      "h2",
+      {},
+      [
+        "What to hand off"
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "Hand off work that has a clear check. A bug with a failing test, a rename across a folder, or a page that should match a mock are good fits."
+      ]
+    ],
+    [
+      "p",
+      {},
+      [
+        "Keep the decisions that depend on taste, private data, or a commitment you have not made. The agent can draft those, and you decide."
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,6 @@
+* text=auto
+*.mp4 binary
+*.webp binary
+*.png binary
+*.jpg binary
+*.vtt text eol=lf

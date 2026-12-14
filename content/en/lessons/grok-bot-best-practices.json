@@ -1,0 +1,1756 @@
+{
+  "main": [
+    [
+      "p",
+      {
+        "className": "lede"
+      },
+      [
+        "Grok Bot gives you AI teammates, called Bots. They work on their own cloud computer and keep going after you close your laptop. Use these to hand off real work with confidence, spend less time fixing output, and stay in control of anything a Bot sends in your name. You don't need a long setup to see value. Start playing with a Bot in your real work, and adapt it to your role as you go."
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Set up your Bots for focused work"
+          ]
+        ],
+        [
+          "section",
+          {
+            "className": "prac"
+          },
+          [
+            [
+              "h3",
+              {},
+              [
+                "1. Start small and grow your roster on purpose"
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                "Bots that overlap lead to duplicate and conflicting work. Start with a small roster, a Chief of Staff and one specialist. Add a new Bot only when you can explain why an existing Bot can't do the work. Save a roster skill that lists each Bot and its role. Give it to every Bot so they know who to work with when an ask is unclear or overlaps. You can also share a Team Bot with others at your company alongside your personal Bots."
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Example:"
+                  ]
+                ],
+                " A marketing manager starts with a Chief of Staff and a Campaign Reporter. A few weeks later, the weekly social recap grows into a full job with many tasks. She creates a Social Recap Bot to own it."
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "More Information:"
+                  ]
+                ],
+                " ",
+                [
+                  "a",
+                  {
+                    "href": "https://docs.grok.com/grok-bot/bots"
+                  },
+                  [
+                    "Create and manage Bots"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "section",
+          {
+            "className": "prac"
+          },
+          [
+            [
+              "h3",
+              {},
+              [
+                "2. Use a Chief of Staff as your front door, not a bottleneck"
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                "A Chief of Staff Bot can do many tasks. It can route requests, keep a roster of your specialists, pull together a daily summary, and keep things organized for you. Pin it to the top of the sidebar so it's always one click away. You don't have to route every task through it, though. When a task clearly belongs to a specialist, you can go directly to that Bot. Extra routing uses more of your usage allowance and makes it harder for the Bot to focus. Make your Chief of Staff your primary Bot. Brief it with a voice memo about your job and key metrics. Tell it what you love doing and what processes need fixing. It can then help you build the team you need."
+              ]
+            ],
+            [
+              "figure",
+              {
+                "className": "photo"
+              },
+              [
+                [
+                  "img",
+                  {
+                    "src": "/course-images/445b2b2d856672e9e5d8.png",
+                    "width": 560,
+                    "height": 360,
+                    "labels": [],
+                    "alt": "A pinned Bot at the top of the Grok Bot sidebar with its menu open, showing Unpin, Mark as Unread, New window, Copy conversation ID, Hide from sidebar, and Replace with different Bot."
+                  },
+                  []
+                ],
+                [
+                  "figcaption",
+                  {},
+                  [
+                    "A pinned Bot stays at the top of the sidebar."
+                  ]
+                ]
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Example:"
+                  ]
+                ],
+                " Each morning, ask your Chief of Staff what needs your attention today. When you need a customer update summary, open your Customer Bot directly and ask it there. A cross-account routine comes back as one summary plus one message per account that you can forward."
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "More Information:"
+                  ]
+                ],
+                " ",
+                [
+                  "a",
+                  {
+                    "href": "https://docs.grok.com/grok-bot/bots"
+                  },
+                  [
+                    "Create and manage Bots"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "section",
+          {
+            "className": "prac"
+          },
+          [
+            [
+              "h3",
+              {},
+              [
+                "3. Brief your Bot like a new teammate"
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                "Brief the Bot in chat the way you'd brief a colleague on their first day. An easy way to do this is by talking to your Bot in a voice memo. Cover these 4 lines, and ask the Bot to remember them:"
+              ]
+            ],
+            [
+              "ul",
+              {},
+              [
+                [
+                  "li",
+                  {},
+                  [
+                    [
+                      "strong",
+                      {},
+                      [
+                        "Name:"
+                      ]
+                    ],
+                    " what you call it in chat."
+                  ]
+                ],
+                [
+                  "li",
+                  {},
+                  [
+                    [
+                      "strong",
+                      {},
+                      [
+                        "Job:"
+                      ]
+                    ],
+                    " the one area it owns, in a few words."
+                  ]
+                ],
+                [
+                  "li",
+                  {},
+                  [
+                    [
+                      "strong",
+                      {},
+                      [
+                        "Description:"
+                      ]
+                    ],
+                    " what it owns, what it reads, and what it returns."
+                  ]
+                ],
+                [
+                  "li",
+                  {},
+                  [
+                    [
+                      "strong",
+                      {},
+                      [
+                        "Never:"
+                      ]
+                    ],
+                    " the line it doesn't cross."
+                  ]
+                ]
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                "The Never line is the one people skip. It's the line that lets you hand the Bot real work. Use Never lines for content too, not just actions."
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Example:"
+                  ]
+                ],
+                " Name: Account Brief Writer. Job: Account briefs. Description: Reads the CRM and recent email for an account, and returns a one-page brief for me to check. Never: Invent ARR or commercial figures. Label anything that is unverified."
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "More Information:"
+                  ]
+                ],
+                " ",
+                [
+                  "a",
+                  {
+                    "href": "https://docs.grok.com/grok-bot/bots"
+                  },
+                  [
+                    "Create and manage Bots"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "section",
+          {
+            "className": "prac"
+          },
+          [
+            [
+              "h3",
+              {},
+              [
+                "4. Give each Bot one role"
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                "A Bot that owns one role builds a sharp memory around that job. You stop repeating context every time you ask for help. Bots that try to handle everything produce weaker results and are harder to fix when something goes wrong. Before you create a Bot, make sure you can describe its job and purpose in a few words, not a single task. If it creates an output you still do by hand, have the Bot do that last step too. Treat each Bot as a teammate with a full role, not a tool that only automates a single task."
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Example:"
+                  ]
+                ],
+                " Instead of one Bot called People Helper, create a Recruiting Coordinator. It books candidate interviews and drafts offer letters for your review. It follows up if the interviewer hasn’t posted feedback for over 8 hours."
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "More Information:"
+                  ]
+                ],
+                " ",
+                [
+                  "a",
+                  {
+                    "href": "https://docs.grok.com/grok-bot/how-grok-bot-works"
+                  },
+                  [
+                    "How Grok Bot works"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "section",
+          {
+            "className": "prac"
+          },
+          [
+            [
+              "h3",
+              {},
+              [
+                "5. Connect the tools you use every day"
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                "A Bot reaches your work 2 ways. It can use a connected app, like email or your calendar. It can also use its own computer, which can sign in to most websites. Use a connected app when one exists, because it gives the Bot a more structured and reliable connection. Use the computer when nothing else reaches the tool. Tell the Bot once where the work lives so you stop having to give it links. After you connect the apps, ask the Bot to read through them."
+              ]
+            ],
+            [
+              "figure",
+              {
+                "className": "photo"
+              },
+              [
+                [
+                  "img",
+                  {
+                    "src": "/course-images/3c63d493c0fc1d9e63ed.png",
+                    "width": 992,
+                    "height": 474,
+                    "labels": [],
+                    "alt": "The user asks the Bot to connect email, calendar, CRM, and the shared drive. The Bot shows Gmail and Google Calendar cards, each with a Connect button."
+                  },
+                  []
+                ],
+                [
+                  "figcaption",
+                  {},
+                  [
+                    "Connect each tool you use every day so the Bot can do meeting prep."
+                  ]
+                ]
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Example:"
+                  ]
+                ],
+                " A sales rep connects email, calendar, CRM, and the shared drive before asking the Bot to do meeting prep. For a partner portal with no connected app, the Bot signs in on its computer instead."
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "More Information:"
+                  ]
+                ],
+                " ",
+                [
+                  "a",
+                  {
+                    "href": "https://docs.grok.com/grok-bot/computer-and-apps"
+                  },
+                  [
+                    "Use the computer and apps"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Hand off work clearly"
+          ]
+        ],
+        [
+          "section",
+          {
+            "className": "prac"
+          },
+          [
+            [
+              "h3",
+              {},
+              [
+                "6. Give every task 4 parts"
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                "A clear prompt tells the Bot what to do, where to work, what to avoid, and what finished work looks like. The better your prompt, the better your outcome. When a task comes back incomplete, the cause is usually a vague ask, a missing link, or a sign-in page. Ask your Bot to save these 4 parts as a skill, like a process a coworker would follow:"
+              ]
+            ],
+            [
+              "ol",
+              {},
+              [
+                [
+                  "li",
+                  {},
+                  [
+                    [
+                      "strong",
+                      {},
+                      [
+                        "Outcome:"
+                      ]
+                    ],
+                    " what should be finished when the Bot stops."
+                  ]
+                ],
+                [
+                  "li",
+                  {},
+                  [
+                    [
+                      "strong",
+                      {},
+                      [
+                        "Sources:"
+                      ]
+                    ],
+                    " which apps, websites, files, or conversations matter."
+                  ]
+                ],
+                [
+                  "li",
+                  {},
+                  [
+                    [
+                      "strong",
+                      {},
+                      [
+                        "Constraints:"
+                      ]
+                    ],
+                    " what the Bot must avoid or ask before doing."
+                  ]
+                ],
+                [
+                  "li",
+                  {},
+                  [
+                    [
+                      "strong",
+                      {},
+                      [
+                        "Deliverable:"
+                      ]
+                    ],
+                    " what it hands back, and in what shape."
+                  ]
+                ]
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Example:"
+                  ]
+                ],
+                " Summarize this week's customer feedback from the support channel and the survey sheet. Skip anything already logged in the tracker. Return a one-page summary with a link to each source, and stop before you post it anywhere."
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "More Information:"
+                  ]
+                ],
+                " ",
+                [
+                  "a",
+                  {
+                    "href": "https://docs.grok.com/grok-bot/chat-and-collaboration"
+                  },
+                  [
+                    "Message and collaborate"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "section",
+          {
+            "className": "prac"
+          },
+          [
+            [
+              "h3",
+              {},
+              [
+                "7. Pick a first task you can check"
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                "The best first task repeats, waits on you today, and is useful without sending anything. Read-and-prepare work like reports, triage, research digests, and outreach drafts fits that shape. You can review before sharing with a wider audience."
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Example:"
+                  ]
+                ],
+                " A recruiter asks a Bot to watch 3 job boards each morning and list new roles that match open positions. Nothing gets sent, and the recruiter checks the list against the boards. Another good first job is a request you keep sending to another team and then wait on. A Bot can let you run it yourself."
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "More Information:"
+                  ]
+                ],
+                " ",
+                [
+                  "a",
+                  {
+                    "href": "https://docs.grok.com/grok-bot/get-started"
+                  },
+                  [
+                    "Get started"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "section",
+          {
+            "className": "prac"
+          },
+          [
+            [
+              "h3",
+              {},
+              [
+                "8. Review the first result like a manager"
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                "Read a Bot's first output the way you'd read a new hire's first piece of work. Ask yourself 3 questions: Did it finish without a nudge, did proof come with it, and would you forward it as it is? For important decisions, ask the Bot to check the current source instead of relying on memory. Instead of fixing it yourself, give your Bot feedback."
+              ]
+            ],
+            [
+              "figure",
+              {
+                "className": "photo"
+              },
+              [
+                [
+                  "img",
+                  {
+                    "src": "/course-images/5553a9f7371661205b6a.png",
+                    "width": 992,
+                    "height": 627,
+                    "labels": [],
+                    "alt": "A pricing summary lists Jira prices under a source link. The user asks for a recheck, and the Bot rechecks its older source."
+                  },
+                  []
+                ],
+                [
+                  "figcaption",
+                  {},
+                  [
+                    "Check each source link, then ask the Bot to recheck old pages."
+                  ]
+                ]
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Example:"
+                  ]
+                ],
+                " A Bot sends you a competitor pricing summary. Before you share it, click each source link to confirm the prices. Ask the Bot to recheck any page it read more than a day ago."
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "More Information:"
+                  ]
+                ],
+                " ",
+                [
+                  "a",
+                  {
+                    "href": "https://docs.grok.com/grok-bot/files-and-results"
+                  },
+                  [
+                    "Files and results"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "section",
+          {
+            "className": "prac"
+          },
+          [
+            [
+              "h3",
+              {},
+              [
+                "9. Show the Bot how you do the task"
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                "Some workflows are easier to show than describe. Demonstrate the task once on the Bot's computer with Teach a task, or send it a screen recording. Then have it turn the recording into a skill. Treat the result as a draft and add decision rules, failure handling, and approval points before you rely on it. Keep passwords and other sensitive information out of the demonstration."
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Example:"
+                  ]
+                ],
+                " When Teach a task is available, an account executive opens the computer view in a one-to-one chat and clicks Teach a task. She walks the Bot through how she researches stakeholders on a social network. The Bot saves the steps as a skill she reuses before every account review."
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "More Information:"
+                  ]
+                ],
+                " ",
+                [
+                  "a",
+                  {
+                    "href": "https://docs.grok.com/grok-bot/skills-routines-and-automations"
+                  },
+                  [
+                    "Skills and routines"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Build memory and repeatable workflows"
+          ]
+        ],
+        [
+          "section",
+          {
+            "className": "prac"
+          },
+          [
+            [
+              "h3",
+              {},
+              [
+                "10. Turn corrections into lasting rules"
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                "In a long chat, the Bot stops tracking older messages. You can still scroll back and read them, but the Bot won't always use them. Tell the Bot to remember rules that last, and put facts that change in a file. Have the Bot propose what it learned and wait for your yes before it updates its brief. If you correct the same mistake twice, make it a rule instead of typing the correction again. You can also save style rules as a skill, such as a writing standards skill that every drafting Bot uses."
+              ]
+            ],
+            [
+              "figure",
+              {
+                "className": "photo"
+              },
+              [
+                [
+                  "img",
+                  {
+                    "src": "/course-images/5afd7ea34b899623a9f9.png",
+                    "width": 992,
+                    "height": 257,
+                    "labels": [],
+                    "alt": "The user asks the Bot to add a rule to its time limits file. The Bot confirms the file now skips cases that wait on a customer."
+                  },
+                  []
+                ],
+                [
+                  "figcaption",
+                  {},
+                  [
+                    "Tell the Bot to add a rule to its time limits file."
+                  ]
+                ]
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                "If results are weak, keep coaching the Bot with good and bad examples. Ask what memory, skills, and purpose it has."
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Example:"
+                  ]
+                ],
+                " An operations Bot flags a case as late even though the case is waiting on the customer. You tell the Bot to add a rule to its time limits file so future runs skip cases that wait on a customer."
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "More Information:"
+                  ]
+                ],
+                " ",
+                [
+                  "a",
+                  {
+                    "href": "https://docs.grok.com/grok-bot/bots"
+                  },
+                  [
+                    "Create and manage Bots"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "section",
+          {
+            "className": "prac"
+          },
+          [
+            [
+              "h3",
+              {},
+              [
+                "11. Make the Bot write like you"
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                "Before a Bot drafts anything in your name, have it study your writing. Ask it to scan your sent email and Slack or Teams messages. Then have it build a style profile that covers how you open, make an ask, and sign off. Add a few examples of your best messages so it has a clear target."
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Example:"
+                  ]
+                ],
+                " Pull 20 recent emails I sent to customers, skip short internal messages, and save a style profile you can reuse. Then draft a follow-up message in that style and leave it as a draft."
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "More Information:"
+                  ]
+                ],
+                " ",
+                [
+                  "a",
+                  {
+                    "href": "https://docs.grok.com/grok-bot/bots"
+                  },
+                  [
+                    "Create and manage Bots"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "section",
+          {
+            "className": "prac"
+          },
+          [
+            [
+              "h3",
+              {},
+              [
+                "12. Make it work once, then save it as a skill"
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                "A skill is a reusable set of instructions for a task. A routine tells one Bot when to run it. Finish the job in chat until the result reads the way you want. Save that method as a skill and test it on a second input. Only then schedule it. A routine built this way inherits a method you've already watched work. When a role template or Team Bot exists, start there and connect your own tools."
+              ]
+            ],
+            [
+              "figure",
+              {
+                "className": "photo"
+              },
+              [
+                [
+                  "img",
+                  {
+                    "src": "/course-images/45a44977b15bc1ec46ab.png",
+                    "width": 992,
+                    "height": 257,
+                    "labels": [],
+                    "alt": "The user asks the Bot to save its pipeline summary steps as a skill. The Bot confirms it saved a skill called Weekly Pipeline Summary."
+                  },
+                  []
+                ],
+                [
+                  "figcaption",
+                  {},
+                  [
+                    "After 2 good results, save the steps as a skill."
+                  ]
+                ]
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Example:"
+                  ]
+                ],
+                " After 2 good weekly pipeline summaries in chat, ask the Bot to save the steps as a skill called Weekly Pipeline Summary. Next week, ask the Bot for that skill by name instead of writing the request again."
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "More Information:"
+                  ]
+                ],
+                " ",
+                [
+                  "a",
+                  {
+                    "href": "https://docs.grok.com/grok-bot/skills-routines-and-automations"
+                  },
+                  [
+                    "Skills and routines"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "section",
+          {
+            "className": "prac"
+          },
+          [
+            [
+              "h3",
+              {},
+              [
+                "13. Design routines that stay quiet"
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                "A good routine is silent most days unless you need to review it. Quiet routines also keep usage, and cost, down. Choose a schedule that matches when the work is useful, not one that runs every 15 minutes and pings you all day. Add a rule so the Bot doesn't message you when nothing changed, including after Bot-to-Bot handoffs. Add a missing-source rule so it tells you when a source fails instead of reusing old data. Watch 3 runs before you trust it. When nothing is new, have the routine say so, so you know it ran."
+              ]
+            ],
+            [
+              "figure",
+              {
+                "className": "photo"
+              },
+              [
+                [
+                  "img",
+                  {
+                    "src": "/course-images/b801983fe2fddd17e1d5.png",
+                    "width": 992,
+                    "height": 372,
+                    "labels": [],
+                    "alt": "The user asks for a weekday 8:00 AM inbox check that drafts replies. The Bot creates the Weekday inbox reply drafts routine and says nothing gets sent."
+                  },
+                  []
+                ],
+                [
+                  "figcaption",
+                  {},
+                  [
+                    "This routine drafts replies each weekday and stays quiet when nothing needs one."
+                  ]
+                ]
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Example:"
+                  ]
+                ],
+                " Every weekday around 8:00 AM, check my inbox for messages that need a reply and draft responses in this chat. If nothing needs a reply, send no message. If email is unavailable, say so. Never send. A weekly memory feed can also help. One Bot files the week's notes, and each specialist Bot reads its own before Monday prep."
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "More Information:"
+                  ]
+                ],
+                " ",
+                [
+                  "a",
+                  {
+                    "href": "https://docs.grok.com/grok-bot/skills-routines-and-automations"
+                  },
+                  [
+                    "Skills and routines"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "section",
+          {
+            "className": "prac"
+          },
+          [
+            [
+              "h3",
+              {},
+              [
+                "14. Start routines when something happens"
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                "A routine doesn't have to wait for a set time. It can start when something happens in an app you use. Tell the Bot what should start the routine, and it picks the trigger. Triggers include Slack, Microsoft Teams, Gmail, and email sent to your Bot's address. They also include GitHub, Linear, Sentry, PagerDuty, and webhooks from other services. For an app without its own trigger, the Bot can watch it for changes. Keep each trigger narrow, like one channel or sender. Open the routine and check When to run to confirm the trigger."
+              ]
+            ],
+            [
+              "figure",
+              {
+                "className": "photo"
+              },
+              [
+                [
+                  "img",
+                  {
+                    "src": "/course-images/0dd8c867b2928dd2fb46.png",
+                    "width": 1000,
+                    "height": 547,
+                    "labels": [],
+                    "alt": "Grok Bot chat. The user asks: When someone posts in a feedback Slack channel, add it to the feedback tracker. Include who posted, the date, and a link to the message. Never reply in Slack. The Bot replies that it will set up a watcher that logs posts from the feedback Slack channel and never replies in Slack. It shows a Slack feedback channel to tracker routine chip, then a Feedback routine setup card that asks which Slack channel to watch, with #feedback and Something else as choices."
+                  },
+                  []
+                ],
+                [
+                  "figcaption",
+                  {},
+                  [
+                    "A Bot sets up a routine that starts when someone posts in a Slack feedback channel."
+                  ]
+                ]
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Example:"
+                  ]
+                ],
+                " When someone posts in a feedback Slack channel, add it to the feedback tracker. Include who posted, the date, and a link to the message. Never reply in Slack."
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "More Information:"
+                  ]
+                ],
+                " ",
+                [
+                  "a",
+                  {
+                    "href": "https://docs.grok.com/grok-bot/routine-triggers"
+                  },
+                  [
+                    "Routine triggers"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Stay in control"
+          ]
+        ],
+        [
+          "section",
+          {
+            "className": "prac"
+          },
+          [
+            [
+              "h3",
+              {},
+              [
+                "15. Require approval before anything leaves"
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                "Add Always Ask rules once in Settings > Permissions for actions you can't undo: send, publish, buy, delete, and sign. When a Bot reaches one of these actions, it stops and shows an approval card with the proposed action and its inputs. Click Not now or Allow. By default, email and Slack messages a Bot prepares for you open as an editable draft first, unless you choose Disable drafts for Bot. You're not done setting up until you've watched a Bot stop and ask you once."
+              ]
+            ],
+            [
+              "figure",
+              {
+                "className": "photo"
+              },
+              [
+                [
+                  "img",
+                  {
+                    "src": "/course-images/89547ffaf318bfe24e6b.png",
+                    "width": 900,
+                    "height": 701,
+                    "labels": [],
+                    "alt": "The Permissions page in Settings, with a list of Always Ask rules and a form to add a new rule."
+                  },
+                  []
+                ],
+                [
+                  "figcaption",
+                  {},
+                  [
+                    "Add Always Ask rules in Settings > Permissions."
+                  ]
+                ]
+              ]
+            ],
+            [
+              "figure",
+              {
+                "className": "photo"
+              },
+              [
+                [
+                  "img",
+                  {
+                    "src": "/course-images/366a7bf7903d61e0fe34.png",
+                    "width": 580,
+                    "height": 525,
+                    "labels": [],
+                    "alt": "The Bot shows a test email draft with Discard and Send buttons. It says the email hasn't gone out, and all email addresses are blurred."
+                  },
+                  []
+                ],
+                [
+                  "figcaption",
+                  {},
+                  [
+                    "Discard the test draft to confirm nothing leaves without your OK."
+                  ]
+                ]
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Example:"
+                  ]
+                ],
+                " Have your primary Bot tell each Bot to remember this rule: ",
+                [
+                  "em",
+                  {},
+                  [
+                    "Never, without asking: send, publish, buy, delete, or sign."
+                  ]
+                ],
+                " Then ask the Bot to send a test message. It stops and shows a draft card with Discard and Send. Click Discard to confirm nothing goes out without you."
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "More Information:"
+                  ]
+                ],
+                " ",
+                [
+                  "a",
+                  {
+                    "href": "https://docs.grok.com/grok-bot/approvals-security-and-privacy"
+                  },
+                  [
+                    "Approvals, security, and privacy"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "section",
+          {
+            "className": "prac"
+          },
+          [
+            [
+              "h3",
+              {},
+              [
+                "16. Expand autonomy only after you've watched it work"
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                "Trust builds run by run. Keep a human approval step while you learn how a Bot behaves. Change an action from an Always Ask rule to an Allow without Asking rule only after you've watched it work at least 3 times. Keep sends, refunds, and deletions behind approval."
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Example:"
+                  ]
+                ],
+                " A people operations coordinator reviews every onboarding checklist the Bot drafts for 2 weeks. After several clean runs, she lets the Bot update checklists on its own but still approves every message to new hires."
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "More Information:"
+                  ]
+                ],
+                " ",
+                [
+                  "a",
+                  {
+                    "href": "https://docs.grok.com/grok-bot/approvals-security-and-privacy"
+                  },
+                  [
+                    "Approvals, security, and privacy"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "section",
+          {
+            "className": "prac"
+          },
+          [
+            [
+              "h3",
+              {},
+              [
+                "17. Keep passwords and access in your hands"
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                "When a Bot hits a sign-in page, a human verification check, or a two-factor code, open its computer and take over. Complete the step and hand control back. The Bot stays signed in next time. All your Bots share one computer. A site you sign in to with one Bot is open to every Bot. Team Bots use each person's own credentials, so they only have the access that you have. Connect only the tools a workflow needs, and never paste passwords or API keys into chat."
+              ]
+            ],
+            [
+              "figure",
+              {
+                "className": "photo"
+              },
+              [
+                [
+                  "img",
+                  {
+                    "src": "/course-images/4f392d0c1bd5cb0afbaf.png",
+                    "width": 592,
+                    "height": 656,
+                    "labels": [],
+                    "alt": "A Computer card asks the user to sign in to Expensify, then hand back. Below the Bot's browser view are Skip, I'm done, and Take over buttons."
+                  },
+                  []
+                ],
+                [
+                  "figcaption",
+                  {},
+                  [
+                    "The Bot pauses at the sign-in page so you can enter your password."
+                  ]
+                ]
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Use Grok Bot Vault, which stores logins, cards, and contact details, or connect the 1Password plugin, for credentials you would otherwise enter by hand."
+                  ]
+                ]
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Example:"
+                  ]
+                ],
+                " Your Bot pauses at the sign-in page for your expense portal. Open its screen, enter your password and code, then tell the Bot you're done so it can finish the report."
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "More Information:"
+                  ]
+                ],
+                " ",
+                [
+                  "a",
+                  {
+                    "href": "https://docs.grok.com/grok-bot/vault"
+                  },
+                  [
+                    "Vault and secure sign-in"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "section",
+      {},
+      [
+        [
+          "h2",
+          {},
+          [
+            "Work from anywhere and keep improving"
+          ]
+        ],
+        [
+          "section",
+          {
+            "className": "prac"
+          },
+          [
+            [
+              "h3",
+              {},
+              [
+                "18. Delegate from your phone and by voice"
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                "Your Bots work in the cloud. You can reach the same Bots from the mobile app and keep work moving while your laptop is closed. Use voice chat to hand off tasks while you commute or run errands. Ask for short, skimmable output that's easy to read on a phone."
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                "Voice chat is also the easiest way to coach a Bot. Some people spend time each morning in a standup with their Bots."
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Example:"
+                  ]
+                ],
+                " On the way to the office, you ask your Chief of Staff by voice to prep briefs for today's 3 customer calls. By the time you arrive, a short brief for each call is waiting in the chat. You can also have it read the briefs to you."
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "More Information:"
+                  ]
+                ],
+                " ",
+                [
+                  "a",
+                  {
+                    "href": "https://docs.grok.com/grok-bot/mobile"
+                  },
+                  [
+                    "Grok Bot for mobile"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "section",
+          {
+            "className": "prac"
+          },
+          [
+            [
+              "h3",
+              {},
+              [
+                "19. Keep workstreams organized"
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                "You don't need a new Bot for every task. When other people need to do the same tasks, create a Team Bot instead of everyone building their own. Use the reply icon to start a thread inside a Bot for each workstream. Pin the Bots you use most and group the rest into sections so your sidebar stays easy to scan."
+              ]
+            ],
+            [
+              "figure",
+              {
+                "className": "photo"
+              },
+              [
+                [
+                  "img",
+                  {
+                    "src": "/course-images/cb9c386b661ead3bac5b.png",
+                    "width": 560,
+                    "height": 280,
+                    "labels": [],
+                    "alt": "The plus menu in the Grok Bot sidebar, with Create a Bot and Browse Team Bots options."
+                  },
+                  []
+                ],
+                [
+                  "figcaption",
+                  {},
+                  [
+                    "Browse Team Bots from the plus menu before you build a new Bot."
+                  ]
+                ]
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Example:"
+                  ]
+                ],
+                " Your Event Planner Bot handles 3 upcoming events. Start a thread per event so venue, catering, and invitation updates stay separate. An Onboarding Buddy Team Bot is an easy first Team Bot for most teams."
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "More Information:"
+                  ]
+                ],
+                " ",
+                [
+                  "a",
+                  {
+                    "href": "https://docs.grok.com/grok-bot/team-bots"
+                  },
+                  [
+                    "Team Bots"
+                  ]
+                ],
+                ", ",
+                [
+                  "a",
+                  {
+                    "href": "https://docs.grok.com/grok-bot/chat-and-collaboration"
+                  },
+                  [
+                    "Message and collaborate"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "section",
+          {
+            "className": "prac"
+          },
+          [
+            [
+              "h3",
+              {},
+              [
+                "20. Audit your Bots and routines regularly"
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                "Bots and routines pile up over time, and some keep running after they stop being useful. Once a week, ask your Chief of Staff to review all your Bots and routines. Have it flag anything broken or duplicated and suggest what to pause, merge, or automate next. Check Settings > Usage & Billing, where Grok Bot usage can be shown By Bot, so you can spot a Bot that uses more than its share. If a Bot uses more than its share, tighten its routine and rules. Give it direct instructions, and skip Bot-to-Bot back-and-forth unless there is a specific problem to solve."
+              ]
+            ],
+            [
+              "figure",
+              {
+                "className": "photo"
+              },
+              [
+                [
+                  "img",
+                  {
+                    "src": "/course-images/9b0bd28d6745691241ba.png",
+                    "width": 320,
+                    "height": 160,
+                    "labels": [],
+                    "alt": "The Upcoming list, with 2 routines that show as Paused and their toggles turned off."
+                  },
+                  []
+                ],
+                [
+                  "figcaption",
+                  {},
+                  [
+                    "A paused routine stays in the Upcoming list, ready to resume."
+                  ]
+                ]
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "Example:"
+                  ]
+                ],
+                " Review every Bot and routine I have. List any routine that failed, ran with no useful output, or duplicates another one, and recommend what to pause or delete. Don't change anything until I approve."
+              ]
+            ],
+            [
+              "p",
+              {},
+              [
+                [
+                  "strong",
+                  {},
+                  [
+                    "More Information:"
+                  ]
+                ],
+                " ",
+                [
+                  "a",
+                  {
+                    "href": "https://docs.grok.com/grok-bot/settings-and-notifications"
+                  },
+                  [
+                    "Settings and notifications"
+                  ]
+                ],
+                ", ",
+                [
+                  "a",
+                  {
+                    "href": "https://docs.grok.com/grok-bot/skills-routines-and-automations"
+                  },
+                  [
+                    "Skills and routines"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ]
+}
