@@ -24,7 +24,16 @@ Explore [AI Fluency, Grok Bot and Grok Build](https://grok.51winwin.com/catalog?
 
 - Switch audio and captions independently. Read along in English or Chinese, or listen to bilingual narrations for 55 lessons and one article.
 - Try 5 practice quizzes and 4 study guides written for this site. You can watch, read and practice without an account.
-- Sign in to resume across devices, ask a question or answer another learner in the lesson discussion.
+- Sign in to pick up on your phone where you left off on your computer.
+
+## Learning community
+
+Each lesson has a discussion below the video or text. Sign in and select **Discussion** to jump there.
+
+- **Chat** lets you leave a comment, share what you tried or compare notes with other learners.
+- **Q&A** keeps each question and its answers together. Ask about a step you missed or help someone else work through it.
+
+Only signed-in learners can see the discussion. You can also like the course or withdraw your own posts.
 
 ## How the dubbing works
 
@@ -68,7 +77,7 @@ See [configuration](.env.example) for matching local media archives. If you host
 
 Thank you to Elon Musk, [Agrim Singh](https://x.com/agrimsingh) and the [SpaceXSI](https://x.com/SpaceXSI) team for making [Grok University](https://learn.grok.com/) free. A special thank-you to the instructors, course designers and engineers whose lessons and demos made this project possible.
 
-This is an independent, non-commercial project. It has no official affiliation and issues no Grok credentials. The [MIT license](LICENSE) covers my original code. [Course materials, translations, images, demo and third-party assets](NOTICE.md) are outside that license.
+This is an independent, non-commercial project. It has no official affiliation and issues no Grok credentials. My original code is licensed under the [Apache License, Version 2.0](LICENSE). [Course materials, translations, images, demo and third-party assets](NOTICE.md) are outside that license.
 
 Found a mistranslation or a timing issue? [Open an issue](https://github.com/jordanxjason08-ironman/Grok-University-CN/issues/new) with the lesson link, timestamp and suggested wording.
 
