@@ -80,3 +80,22 @@ test('发布前预压缩。浏览器协商编码，按版本复用图片和脚�
   symlinkSync(join(root,'extra.js'),join(root,'link.js'))
   assert.equal((await get('/link.js')).status,404)
 })
+
+test('缺少预渲染文件时不误发首页',async t=>{
+  const root=realpathSync(mkdtempSync(join(tmpdir(),'grok-missing-')))
+  t.after(()=>rmSync(root,{recursive:true,force:true}))
+  mkdirSync(join(root,'en'))
+  writeFileSync(join(root,'index.html'),'<head><link rel="stylesheet" href="/assets/site.css"><link rel="canonical" href="/"></head>Home')
+  writeFileSync(join(root,'en/index.html'),'English home')
+  const server=createServer(serveStatic(root))
+  await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve))
+  t.after(()=>new Promise(resolve=>server.close(resolve)))
+  const get=path=>fetch('http://127.0.0.1:'+server.address().port+path,{signal:AbortSignal.timeout(3000)})
+  for(const path of ['/catalog','/en/catalog','/course/unknown']){
+    const res=await get(path)
+    assert.equal(res.status,404,path)
+    const html=await res.text()
+    assert.match(html,/href="\/assets\/site.css"/)
+    assert.doesNotMatch(html,/canonical/)
+  }
+})

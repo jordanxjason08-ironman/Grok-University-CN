@@ -1,28 +1,18 @@
-// The first HTML response already has the right language. No IP or country reaches the client.
+// A shared URL always opens the same edition, including in a new tab or without cookies.
 const browser=typeof document!=='undefined'&&typeof location!=='undefined'
-const valid=value=>value==='zh'||value==='en'?value:null
-function preference(){
-  try{return valid(/(?:^|;\s*)grok_language=(en|zh)(?:;|$)/.exec(document.cookie)?.[1])}
-  catch{return null}
-}
-export const linkLanguage=browser?valid(new URLSearchParams(location.search).get('lang')):null
-export const choice=linkLanguage||(browser&&preference())||'auto'
-export const language=choice!=='auto'?choice:browser&&document.documentElement.lang==='en'?'en':'zh'
+export const basePath=path=>path.replace(/^\/en(?=\/|$)/,'')||'/'
+export const language=browser&&/^\/en(?:\/|$)/.test(location.pathname)?'en':'zh'
 export const english=language==='en'
 export const t=(zh,en)=>english?en:zh
+export const localPath=(path,lang=language)=>lang==='en'?'/en'+path:path
 if(browser)document.documentElement.lang=english?'en':'zh-CN'
 
 export function chooseLanguage(next){
-  if(next!=='auto'&&!valid(next))return
+  if(!['auto','zh','en'].includes(next))return
   const url=new URL(location.href)
+  url.pathname=localPath(basePath(url.pathname),next)
   url.searchParams.delete('lang')
-  const value=next==='auto'?'':next
-  try{
-    document.cookie='grok_language='+value+'; Path=/; SameSite=Lax; Max-Age='+(value?31536000:0)+
-      (url.protocol==='https:'?'; Secure':'')
-  }catch{}
-  // Browsers with cookies disabled can still use a language-specific link.
-  if(value&&preference()!==value)url.searchParams.set('lang',value)
+  if(next==='auto')url.searchParams.set('lang','auto')
   document.querySelectorAll('audio,video').forEach(el=>el.pause())
   location.replace(url.href)
 }

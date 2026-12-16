@@ -25,12 +25,10 @@ function preferredLanguage(value=''){
   return selected
 }
 
-export function languageFor(req,query,unixProxy=false){
+// Called only for an explicit ?lang=auto request. Public URLs stand on their own.
+export function languageFor(req,unixProxy=false){
   // Only this site's Nginx can reach the protected activation socket. TCP clients
   // cannot override an address by supplying their own forwarding headers.
-  if(query==='en'||query==='zh')return query
-  const cookie=/(?:^|;\s*)grok_language=(en|zh)(?:;|$)/.exec(req.headers.cookie||'')
-  if(cookie)return cookie[1]
   const remote=req.socket.remoteAddress
   const address=unixProxy&&!remote?req.headers['x-real-ip']:remote
   if(!unixProxy&&['127.0.0.1','::ffff:127.0.0.1','::1'].includes(address))return 'zh'

@@ -1,6 +1,6 @@
 # Grok 大学中文版
 
-[English](README.md) · **简体中文**　|　[开始学习](https://grok.51winwin.com/?lang=zh) · [英文站](https://grok.51winwin.com/?lang=en) · [原版课程](https://learn.grok.com/catalog)
+**简体中文** · [English](README.md)　|　[开始学习](https://grok.51winwin.com/) · [英文站](https://grok.51winwin.com/en/) · [原版课程](https://learn.grok.com/catalog)
 
 ### 我让 Grok 大学说起了中文。🔊
 
@@ -10,7 +10,7 @@
 
 **[15 秒有声演示](https://github.com/jordanxjason08-ironman/Grok-University-CN/raw/refs/heads/main/docs/demo/demo.mp4)** · [中文字幕](docs/demo/demo.zh-CN.vtt) · [English captions](docs/demo/demo.en.vtt)
 
-想自己试一下？打开[《循环使用工具》](https://grok.51winwin.com/learn/ai-foundations/tools-in-a-loop?lang=zh)，播放后点「配音」，就能在「中文」和「英文原声」之间切换。15 秒短片经过剪辑，第 4.75 秒切到中文。
+想自己试一下？打开[《循环使用工具》](https://grok.51winwin.com/learn/ai-foundations/tools-in-a-loop)，播放后点「配音」，就能在「中文」和「英文原声」之间切换。15 秒短片经过剪辑，第 4.75 秒切到中文。
 
 ## 为什么做这个项目
 
@@ -20,11 +20,21 @@
 
 ## 能学到什么
 
-[课程目录](https://grok.51winwin.com/catalog?lang=zh)涵盖 AI 基础能力、Grok Bot 和 Grok Build，共有 6 门自学课、12 场讲座回放和 4 篇文章。
+[课程目录](https://grok.51winwin.com/catalog)涵盖 AI 基础能力、Grok Bot 和 Grok Build，共有 6 门自学课、12 场讲座回放和 4 篇文章。中文版的 101 个课节页都在开头列出本站整理的「本节要点」。
 
 - 配音和字幕可以分开选。想看英文术语，可以听中文、开英文字幕。55 节课和 1 篇文章还提供中英文朗读。
 - 我为中文站补充了 5 套自测和 4 份导读。看课、阅读和做题都不用注册。
 - 登录后，电脑上没看完的课，拿起手机就能接着看。
+
+## 常见问题
+
+**先学哪一节？** 打开[学习路线](https://grok.51winwin.com/learning-paths)，挑一件想做的事，比如核查一条 AI 回答或修复一个程序错误。每条路线都配了练习。遇到「上下文窗口」或「MCP」这样的词，可以从[术语表](https://grok.51winwin.com/glossary)跳到对应课节看例子。
+
+**能听中文、看英文字幕吗？** 可以。在视频下方把「配音」设为「中文」，把「字幕」设为「英文」。有独立音频的课节，在「听讲解」里选语言。
+
+**不登录能看自测解析吗？** 可以。做完 [AI 基础自测](https://grok.51winwin.com/learn/ai-foundations/quiz)后提交，就能逐题查看解析。想保存最高分，请在答题前登录。
+
+查找讲座笔记、参与讨论和跨设备续学的方法，见[完整问答](https://grok.51winwin.com/faq)。
 
 ## 学习社区
 
@@ -61,7 +71,7 @@ npm ci
 npm run dev
 ```
 
-打开[本地课程站](http://127.0.0.1:4189/?lang=zh)。如需运行测试并预览构建版本，先停止开发服务，再执行以下命令。
+打开本地课程站的[中文版](http://127.0.0.1:4189/)或[英文版](http://127.0.0.1:4189/en/)。如需运行测试并预览构建版本，先停止开发服务，再执行以下命令。
 
 ```sh
 npm test
@@ -69,7 +79,9 @@ npm run build
 npm start
 ```
 
-仓库包含中英文图文、插图、自测、讨论功能源码和演示短片。完整课程音视频保留在[线上站点](https://grok.51winwin.com/?lang=zh)。本地课节会提供对应的在线播放链接。本地账号和进度保存在独立的 SQLite 数据库里。
+仓库包含中英文图文、插图、自测、讨论功能源码和演示短片，不含完整课程视频和讲解音频。未配置匹配的本地媒体库时，播放链接会打开[线上站点](https://grok.51winwin.com/)同一语言的对应课节。本地账号和进度保存在独立的 SQLite 数据库里。
+
+中文页面的网址不带语言前缀，英文页面以 `/en/` 开头。构建时会生成[站点地图](https://grok.51winwin.com/sitemap.xml)，列出 127 组公开页面的中英文网址和各自的更新日期，排除账号页面、接口和音视频直链。
 
 已有匹配的媒体库时，可参考[配置示例](.env.example)。如果另行部署，请调整 [pages.mjs](tools/seo/pages.mjs) 中的规范域名，并检查 [reader.jsx](site/src/reader.jsx) 的音视频链接。
 

@@ -1,5 +1,6 @@
-import {t,choice,chooseLanguage,english} from './locale.mjs'
+import {t,language,chooseLanguage,english,localPath} from './locale.mjs'
 import React, {useEffect, useState, useSyncExternalStore} from 'react'
+import {StudyLinks} from './study.mjs'
 import {routeFrom} from './routes.mjs'
 import libraryZh from '../../content/zh-CN/library.json'
 import libraryEn from '../../content/en/library.json'
@@ -12,14 +13,14 @@ export const resources = (english?libraryEn:libraryZh).map(course => ({
 }))
 export const types = { eLearning:t('图文课程','eLearning'), 'Recorded webinar':t('录像课','Recorded webinar'), Article:t('文章','Article') }
 export const areas = { 'AI Fluency':t('AI 基础能力','AI Fluency'), 'Grok Bot':'Grok Bot', 'Grok Build':'Grok Build' }
-export const learnLink = (course,lesson,view) => '/learn/'+course.slug+'/'+lesson.slug+(view?'?view='+view:'')
+export const learnLink = (course,lesson,view) => localPath('/learn/'+course.slug+'/'+lesson.slug+(view?'?view='+view:''))
 export const allLessons = course => course.lessons
 export const areaRoutes = { 'ai-fluency':'AI Fluency', 'grok-bot':'Grok Bot', 'grok-build':'Grok Build' }
-export const loginLink = () => '/account/login?from='+encodeURIComponent(routeFrom(location)==='/'?'/home':routeFrom(location))
+export const loginLink = () => localPath('/account/login')+'?from='+encodeURIComponent(routeFrom(location)==='/'?'/home':routeFrom(location))
 export function useTitle(text,full=false) {
   useEffect(()=>{
     const canonical=document.querySelector('link[rel=canonical][data-seo]')
-    if(!canonical||new URL(canonical.href).pathname!==routeFrom(location).split('?')[0])
+    if(!canonical||new URL(canonical.href).pathname!==localPath(routeFrom(location).split('?')[0]))
       document.title=full?text:text+t(' · Grok 中文课程',' · Grok University')
   },[text,full])
 }
@@ -55,8 +56,8 @@ function Language(){
   const label=t('网站语言','Site language')
   return <label className="language-picker" title={label}>
     <Icon name="globe"/><span aria-hidden="true">{t('中文','English')}</span><Icon name="down"/>
-    <select aria-label={label} value={choice} onChange={e=>chooseLanguage(e.target.value)}>
-      <option value="auto">{t('自动（按地区）','Auto (by region)')}</option>
+    <select aria-label={label} value={language} onChange={e=>chooseLanguage(e.target.value)}>
+      <option value="auto">{t('按当前地区选择','Choose by region')}</option>
       <option value="zh" lang="zh-CN">中文</option>
       <option value="en" lang="en">English</option>
     </select>
@@ -65,17 +66,17 @@ function Language(){
 
 export function Header({course,hideLanguage=false}) {
   const {user,status}=useLearning()
-  const account=<a rel="nofollow" href={user?'/account':loginLink()} className="home-sign-in">{user?t('我的学习','My learning'):t('登录','Sign in')}</a>
+  const account=<a rel="nofollow" href={user?localPath('/account'):loginLink()} className="home-sign-in">{user?t('我的学习','My learning'):t('登录','Sign in')}</a>
   return <>
     {course ? <header className="site-header reader-header">
-      <a className="brand" href="/catalog"><Icon name="left" />{t('课程目录','Catalog')}</a>
-      <a className="header-course" href={course.kind==='article'?'/':'/course/'+course.slug}>{course.kind==='article'?t('Grok 大学','Grok University'):course.title}</a>
+      <a className="brand" href={localPath('/catalog')}><Icon name="left" />{t('课程目录','Catalog')}</a>
+      <a className="header-course" href={localPath(course.kind==='article'?'/':'/course/'+course.slug)}>{course.kind==='article'?t('Grok 大学','Grok University'):course.title}</a>
       <DiscussionJump/>
       <Language/>
       {account}
     </header> : <header className="course-home-header">
-      <a className="university-name" href="/">{t('Grok 大学','Grok University')}</a>
-      <nav aria-label={t('课程导航','Course navigation')}><a href="/catalog"><span className="nav-wide">{t('浏览全部课程','Browse all resources')}</span><span className="nav-short">{t('课程目录','Catalog')}</span></a></nav>
+      <a className="university-name" href={localPath('/')}>{t('Grok 大学','Grok University')}</a>
+      <nav aria-label={t('课程导航','Course navigation')}><a href={localPath('/catalog')}><span className="nav-wide">{t('浏览全部课程','Browse all resources')}</span><span className="nav-short">{t('课程目录','Catalog')}</span></a></nav>
       {!hideLanguage&&<Language/>}
       {account}
     </header>}
@@ -91,6 +92,7 @@ export function SyncStatus() {
 }
 export function Footer() {
   return <footer className="site-footer"><span>{t('Grok 大学 · 独立中文学习站','Grok University · Independent learning site')}</span>
+    <StudyLinks/>
     <a href="https://learn.grok.com/catalog" target="_blank" rel="noreferrer">{t('查看原站课程 ','View original courses ')}<Icon name="right" /></a></footer>
 }
 export function Copy({text,label=t('复制','Copy')}) {

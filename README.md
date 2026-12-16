@@ -1,6 +1,6 @@
 # Grok University CN
 
-**English** · [简体中文](README.zh-CN.md)　|　[Start learning](https://grok.51winwin.com/?lang=en) · [中文站](https://grok.51winwin.com/?lang=zh) · [Original courses](https://learn.grok.com/catalog)
+[简体中文](README.zh-CN.md) · **English**　|　[中文站](https://grok.51winwin.com/) · [Learn in English](https://grok.51winwin.com/en/) · [Original courses](https://learn.grok.com/catalog)
 
 ### I taught Grok University to speak Mandarin. 🔊
 
@@ -10,7 +10,7 @@ I used AI to dub over **11 hours of English lessons into Mandarin**. Switch audi
 
 **[15-second demo with sound](https://github.com/jordanxjason08-ironman/Grok-University-CN/raw/refs/heads/main/docs/demo/demo.mp4)** · [English captions](docs/demo/demo.en.vtt) · [中文字幕](docs/demo/demo.zh-CN.vtt)
 
-Try it yourself in [Tools in a loop](https://grok.51winwin.com/learn/ai-foundations/tools-in-a-loop?lang=en). Press play, then change **Audio** from **Original English** to **Chinese**. The edited demo above makes the switch at 4.75 seconds.
+Try it yourself in [Tools in a loop](https://grok.51winwin.com/en/learn/ai-foundations/tools-in-a-loop). Press play, then change **Audio** from **Original English** to **Chinese**. The edited demo above makes the switch at 4.75 seconds.
 
 ## Why I built this
 
@@ -20,11 +20,21 @@ I wanted to hear the explanation in Mandarin while watching the instructor work.
 
 ## What you can learn
 
-Explore [AI Fluency, Grok Bot and Grok Build](https://grok.51winwin.com/catalog?lang=en) through 6 self-paced courses, 12 recorded webinars and 4 articles.
+Explore [AI Fluency, Grok Bot and Grok Build](https://grok.51winwin.com/en/catalog) through 6 self-paced courses, 12 recorded webinars and 4 articles. Each of the 101 lesson pages in the Chinese edition opens with a short summary written for this site.
 
 - Switch audio and captions independently. Read along in English or Chinese, or listen to bilingual narrations for 55 lessons and one article.
 - Try 5 practice quizzes and 4 study guides written for this site. You can watch, read and practice without an account.
 - Sign in to pick up on your phone where you left off on your computer.
+
+## Common questions
+
+**Where should I start?** Pick a task in [Learning paths](https://grok.51winwin.com/en/learning-paths), such as checking an AI answer or fixing a bug. Each path pairs lessons with an exercise. The [glossary](https://grok.51winwin.com/en/glossary) links terms like “context window” and “MCP” to examples.
+
+**Can I hear Mandarin and read English?** Yes. Under the video, set **Audio** to **Chinese** and **Captions** to **English**. On lessons with separate narration, use **Listen** to choose a language.
+
+**Can I check my answers without signing in?** Yes. Submit the [AI Foundations quiz](https://grok.51winwin.com/en/learn/ai-foundations/quiz) to see an explanation for each answer. Sign in before taking the quiz to save your best score.
+
+The [full FAQ](https://grok.51winwin.com/en/faq) covers session notes, discussions and switching devices.
 
 ## Learning community
 
@@ -61,7 +71,7 @@ npm ci
 npm run dev
 ```
 
-Open [localhost on port 4189](http://127.0.0.1:4189/?lang=en). To test and run a built copy, stop the dev server first.
+Open the local site in [Chinese](http://127.0.0.1:4189/) or [English](http://127.0.0.1:4189/en/). To test and run a built copy, stop the dev server first.
 
 ```sh
 npm test
@@ -69,7 +79,9 @@ npm run build
 npm start
 ```
 
-The checkout includes the bilingual lessons, illustrations, quizzes, discussion code and demo. Full course media stays on the [live site](https://grok.51winwin.com/?lang=en). Local lesson links take you there for video and narration. Local accounts and progress stay in a separate SQLite database.
+The checkout includes the bilingual lessons, illustrations, quizzes, discussion code and demo. Full course videos and narrations are hosted separately. Without a matching local media archive, playback links open the same lesson in the same language on the [live site](https://grok.51winwin.com/en/). Local accounts and progress stay in a separate SQLite database.
+
+Chinese pages use unprefixed paths. English pages start with `/en/`. The build generates a [sitemap](https://grok.51winwin.com/sitemap.xml) that pairs each of the 127 public pages with its translation and lists the last modification date for each URL. It excludes accounts, APIs and direct media links.
 
 See [configuration](.env.example) for matching local media archives. If you host your own copy, update the canonical origin in [pages.mjs](tools/seo/pages.mjs) and review the media links in [reader.jsx](site/src/reader.jsx).
 

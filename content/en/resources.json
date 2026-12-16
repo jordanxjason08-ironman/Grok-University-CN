@@ -1,0 +1,373 @@
+[
+  {
+    "path": "/faq",
+    "title": "Frequently asked questions",
+    "description": "Try these Grok University lessons to switch between Mandarin and English, find session notes, practice with quizzes and pick up where you left off on another device.",
+    "sections": [
+      {
+        "title": "Who runs this site?",
+        "text": "This is an independent, noncommercial learning site. Lessons link back to their sources at Grok University. We wrote the practice quizzes and study guides. Your results do not count toward official grades, and we do not issue official certificates.",
+        "links": [
+          {
+            "href": "/learn/getting-started-with-grok-bot-in-5-steps/main",
+            "label": "Getting started with Grok Bot in 5 steps"
+          }
+        ]
+      },
+      {
+        "title": "Do I need an account?",
+        "text": "You can watch, read, listen and take quizzes as a guest. Sign in with an account on this site to resume on another device, save your best quiz score or join a discussion.",
+        "links": [
+          {
+            "href": "/learn/ai-foundations/intro-to-ai-models",
+            "label": "Start with Intro to AI Models"
+          }
+        ]
+      },
+      {
+        "title": "How can I listen in Mandarin with English captions?",
+        "text": "Under the video, set Audio to Chinese and Captions to English. Choose Original English to hear the speaker at the same point in the video. The two demos marked “Silent original” use captions to describe the actions on screen.",
+        "links": [
+          {
+            "href": "/learn/ai-foundations/spotting-hallucinations",
+            "label": "Try Spotting hallucinations"
+          }
+        ]
+      },
+      {
+        "title": "Can I listen to lessons without a video?",
+        "text": "In 55 text lessons and one article, use Listen to play the Mandarin AI narration or the original English audio and adjust the speed. The recordings differ in length, so we save a separate position for each language when you sign in.",
+        "links": [
+          {
+            "href": "/learn/introduction-to-grok-bot/meet-grok-bot",
+            "label": "Listen to Meet Grok Bot"
+          },
+          {
+            "href": "/learn/ai-adoption-maturity-model/main",
+            "label": "Listen to AI Adoption Maturity Model"
+          }
+        ]
+      },
+      {
+        "title": "Where can I find text to go with a video?",
+        "text": "Select Read in any of the 13 lessons with both video and text. Each of the 12 recorded webinars has a companion lesson. Eight include session notes from the course and four have study guides with exercises written by this site.",
+        "links": [
+          {
+            "href": "/learn/rules-skills-and-mcps/session-notes",
+            "label": "Rules, Skills, and MCPs notes"
+          },
+          {
+            "href": "/learn/grok-bot-for-customer-support/session-notes",
+            "label": "Customer support study guide"
+          }
+        ]
+      },
+      {
+        "title": "Can I retake a quiz?",
+        "text": "Yes. Each of the five quizzes has five multiple-choice questions with one correct answer each. Submit all five answers to read the explanations, then select Try again. Sign in before you start to keep your best score.",
+        "links": [
+          {
+            "href": "/learn/ai-foundations/quiz",
+            "label": "AI Foundations quiz"
+          },
+          {
+            "href": "/learn/introduction-to-grok-bot/quiz",
+            "label": "Introduction to Grok Bot quiz"
+          }
+        ]
+      },
+      {
+        "title": "How do I switch from my computer to my phone?",
+        "text": "Sign in on your computer, pause the video and let your progress sync. Sign in to the same account on your phone, open My learning and select the course. Completing the same lesson in both languages counts once.",
+        "links": [
+          {
+            "href": "/learn/coding-agents/working-with-agents",
+            "label": "Working with agents"
+          }
+        ]
+      },
+      {
+        "title": "How do I ask other learners a question?",
+        "text": "Sign in, go to Lesson discussion below the relevant lesson and choose Q&A. Describe the step you tried, what you expected and what happened. Only signed-in learners can read the discussion. Posts stay in the language their authors used.",
+        "links": [
+          {
+            "href": "/learn/getting-started-with-grok-build/what-is-grok-build",
+            "label": "What is Grok Build"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/glossary",
+    "title": "AI and agent glossary",
+    "description": "Explore tokens, context windows, skills and MCP through examples from Grok University. Follow each term to a lesson for a demonstration or a deeper explanation.",
+    "sections": [
+      {
+        "title": "Token",
+        "text": "A unit of text a model processes. A word can span several tokens, and spaces or punctuation can count too. When estimating usage, check the tokens in both the input and the generated answer.",
+        "links": [
+          {
+            "href": "/learn/ai-foundations/how-usage-is-measured",
+            "label": "How usage is measured"
+          }
+        ]
+      },
+      {
+        "title": "Hallucination",
+        "text": "A plausible but false claim generated by a model. A citation can include an author and a year even when the paper does not exist. Find the original and check that it actually supports the claim.",
+        "links": [
+          {
+            "href": "/learn/ai-foundations/spotting-hallucinations",
+            "label": "Spotting hallucinations"
+          }
+        ]
+      },
+      {
+        "title": "Prompt",
+        "text": "The request you give a model. “Use these three meeting notes to list each decision, its owner and its deadline. Leave missing fields blank.” This prompt specifies the sources, the output format and how to handle gaps.",
+        "links": [
+          {
+            "href": "/learn/getting-started-with-grok-build/give-the-agent-what-it-needs-to-do-good-work",
+            "label": "Give the agent what it needs"
+          }
+        ]
+      },
+      {
+        "title": "Context",
+        "text": "The information available to the model on a particular turn, including instructions, messages, file excerpts and tool results. For a bug report, the failing input and a relevant log excerpt can help more than a general project overview.",
+        "links": [
+          {
+            "href": "/learn/ai-foundations/what-the-model-can-see",
+            "label": "What the model can see"
+          }
+        ]
+      },
+      {
+        "title": "Context window",
+        "text": "The limit on how many tokens a model can handle at once. Old logs and unsuccessful attempts take up room. Before moving to a new task, summarize the decisions, key files and open questions for the next conversation.",
+        "links": [
+          {
+            "href": "/learn/directing-agents/check-what-fills-your-agents-context-window",
+            "label": "Check what fills the context window"
+          }
+        ]
+      },
+      {
+        "title": "Tool call",
+        "text": "A request from a model for an application to perform an action, such as reading a file. The application runs the tool and returns the result. To verify an edit, inspect the file or its diff.",
+        "links": [
+          {
+            "href": "/learn/ai-foundations/letting-the-model-act",
+            "label": "Letting the model act"
+          }
+        ]
+      },
+      {
+        "title": "Agent",
+        "text": "A system that works toward a goal by choosing tools, observing results and deciding what to do next. A coding agent might run a test, use the failure to locate a bug, make a change and rerun the test.",
+        "links": [
+          {
+            "href": "/learn/ai-foundations/tools-in-a-loop",
+            "label": "Tools in a loop"
+          }
+        ]
+      },
+      {
+        "title": "Focused bot",
+        "text": "A bot with a defined role, sources and destination for recurring work. A weekly briefing bot might read only one project’s notes and put each new draft in the same document.",
+        "links": [
+          {
+            "href": "/learn/introduction-to-grok-bot/decide-when-to-use-a-focused-bot",
+            "label": "Decide when to use a focused bot"
+          }
+        ]
+      },
+      {
+        "title": "Rule",
+        "text": "An instruction that applies consistently within its scope. A team might require dates in reports to appear in year, month, day order. Include an example so reviewers can check the result.",
+        "links": [
+          {
+            "href": "/learn/getting-started-with-grok-build/set-rules-so-the-agent-follows-your-standards",
+            "label": "Set rules for your standards"
+          }
+        ]
+      },
+      {
+        "title": "Skill",
+        "text": "A set of steps an agent can reuse on demand. A briefing skill might collect updates, remove duplicates, link to the sources and produce a draft. Next week, run the same steps with fresh material.",
+        "links": [
+          {
+            "href": "/learn/introduction-to-grok-bot/turn-a-workflow-into-a-skill",
+            "label": "Turn a workflow into a skill"
+          }
+        ]
+      },
+      {
+        "title": "Routine",
+        "text": "Work triggered by a schedule or an event. A briefing skill describes how to prepare a report. A routine can start that work every Monday morning or when someone submits a form.",
+        "links": [
+          {
+            "href": "/learn/introduction-to-grok-bot/create-a-routine-that-runs-alone",
+            "label": "Create a routine that runs alone"
+          }
+        ]
+      },
+      {
+        "title": "Model Context Protocol (MCP)",
+        "text": "A protocol that gives agent applications a common way to connect to external tools and data. For example, an issue tracker’s MCP server can expose a tool for reading a particular ticket when access is allowed.",
+        "links": [
+          {
+            "href": "/learn/directing-agents/connect-only-the-mcp-servers-your-workflow-needs",
+            "label": "Choose the MCP servers you need"
+          }
+        ]
+      },
+      {
+        "title": "Subagent",
+        "text": "An agent that handles a delegated task and reports back to a lead agent. One might review interface copy while another checks test coverage. The lead brings the findings together and resolves any contradictions.",
+        "links": [
+          {
+            "href": "/learn/directing-agents/set-up-a-plan-and-subagents-before-you-launch",
+            "label": "Set up a plan and subagents"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/learning-paths",
+    "title": "Learning paths by task",
+    "description": "Choose a task, from checking an AI answer to drafting a weekly update with Grok Bot or fixing a bug with Grok Build. Follow the lessons in order and use the exercise to check your work.",
+    "sections": [
+      {
+        "title": "Check an AI answer for the first time",
+        "text": "Choose a short article you know. Ask a model to list three facts and quote the sentence supporting each one. Check the quotes against the article, flag any unsupported claims and take the AI Foundations quiz to see what to revisit.",
+        "links": [
+          {
+            "href": "/learn/ai-foundations/intro-to-ai-models",
+            "label": "Intro to AI Models"
+          },
+          {
+            "href": "/learn/ai-foundations/spotting-hallucinations",
+            "label": "Spotting hallucinations"
+          },
+          {
+            "href": "/learn/ai-foundations/what-the-model-can-see",
+            "label": "What the model can see"
+          },
+          {
+            "href": "/learn/ai-foundations/quiz",
+            "label": "AI Foundations quiz"
+          }
+        ]
+      },
+      {
+        "title": "Draft a weekly update with Grok Bot",
+        "text": "Give the bot three project updates and ask for a draft listing completed work, open tasks and owners. Trace each entry to the source, then save the steps as a skill. Before scheduling it, remove one owner’s name and check whether the bot flags the gap.",
+        "links": [
+          {
+            "href": "/learn/introduction-to-grok-bot/set-up-your-primary-bot",
+            "label": "Set up your primary bot"
+          },
+          {
+            "href": "/learn/introduction-to-grok-bot/turn-a-workflow-into-a-skill",
+            "label": "Turn a workflow into a skill"
+          },
+          {
+            "href": "/learn/introduction-to-grok-bot/test-a-workflow-before-you-trust-it",
+            "label": "Test your workflow"
+          },
+          {
+            "href": "/learn/introduction-to-grok-bot/create-a-routine-that-runs-alone",
+            "label": "Create a routine"
+          }
+        ]
+      },
+      {
+        "title": "Draft a reply to a support ticket",
+        "text": "Read the customer support guide, then watch the accompanying recording. Write two fictional flight change requests and omit the booking details from one. Check that each draft cites the relevant policy, asks for missing facts and leaves refund decisions to a person.",
+        "links": [
+          {
+            "href": "/learn/grok-bot-for-customer-support/session-notes",
+            "label": "Customer support guide"
+          },
+          {
+            "href": "/learn/grok-bot-for-customer-support/watch-the-recording",
+            "label": "Customer support recording"
+          },
+          {
+            "href": "/learn/introduction-to-grok-bot/set-allow-and-ask-rules",
+            "label": "Set allow and ask rules"
+          }
+        ]
+      },
+      {
+        "title": "Turn market research into a one-page brief",
+        "text": "Pick a familiar product and keep competitors’ exact wording separate from your interpretation. Ask a bot to draft a positioning brief, then leave a comment requesting a revision. Compare the drafts and check that the revision addresses the comment and cites a source for each factual claim.",
+        "links": [
+          {
+            "href": "/learn/grok-bot-for-marketing/find-positioning-gaps-against-competitors",
+            "label": "Find positioning gaps"
+          },
+          {
+            "href": "/learn/grok-bot-for-marketing/turn-doc-comments-into-a-revised-brief",
+            "label": "Revise a brief from comments"
+          },
+          {
+            "href": "/learn/grok-bot-for-marketing/try-it-revise-a-real-brief",
+            "label": "Practice revising a brief"
+          },
+          {
+            "href": "/learn/grok-bot-for-marketing/quiz",
+            "label": "Marketing quiz"
+          }
+        ]
+      },
+      {
+        "title": "Fix a reproducible bug with Grok Build",
+        "text": "Choose a small bug in a familiar project. Write down the failing input and expected result. Ask the agent to explain the relevant code, reproduce the bug and fix it. Keep a test that fails before the change and passes afterward, then review the diff for unrelated edits.",
+        "links": [
+          {
+            "href": "/learn/getting-started-with-grok-build/match-the-mode-to-the-task",
+            "label": "Match the mode to the task"
+          },
+          {
+            "href": "/learn/coding-agents/understanding-your-codebase",
+            "label": "Understand your codebase"
+          },
+          {
+            "href": "/learn/coding-agents/finding-and-fixing-bugs",
+            "label": "Find and fix bugs"
+          },
+          {
+            "href": "/learn/coding-agents/reviewing-and-testing-code",
+            "label": "Review and test code"
+          }
+        ]
+      },
+      {
+        "title": "Coordinate several agents on one change",
+        "text": "Plan a new form field. Agree on its name and validation rules, then split interface and server work between agents. Give each one specific files and acceptance criteria. After integration, test a valid submission and one with the field missing to check that both sides agree.",
+        "links": [
+          {
+            "href": "/learn/directing-agents/choose-how-to-split-a-task-across-agents",
+            "label": "Split a task across agents"
+          },
+          {
+            "href": "/learn/directing-agents/set-up-a-plan-and-subagents-before-you-launch",
+            "label": "Set up a plan and subagents"
+          },
+          {
+            "href": "/learn/directing-agents/run-a-task-with-multitask-and-review-the-result",
+            "label": "Run and review the task"
+          },
+          {
+            "href": "/learn/directing-agents/quiz",
+            "label": "Directing Agents quiz"
+          }
+        ]
+      }
+    ]
+  }
+]

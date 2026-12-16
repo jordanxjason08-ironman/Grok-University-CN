@@ -1,4 +1,6 @@
-import {t} from './locale.mjs'
+import {t,localPath} from './locale.mjs'
+import {Byline,Takeaway,StudyLinks} from './study.mjs'
+import summaries from '../../content/zh-CN/takeaways.json'
 import {navigate} from './routes.mjs'
 import React,{useState,useEffect,useMemo,useRef,lazy,Suspense} from 'react'
 import {Header,Icon,useLearning,learnLink,useTitle,loginLink,store,SyncStatus} from './ui'
@@ -102,6 +104,8 @@ export default function Reader({course,lesson,view}) {
   const focusClip=!!clip&&view==='clip'
   const watch=!!primary&&(replay || view!=='read'&&!focusClip)
   const title=article?course.title:lesson.title
+  const key=course.slug+'/'+lesson.slug
+  const summary=t(summaries[key],null)
   const row=rows[lesson.id]
   const finished=done||marked
   useTitle(article?title:title+' · '+course.title)
@@ -125,10 +129,7 @@ export default function Reader({course,lesson,view}) {
   const audioHost=useRef(null)
   // A source checkout has no media archive. Keep each link on the same lesson and language.
   function liveLink(view) {
-    const path=learnLink(course,lesson,view)
-    const url=new URL(path,'https://grok.51winwin.com')
-    url.searchParams.set('lang',t('zh','en'))
-    return url.href
+    return new URL(learnLink(course,lesson,view),'https://grok.51winwin.com').href
   }
   const player=video=>!import.meta.env.COURSE_LOCAL_MEDIA
     ? <p><a className="button" href={liveLink(video.slot==='clip'?'clip':'video')} target="_blank" rel="noreferrer">
@@ -153,11 +154,11 @@ export default function Reader({course,lesson,view}) {
                 {lessonState(l,rows,playback).done && <small aria-label={t('已完成','Completed')}><Icon name="check"/></small>}
               </a></li>)}</ol></section>)}
       </nav>
-      {user?<div className="side-links"><a href="/account">{t('我的学习','My learning')}</a><SyncStatus/></div>:<a className="login-progress" href={loginLink()}>{t('登录以保存学习进度 ','Sign in to save progress ')}<Icon name="right"/></a>}
+      {user?<div className="side-links"><a href={localPath('/account')}>{t('我的学习','My learning')}</a><SyncStatus/></div>:<a className="login-progress" href={loginLink()}>{t('登录以保存学习进度 ','Sign in to save progress ')}<Icon name="right"/></a>}
     </aside>
     <article className="reader-content">
       <header className="lesson-heading">
-        {(!article||finished)&&<div className="lesson-breadcrumb">{!article&&<a href={'/course/'+course.slug}>{course.title}</a>}
+        {(!article||finished)&&<div className="lesson-breadcrumb">{!article&&<a href={localPath('/course/'+course.slug)}>{course.title}</a>}
           {finished&&<span>{t('已完成','Completed')}</span>}</div>}
         <h1>{title}</h1>
         {lesson.audio&&(import.meta.env.COURSE_LOCAL_AUDIO
@@ -170,6 +171,7 @@ export default function Reader({course,lesson,view}) {
             {next&&<a className="button" aria-label={t('下一节','Next')} href={learnLink(course,next)}><Icon name="right"/></a>}</div>
         </div>}
       </header>
+      {summary&&<Takeaway text={summary}/>}
       {lesson.video&&!replay && <div className="reading-tabs" aria-label={t('学习方式','Learning mode')}>
         <button aria-pressed={watch} onClick={()=>{if(!watch)navigate(learnLink(course,lesson,'video'))}}>{t('观看视频','Watch')}</button>
         <button aria-pressed={!watch} onClick={()=>{if(watch||focusClip)navigate(learnLink(course,lesson,'read'))}}>{t('阅读图文','Read')}</button>
@@ -198,12 +200,13 @@ export default function Reader({course,lesson,view}) {
           {status!=='error'&&status!=='offline'&&<SyncStatus/>}</>:<a className="under" href={loginLink()}>{t('登录以同步阅读进度','Sign in to sync reading progress')}</a>}
       </div>}
       {user&&lesson.kind==='quiz'&&<div className="quiz-sync"><SyncStatus/></div>}
-      <p className="lesson-source">{t('独立中文学习站 · ','Independent learning site · ')}<a className="under" href={lesson.source||course.source} rel="noreferrer" target="_blank">{t('查看原站','View original ')}{article?t('文章','article'):t('课程','course')}</a></p>
+      <p className="lesson-source">{summary&&<><Byline path={'/learn/'+key}/> · </>}{t('独立中文学习站 · ','Independent learning site · ')}<a className="under" href={lesson.source||course.source} rel="noreferrer" target="_blank">{t('查看原站','View original ')}{article?t('文章','article'):t('课程','course')}</a></p>
       <nav className="bottom-steps" aria-label={t('章节导航','Lesson navigation')}>
-        {prev?<a className="button" href={learnLink(course,prev)}><Icon name="left"/>{t('上一节','Previous')}</a>:<a className="button" href={article?'/catalog':'/course/'+course.slug}><Icon name="left"/>{article?t('课程目录','Catalog'):t('课程详情','Course details')}</a>}
+        {prev?<a className="button" href={learnLink(course,prev)}><Icon name="left"/>{t('上一节','Previous')}</a>:<a className="button" href={localPath(article?'/catalog':'/course/'+course.slug)}><Icon name="left"/>{article?t('课程目录','Catalog'):t('课程详情','Course details')}</a>}
         {next?<a href={learnLink(course,next)} className="button primary">{replay?next.title:t('下一节','Next')} <Icon name="right"/></a>
-          :<a className="button primary" href={user?'/account':'/'}>{user?t('我的学习','My learning'):t('返回首页','Back home')} <Icon name="right"/></a>}
+          :<a className="button primary" href={localPath(user?'/account':'/')}>{user?t('我的学习','My learning'):t('返回首页','Back home')} <Icon name="right"/></a>}
       </nav>
+      <StudyLinks/>
       <Discussion key={lesson.id+':'+(user?.id||'guest')} lesson={lesson} user={user}/>
     </article>
   </main></>

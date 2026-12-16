@@ -11,6 +11,15 @@ import {compressStatic} from '../tools/compress-static.mjs'
 test('旧书签、媒体模式及安全的登录返回地址与独立网址一致',()=>{
   const read=x=>routeFrom(new URL(x,'https://learn.test'))
   assert.equal(read('/#/home'),'/')
+  assert.equal(read('/en/'),'/')
+  assert.equal(read('/en/#/catalog'),'/catalog')
+  assert.equal(read('/en/learn/ai-foundations/intro-to-ai-models?view=read'),'/learn/ai-foundations/intro-to-ai-models?view=read')
+  for(const route of ['/glossary','/faq','/learning-paths']){
+    assert.equal(read('/en'+route),route)
+    const login='/account/login?from='+encodeURIComponent(route)
+    assert.equal(read('/en'+login),login)
+  }
+  assert.equal(read('/en/other'),'/not-found')
   assert.equal(read('/#/course/ai-adoption-maturity-model'),'/learn/ai-adoption-maturity-model/main')
   assert.equal(read('/catalog/grok-bot?utm_source=google'),'/catalog/grok-bot')
   assert.equal(read('/#/learn/ai-foundations/intro-to-ai-models?view=video'),'/learn/ai-foundations/intro-to-ai-models?view=video')

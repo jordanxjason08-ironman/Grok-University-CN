@@ -1,7 +1,8 @@
-import {t} from './locale.mjs'
+import {t,localPath} from './locale.mjs'
 import React, {useMemo,useState} from 'react'
 import homeZh from '../../content/zh-CN/home.json'
 import homeEn from '../../content/en/home.json'
+import {StudyLinks} from './study.mjs'
 import {resources,areas,types,allLessons,learnLink,Icon,Header,Footer,useLearning,useTitle} from './ui'
 import {progress,lessonState,durationLabel} from './video.mjs'
 
@@ -13,7 +14,7 @@ function Cover({ course }) {
 
 function CourseCard({ course, featured = false }) {
   const Title = featured ? 'h3' : 'h2';
-  return <a className={`course-card${featured ? ' featured-card' : ''}`} href={course.kind === 'article' ? learnLink(course, allLessons(course)[0]) : `/course/${course.slug}`}>
+  return <a className={`course-card${featured ? ' featured-card' : ''}`} href={course.kind === 'article' ? learnLink(course, allLessons(course)[0]) : localPath(`/course/${course.slug}`)}>
     <Cover course={course} /><div className="card-copy"><Title>{course.title}</Title><p>{course.description}</p>{!featured && <><div className="card-meta"><span className="area-tag"><Icon name="tag" />{areas[course.area]}</span>{course.kind !== 'article' && <span className="lesson-number">{course.lessonCount}{t(' 节',' lessons')}</span>}</div>{typeof course.rating === 'number' && course.rating > 0 && <span className="rating" aria-label={t(`原站显示：${Math.round(course.rating / 20)} 星`,`Original rating: ${Math.round(course.rating / 20)} stars`)}>{Array.from({ length: Math.round(course.rating / 20) }, (_, i) => <Icon name="star" key={i} />)}</span>}</>}</div>{!featured && <span className="row-arrow"><Icon name="right" /></span>}
   </a>;
 }
@@ -21,9 +22,9 @@ function CourseCard({ course, featured = false }) {
 export function Home() {
   useTitle(t('Grok 大学 · 中文课程','Grok University · Independent courses'),true)
   return <><Header /><main className="home-page" id="main-content">
-    <section className="home-hero"><h1>{home.title}</h1><p>{home.description}</p></section>
+    <section className="home-hero"><h1>{home.title}</h1><p>{home.description}</p><StudyLinks/></section>
     {home.sections.map(section => <section className="home-group" key={section.route} aria-labelledby={`home-${section.route}`}>
-      <div className="home-group-heading"><h2 id={`home-${section.route}`}>{section.title}</h2><a className="view-all-link" href={`/catalog/${section.route}`} aria-label={t(`查看${section.title}全部资源`,`View all ${section.title} resources`)}>{t('查看全部','View all')}</a></div>
+      <div className="home-group-heading"><h2 id={`home-${section.route}`}>{section.title}</h2><a className="view-all-link" href={localPath(`/catalog/${section.route}`)} aria-label={t(`查看${section.title}全部资源`,`View all ${section.title} resources`)}>{t('查看全部','View all')}</a></div>
       <div className="home-grid">{section.resources.map(slug => <CourseCard key={slug} course={resources.find(course => course.slug === slug)} featured />)}</div>
     </section>)}
   </main><Footer /></>;
@@ -72,7 +73,7 @@ export function Detail({course}) {
   const replay=course.type==='Recorded webinar'
   useTitle(course.title)
   return <><Header /><main className="detail-page">
-    <a className="back-link" href="/catalog"><Icon name="left" />{t('返回课程目录','Back to catalog')}</a>
+    <a className="back-link" href={localPath('/catalog')}><Icon name="left" />{t('返回课程目录','Back to catalog')}</a>
     <div className="detail-heading"><h1>{course.title}</h1><p>{course.description}</p>
       <div className="detail-tags"><span>{types[course.type]}</span><span>{course.lessonCount}{t(' 节',' lessons')}</span><span>{areas[course.area]}</span></div>
     </div>
@@ -88,7 +89,7 @@ export function Detail({course}) {
       <a className="button primary" href={learnLink(course,resume,view)}>
         {point?t('从 ','Resume at ')+point+t(' 继续',''):recent?count===total?t('回顾课程','Review course'):t('继续学习','Continue learning'):replay?t('观看录像','Watch recording'):t('开始学习','Get started')} <Icon name="right" /></a>
       {user ? <p className="muted">{t('已完成 ','Completed ')}{count} / {total}</p> :
-        <p className="muted"><a href={'/account/login?from='+encodeURIComponent('/course/'+course.slug)} className="under">{t('登录','Sign in')}</a>{t('后可跨设备同步进度',' to sync progress across devices.')}</p>}
+        <p className="muted"><a href={localPath('/account/login')+'?from='+encodeURIComponent('/course/'+course.slug)} className="under">{t('登录','Sign in')}</a>{t('后可跨设备同步进度',' to sync progress across devices.')}</p>}
       {course.audience&&<section><h2>{t('适合谁学习','Who it’s for')}</h2><p>{course.audience}</p></section>}
       {course.badge && <section><h2>{t('课程自测','Practice quiz')}</h2><p>{t('学完可以做 5 道本站编写的中文练习，查看逐题解析。自测成绩仅供学习参考，不发放原站徽章。','Try five questions written for this site and review the explanations. Your practice score doesn’t earn an official badge.')}</p></section>}
       <a href={course.source} target="_blank" rel="noreferrer" className="source-link">{t('查看原站课程 ','View original courses ')}<Icon name="right" /></a>

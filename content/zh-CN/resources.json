@@ -1,0 +1,373 @@
+[
+  {
+    "path": "/faq",
+    "title": "常见问题",
+    "description": "在 Grok 大学中文站，怎样听普通话配音、切换中英字幕、找讲座笔记和跨设备续学？从下面的示例课节就能试一试。",
+    "sections": [
+      {
+        "title": "Grok 大学中文站是官方站点吗？",
+        "text": "这里是独立、非营利的中文学习站。课程来自 Grok University，课节页保留原站链接。本站编写了额外的自测和导读，你的学习记录不计入原站成绩，本站也不颁发官方证书。",
+        "links": [
+          {
+            "href": "/learn/getting-started-with-grok-bot-in-5-steps/main",
+            "label": "五步上手 Grok Bot"
+          }
+        ]
+      },
+      {
+        "title": "需要注册才能学习吗？",
+        "text": "可以直接看视频、读图文、听讲解和做自测。想跨设备续学、保存自测最高分或参与讨论时，先登录本站账号。",
+        "links": [
+          {
+            "href": "/learn/ai-foundations/intro-to-ai-models",
+            "label": "从「认识 AI 模型」开始"
+          }
+        ]
+      },
+      {
+        "title": "怎样听普通话配音，同时看英文字幕？",
+        "text": "在视频下方把「配音」设为「中文」，再把「字幕」设为「英文」。想听原讲者的措辞时，切到「英文原声」，视频会保留当前进度。标有「原片无声」的两段演示可通过字幕查看操作说明。",
+        "links": [
+          {
+            "href": "/learn/ai-foundations/spotting-hallucinations",
+            "label": "试播「识别模型幻觉」"
+          }
+        ]
+      },
+      {
+        "title": "没有视频的课也能听吗？",
+        "text": "55 节图文课和 1 篇文章提供独立音频。在「听讲解」里可以选中文 AI 配音或英文原声，也能调节倍速。两种讲解的时长不同，登录后各自保存续听位置。",
+        "links": [
+          {
+            "href": "/learn/introduction-to-grok-bot/meet-grok-bot",
+            "label": "试听「认识 Grok Bot」"
+          },
+          {
+            "href": "/learn/ai-adoption-maturity-model/main",
+            "label": "听文章「AI 应用成熟度模型」"
+          }
+        ]
+      },
+      {
+        "title": "哪里能找到视频对应的文字？",
+        "text": "13 节课可在视频和「阅读图文」之间切换。12 场讲座的录像后各有一节配套材料，其中 8 份是课程笔记，另 4 份是本站编写的导读，附有练习。复习时可以先读笔记，再回看演示。",
+        "links": [
+          {
+            "href": "/learn/rules-skills-and-mcps/session-notes",
+            "label": "规则、技能与 MCP 课程笔记"
+          },
+          {
+            "href": "/learn/grok-bot-for-customer-support/session-notes",
+            "label": "客户支持导读与练习"
+          }
+        ]
+      },
+      {
+        "title": "自测可以重做吗？",
+        "text": "可以。本站有 5 套自测，每套 5 道单选题。全部答完后提交，逐题查看解析，再点「再做一次」。想保存最高分，请在答题前登录。",
+        "links": [
+          {
+            "href": "/learn/ai-foundations/quiz",
+            "label": "AI 基础自测"
+          },
+          {
+            "href": "/learn/introduction-to-grok-bot/quiz",
+            "label": "Grok Bot 入门自测"
+          }
+        ]
+      },
+      {
+        "title": "在电脑上看了一半，怎样用手机继续？",
+        "text": "先在电脑上登录，暂停视频后等进度同步。用手机登录同一个本站账号，打开「我的学习」，选择刚才那门课。中英文页面共用课程完成记录，切换语言不会多算一节。",
+        "links": [
+          {
+            "href": "/learn/coding-agents/working-with-agents",
+            "label": "与智能体协作"
+          }
+        ]
+      },
+      {
+        "title": "怎样向同学提问？",
+        "text": "登录后，在对应课节下方的「本节讨论」中选择「问答」。写明卡住的步骤、预期结果和实际现象。讨论仅登录学员可见，切换页面语言会保留发言原文。",
+        "links": [
+          {
+            "href": "/learn/getting-started-with-grok-build/what-is-grok-build",
+            "label": "什么是 Grok Build"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/glossary",
+    "title": "AI 与智能体术语表",
+    "description": "从 Token、上下文窗口到技能与 MCP，用课程中的任务理解每个词，再到对应课节看演示或听讲解。",
+    "sections": [
+      {
+        "title": "词元（Token）",
+        "text": "模型处理文字的基本单位。一个英文单词可能拆成多个词元，标点和空格也可能占用词元。估算一次问答的用量时，要分别看送入模型的内容和模型生成的回答。",
+        "links": [
+          {
+            "href": "/learn/ai-foundations/how-usage-is-measured",
+            "label": "如何计算用量"
+          }
+        ]
+      },
+      {
+        "title": "幻觉（Hallucination）",
+        "text": "模型生成了听起来可信、实际却与事实不符的内容。例如，回答列出一篇并不存在的论文，连作者和年份都很具体。引用前要找到原文，核对它是否支持这句话。",
+        "links": [
+          {
+            "href": "/learn/ai-foundations/spotting-hallucinations",
+            "label": "识别模型幻觉"
+          }
+        ]
+      },
+      {
+        "title": "提示词（Prompt）",
+        "text": "你发给模型的请求。把「帮我看一下」改成「根据这三条会议记录，列出每项决议、负责人和期限，没写的留空」，就给出了资料范围、输出格式和缺少信息时的处理办法。",
+        "links": [
+          {
+            "href": "/learn/getting-started-with-grok-build/give-the-agent-what-it-needs-to-do-good-work",
+            "label": "为智能体提供所需信息"
+          }
+        ]
+      },
+      {
+        "title": "上下文（Context）",
+        "text": "模型在这一轮能用到的信息，包括指令、对话、文件片段和工具返回的结果。排查错误时，一段出错日志和对应输入通常比整个项目的介绍更有用。",
+        "links": [
+          {
+            "href": "/learn/ai-foundations/what-the-model-can-see",
+            "label": "模型能看到哪些信息"
+          }
+        ]
+      },
+      {
+        "title": "上下文窗口（Context window）",
+        "text": "模型一次能处理的词元数量上限。长对话中的旧日志和失败尝试也会占空间。换任务前，可以把已确认的决定、关键文件和待解决问题写成简短交接说明。",
+        "links": [
+          {
+            "href": "/learn/directing-agents/check-what-fills-your-agents-context-window",
+            "label": "检查上下文窗口"
+          }
+        ]
+      },
+      {
+        "title": "工具调用（Tool call）",
+        "text": "模型向应用提出的一次操作请求，例如读取指定文件。应用执行后再把结果返回模型。核实文件是否已修改时，应查看实际内容或变更记录。",
+        "links": [
+          {
+            "href": "/learn/ai-foundations/letting-the-model-act",
+            "label": "让模型采取行动"
+          }
+        ]
+      },
+      {
+        "title": "智能体（Agent）",
+        "text": "围绕目标选择工具、观察结果并决定下一步的系统。例如，编程智能体可以先运行测试，再根据失败信息定位问题，修改后重跑测试。",
+        "links": [
+          {
+            "href": "/learn/ai-foundations/tools-in-a-loop",
+            "label": "循环使用工具"
+          }
+        ]
+      },
+      {
+        "title": "专用 Bot（Focused bot）",
+        "text": "为一类持续性工作设定角色、资料范围和交付方式的 Bot。例如，负责每周简报的 Bot 只读指定项目的记录，每次都把草稿放到同一份文档里。",
+        "links": [
+          {
+            "href": "/learn/introduction-to-grok-bot/decide-when-to-use-a-focused-bot",
+            "label": "判断何时使用专用 Bot"
+          }
+        ]
+      },
+      {
+        "title": "规则（Rule）",
+        "text": "在适用范围内持续生效的指令。例如，团队要求所有报告里的日期都写成年、月、日的顺序。写规则时给出一个正确示例，便于审查结果。",
+        "links": [
+          {
+            "href": "/learn/getting-started-with-grok-build/set-rules-so-the-agent-follows-your-standards",
+            "label": "设置团队规则"
+          }
+        ]
+      },
+      {
+        "title": "技能（Skill）",
+        "text": "按需复用的一组工作步骤。比如，把收集本周进展、合并重复事项、附上原文链接、生成简报草稿的流程保存下来，下周可以用新资料再做一遍。",
+        "links": [
+          {
+            "href": "/learn/introduction-to-grok-bot/turn-a-workflow-into-a-skill",
+            "label": "将工作流整理成技能"
+          }
+        ]
+      },
+      {
+        "title": "例行任务（Routine）",
+        "text": "由时间或事件触发的工作。简报技能说明怎样整理资料，例行任务则规定每周一早上开始整理，也可以在收到新表单时启动。",
+        "links": [
+          {
+            "href": "/learn/introduction-to-grok-bot/create-a-routine-that-runs-alone",
+            "label": "创建自动执行的例行任务"
+          }
+        ]
+      },
+      {
+        "title": "模型上下文协议（MCP）",
+        "text": "让智能体应用通过统一方式连接外部工具和资料的协议。例如，接入问题追踪系统的 MCP 服务后，智能体可以借助获准使用的工具读取指定工单。",
+        "links": [
+          {
+            "href": "/learn/directing-agents/connect-only-the-mcp-servers-your-workflow-needs",
+            "label": "选择工作所需的 MCP 服务"
+          }
+        ]
+      },
+      {
+        "title": "子智能体（Subagent）",
+        "text": "由主智能体分派任务、完成后交回结果的智能体。例如，一个检查界面文案，另一个核对测试覆盖范围。主智能体汇总发现，并检查两边的结论是否一致。",
+        "links": [
+          {
+            "href": "/learn/directing-agents/set-up-a-plan-and-subagents-before-you-launch",
+            "label": "准备计划与子智能体"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/learning-paths",
+    "title": "按任务选择学习路线",
+    "description": "从核查一条 AI 回答到用 Grok Bot 做周报、用 Grok Build 修复问题，选一件你想完成的事。沿着课节链接依次学习，再用每条路线里的练习检查成果。",
+    "sections": [
+      {
+        "title": "第一次用 AI，先核实一条回答",
+        "text": "找一篇你读过的短文，请模型概括其中三项事实，并给出对应原句。逐条回到原文核对，把找不到依据的陈述圈出来。最后做一次 AI 基础自测，看看哪些判断还需要复习。",
+        "links": [
+          {
+            "href": "/learn/ai-foundations/intro-to-ai-models",
+            "label": "认识 AI 模型"
+          },
+          {
+            "href": "/learn/ai-foundations/spotting-hallucinations",
+            "label": "识别模型幻觉"
+          },
+          {
+            "href": "/learn/ai-foundations/what-the-model-can-see",
+            "label": "模型能看到哪些信息"
+          },
+          {
+            "href": "/learn/ai-foundations/quiz",
+            "label": "AI 基础自测"
+          }
+        ]
+      },
+      {
+        "title": "用 Grok Bot 起草每周简报",
+        "text": "准备三条项目进展，让 Bot 按已完成、待处理和负责人整理草稿。核对每一项能否追溯到原始记录，再把步骤保存为技能。设定每周运行前，删掉一条记录里的负责人姓名，检查它会不会标出缺失。",
+        "links": [
+          {
+            "href": "/learn/introduction-to-grok-bot/set-up-your-primary-bot",
+            "label": "设置主 Bot"
+          },
+          {
+            "href": "/learn/introduction-to-grok-bot/turn-a-workflow-into-a-skill",
+            "label": "将工作流整理成技能"
+          },
+          {
+            "href": "/learn/introduction-to-grok-bot/test-a-workflow-before-you-trust-it",
+            "label": "测试工作流"
+          },
+          {
+            "href": "/learn/introduction-to-grok-bot/create-a-routine-that-runs-alone",
+            "label": "创建例行任务"
+          }
+        ]
+      },
+      {
+        "title": "为客服工单起草答复",
+        "text": "先读客户支持导读，再看配套录像。用两张虚构的航班改签工单练习，其中一张缺少预订信息。检查草稿能否列出所依据的条款、追问缺失信息，并把退款决定留给人工。",
+        "links": [
+          {
+            "href": "/learn/grok-bot-for-customer-support/session-notes",
+            "label": "客户支持导读与练习"
+          },
+          {
+            "href": "/learn/grok-bot-for-customer-support/watch-the-recording",
+            "label": "客户支持录像"
+          },
+          {
+            "href": "/learn/introduction-to-grok-bot/set-allow-and-ask-rules",
+            "label": "设置允许与询问规则"
+          }
+        ]
+      },
+      {
+        "title": "把市场调研写成一页简报",
+        "text": "选一个熟悉的产品，把竞品页面上的原话和自己的判断分栏记录。请 Bot 起草定位简报，再加一条评论要求修订。对照两个版本，确认反馈已经落实，每个可核实的卖点都有出处。",
+        "links": [
+          {
+            "href": "/learn/grok-bot-for-marketing/find-positioning-gaps-against-competitors",
+            "label": "寻找竞品定位差异"
+          },
+          {
+            "href": "/learn/grok-bot-for-marketing/turn-doc-comments-into-a-revised-brief",
+            "label": "根据评论修订简报"
+          },
+          {
+            "href": "/learn/grok-bot-for-marketing/try-it-revise-a-real-brief",
+            "label": "动手修订简报"
+          },
+          {
+            "href": "/learn/grok-bot-for-marketing/quiz",
+            "label": "营销课程自测"
+          }
+        ]
+      },
+      {
+        "title": "用 Grok Build 修复一个可复现的问题",
+        "text": "在熟悉的项目里选一个小问题，写下出错输入和预期结果。先让智能体说明相关代码，再让它复现和修复。保留一条修复前失败、修复后通过的测试，最后检查有没有无关改动。",
+        "links": [
+          {
+            "href": "/learn/getting-started-with-grok-build/match-the-mode-to-the-task",
+            "label": "选择工作模式"
+          },
+          {
+            "href": "/learn/coding-agents/understanding-your-codebase",
+            "label": "理解代码库"
+          },
+          {
+            "href": "/learn/coding-agents/finding-and-fixing-bugs",
+            "label": "定位并修复问题"
+          },
+          {
+            "href": "/learn/coding-agents/reviewing-and-testing-code",
+            "label": "审查与测试代码"
+          }
+        ]
+      },
+      {
+        "title": "让多个智能体分工完成一次改动",
+        "text": "以新增一个表单字段为例，先约定字段名和校验规则。把界面与服务端的工作分开，各写清负责的文件和验收条件。合并后，用正常和缺失字段的输入各提交一次，核对两端行为是否一致。",
+        "links": [
+          {
+            "href": "/learn/directing-agents/choose-how-to-split-a-task-across-agents",
+            "label": "拆分任务"
+          },
+          {
+            "href": "/learn/directing-agents/set-up-a-plan-and-subagents-before-you-launch",
+            "label": "准备计划与子智能体"
+          },
+          {
+            "href": "/learn/directing-agents/run-a-task-with-multitask-and-review-the-result",
+            "label": "执行任务并审查结果"
+          },
+          {
+            "href": "/learn/directing-agents/quiz",
+            "label": "指挥智能体自测"
+          }
+        ]
+      }
+    ]
+  }
+]

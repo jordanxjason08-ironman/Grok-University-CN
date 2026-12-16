@@ -1,6 +1,7 @@
-import {t} from './locale.mjs'
+import {t,localPath} from './locale.mjs'
 import React,{useEffect,useRef,useState} from 'react'
 import {createPortal} from 'react-dom'
+import {routeFrom} from './routes.mjs'
 import {Copy,Icon} from './ui'
 
 export const words = nodes => nodes.map(n=>typeof n==='string'?n:n[0]==='br'?'\n':words(n[2])).join('')
@@ -96,7 +97,7 @@ export function Blocks({nodes,outline,clip}){
     if(tag==='table')return <div key={i} className="table-scroll" role="region" tabIndex={0} aria-label={t('表格，可横向滚动','Table, scroll horizontally')}><table>{body}</table></div>
     if(tag==='br')return <br key={i}/>
     const attrs={...props}
-    if(tag==='a'&&props.href.startsWith('#/course/'))attrs.href=props.href.slice(1)
+    if(tag==='a'&&props.href.startsWith('#/course/'))attrs.href=localPath(routeFrom(new URL(props.href,location.origin)))
     if(tag==='a' && props.href.startsWith('https://'))Object.assign(attrs,{target:'_blank',rel:'noreferrer'})
     if(outline?.has(node))attrs.id=outline.get(node).id
     if(tag==='svg')attrs.role='img'

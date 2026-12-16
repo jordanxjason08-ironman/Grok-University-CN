@@ -1,4 +1,5 @@
 import {test} from 'node:test'
+import {renderToStaticMarkup} from 'react-dom/server'
 import assert from 'node:assert/strict'
 import {mkdtempSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync} from 'node:fs'
 import {tmpdir} from 'node:os'
@@ -6,11 +7,13 @@ import {join} from 'node:path'
 import library from '../content/zh-CN/library.json' with {type:'json'}
 import home from '../content/zh-CN/home.json' with {type:'json'}
 import quizzes from '../content/zh-CN/quizzes.json' with {type:'json'}
+import summaries from '../content/zh-CN/takeaways.json' with {type:'json'}
+import {studyPages,modified} from '../site/src/study.mjs'
 import {buildSEO} from '../tools/seo/build.mjs'
 
 const base = 'https://grok.51winwin.com'
 const template = '<!doctype html><html lang="zh-CN"><head><title>替换标题</title><meta name="description" content="替换摘要"><link rel="stylesheet" href="/assets/index-x.css"><script type="module" src="/assets/index-x.js"></script></head><body><div id="root"></div></body></html>'
-const paths = ['/', '/catalog', ...home.sections.map(s=>'/catalog/'+s.route)]
+const paths = ['/', '/catalog', '/faq', '/glossary', '/learning-paths', ...home.sections.map(s=>'/catalog/'+s.route)]
 const lessons = new Map()
 for (const c of library) {
   if (c.kind !== 'article') paths.push('/course/'+c.slug)
@@ -35,15 +38,37 @@ function workspace(t) {
 test('所有正式资源和章节均可沿普通链接抵达，页面、站点地图、摘要和结构化数据一致', t => {
   const folder = workspace(t)
   const read = name => readFileSync(join(folder,name),'utf8')
-  assert.equal(buildSEO(folder),paths.length)
+  assert.equal(buildSEO(folder),paths.length*2)
   const map = read('sitemap.xml')
   const urls = [...map.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match=>match[1])
-  assert.deepEqual(new Set(urls),new Set(paths.map(path=>base+path)))
-  assert.equal(urls.length, paths.length)
+  const all=paths.flatMap(path=>[base+path,base+'/en'+path])
+  assert.deepEqual(new Set(urls),new Set(all))
+  assert.equal(urls.length, all.length)
+  assert.match(map,/xmlns:xhtml="http:\/\/www.w3.org\/1999\/xhtml"/)
+  for(const [,entry] of map.matchAll(/<url>([\s\S]*?)<\/url>/g)){
+    const {pathname}=new URL(entry.match(/<loc>([^<]+)<\/loc>/)[1])
+    const zh=pathname.replace(/^\/en\//,'/')
+    assert.ok(entry.includes('<lastmod>'+modified(pathname)+'</lastmod>'))
+    assert.deepEqual([...entry.matchAll(/<xhtml:link rel="alternate" hreflang="([^"]+)" href="([^"]+)"/g)].map(m=>m.slice(1)),
+      [['zh-CN',base+zh],['en',base+'/en'+zh],['x-default',base+zh]])
+  }
+  const llms=read('llms.txt')
+  assert.doesNotMatch(llms,/\/(?:account|api|media|ops|trial)\/|[?]lang=|auth_key=/)
+  for (const c of library) assert.ok(llms.includes(base+(c.kind==='article'?'/learn/'+c.slug+'/main':'/course/'+c.slug)+')'))
+  for(const [,href] of llms.matchAll(/\]\((https:\/\/grok\.51winwin\.com[^)]+)\)/g))assert.ok(urls.includes(href),href)
+  assert.equal(Object.keys(summaries).length,lessons.size)
+  assert.equal(new Set(Object.values(summaries)).size,lessons.size)
+  for(const lang of ['zh','en'])for(const resource of studyPages(lang)){
+    const html=read((lang==='en'?'en':'')+resource.path+'/index.html')
+    for(const {title,text,links} of resource.sections){
+      assert.ok(html.includes(renderToStaticMarkup(title))&&html.includes(renderToStaticMarkup(text)),title)
+      for(const {href} of links)assert.ok(lessons.has(href),href)
+    }
+  }
   assert.doesNotMatch(urls.join(' '),/[?#]|\/account|\/api\/|\/media\/|\.html/)
   const robots = read('robots.txt')
   assert.match(robots,/^User-agent: \*\nAllow: \/\n/)
-  for (const path of ['/api/', '/media/', '/account']) assert.ok(robots.includes('Disallow: '+path+'\n'))
+  for (const path of ['/api/', '/media/', '/account','/en/account']) assert.ok(robots.includes('Disallow: '+path+'\n'))
   assert.ok(robots.includes('Sitemap: '+base+'/sitemap.xml'))
 
   const visited = new Set(['/'])
@@ -91,6 +116,11 @@ test('所有正式资源和章节均可沿普通链接抵达，页面、站点�
     }
     if (lessons.has(path)) {
       const {c,l} = lessons.get(path)
+      const summary=summaries[c.slug+'/'+l.slug]
+      assert.ok(summary&&body.includes(renderToStaticMarkup(summary)),path)
+      assert.match(body,/本节要点/)
+      assert.equal(page.editor.name,'Jason Wang')
+      assert.equal(page.dateModified,modified(path))
       const content = entities.find(x=>x['@id']===url+'#content')
       assert.equal(content['@type'],l.kind==='article'?'Article':'LearningResource')
       if (l.video && l.kind !== 'replay') assert.match(body,/阅读图文/)
@@ -110,24 +140,36 @@ test('所有正式资源和章节均可沿普通链接抵达，页面、站点�
   const englishTitles=new Set()
   for(const path of visited){
     const en=read('en'+path+'/index.html')
-    const canonical=base+path+'?lang=en'
+    const canonical=base+'/en'+path
     assert.match(en,/<html lang="en">/)
     assert.doesNotMatch(en,/[一-龥]|auth_key=|\.sqlite|x-oss-signature|<iframe/i,path)
     assert.ok(en.includes('<link rel="canonical" href="'+canonical+'" data-seo>'),path)
     for(const doc of [en,read(path+'/index.html')]){
       assert.ok(doc.includes('hreflang="en" href="'+canonical+'"'))
-      assert.ok(doc.includes('hreflang="zh-CN" href="'+base+path+'?lang=zh"'))
+      assert.ok(doc.includes('hreflang="zh-CN" href="'+base+path+'"'))
     }
     const data=JSON.parse(en.match(/<script type="application\/ld\+json" data-seo>([^<]+)<\/script>/)[1])
     const page=data['@graph'][0]
     assert.equal(page.inLanguage,'en')
     assert.equal(page.url,canonical)
+    assert.equal(page.dateModified,modified('/en'+path))
+    assert.ok(en.includes('property="og:url" content="'+canonical+'"'))
+    assert.ok(en.includes('hreflang="x-default" href="'+base+path+'"'))
+    assert.doesNotMatch(en,/\?lang=/)
+    for(const [,href] of en.matchAll(/<a\b[^>]*\bhref="(\/[^"]*)"/g)){
+      assert.ok(href.startsWith('/en/'),path+' → '+href)
+      assert.ok(href==='/en/account/login'||urls.includes(base+href),href)
+    }
+    for(const entity of data['@graph']){
+      for(const item of entity.itemListElement||[])assert.ok((item.item||item.url).startsWith(base+'/en/'))
+      for(const part of entity.hasPart||[])assert.ok(part['@id'].startsWith(base+'/en/'))
+    }
     assert.ok(page.description.length>18)
     englishTitles.add(en.match(/<title data-seo>([^<]+)<\/title>/)[1])
   }
   assert.equal(englishTitles.size,paths.length)
   const first = read('index.html')
-  assert.equal(buildSEO(folder),paths.length)
+  assert.equal(buildSEO(folder),paths.length*2)
   assert.equal(read('index.html'),first)
 })
 

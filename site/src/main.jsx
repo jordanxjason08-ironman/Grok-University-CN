@@ -1,7 +1,8 @@
-import {t} from './locale.mjs'
+import {t,localPath} from './locale.mjs'
 import React,{lazy,Suspense,useEffect,useState} from 'react'
 import {createRoot} from 'react-dom/client'
-import {Header,areaRoutes,resources,store} from './ui'
+import {Header,Footer,useTitle,areaRoutes,resources,store} from './ui'
+import {StudyArticle,studyPages} from './study.mjs'
 import {Catalog,Detail,Home} from './catalog'
 import {installRoutes,routeFrom,syncMetadata} from './routes.mjs'
 import './styles.css'
@@ -10,24 +11,31 @@ import './learning.css'
 const Reader=lazy(()=>import('./reader'))
 const Account=lazy(()=>import('./account'))
 
+function StudyPage({page}){
+  useTitle(page.title)
+  return <><Header/><StudyArticle page={page}/><Footer/></>
+}
+
 function Route({route}) {
   const [name,params]=route.split('?')
   const [page,slug,chapter]=name.split('/').filter(Boolean)
   const course=resources.find(c=>c.slug===slug)
   const lesson=course?.lessons.find(l=>l.slug===chapter)
   if(page==='home'||!page)return <Home/>
+  const study=studyPages().find(item=>item.path===name)
+  if(study)return <StudyPage page={study}/>
   if(page==='catalog'&&(!slug||areaRoutes[slug]))return <Catalog initialArea={areaRoutes[slug]}/>
   if(page==='course' && course && course.kind!=='article')return <Detail course={course}/>
   if(page==='course'&&course||page==='learn'&&lesson)return <Reader course={course} lesson={lesson||course.lessons[0]} view={new URLSearchParams(params).get('view')}/>
   if(page==='account'&&[undefined,'login','register','reset','recover-code'].includes(slug))return <Account mode={slug} from={new URLSearchParams(params).get('from')}/>
-  return <><Header/><main className="notice"><h1>{t('找不到这个页面','Page not found')}</h1><a href="/catalog" className="button">{t('返回课程目录','Back to catalog')}</a></main></>
+  return <><Header/><main className="notice"><h1>{t('找不到这个页面','Page not found')}</h1><a href={localPath('/catalog')} className="button">{t('返回课程目录','Back to catalog')}</a></main></>
 }
 
 class Boundary extends React.Component {
   state={failed:false}
   static getDerivedStateFromError(){return {failed:true}}
   render(){
-    return this.state.failed?<main role="alert" className="notice"><h1>{t('页面未能加载','This page couldn’t load')}</h1><p>{t('请检查连接后刷新，已同步的学习记录仍然保留。','Check your connection and refresh. Your synced progress is safe.')}</p><button className="button" onClick={()=>location.reload()}>{t('刷新页面','Refresh page')}</button> <a href="/">{t('返回首页','Back home')}</a></main>:this.props.children
+    return this.state.failed?<main role="alert" className="notice"><h1>{t('页面未能加载','This page couldn’t load')}</h1><p>{t('请检查连接后刷新，已同步的学习记录仍然保留。','Check your connection and refresh. Your synced progress is safe.')}</p><button className="button" onClick={()=>location.reload()}>{t('刷新页面','Refresh page')}</button> <a href={localPath('/')}>{t('返回首页','Back home')}</a></main>:this.props.children
   }
 }
 function App(){

@@ -3,6 +3,8 @@ import {readFileSync} from 'node:fs'
 import {createElement} from 'react'
 import {renderToStaticMarkup} from 'react-dom/server'
 import {durationLabel, recordings, narration} from '../../site/src/video.mjs'
+import {localPath} from '../../site/src/locale.mjs'
+import {StudyLinks,StudyArticle,Takeaway,Byline,studyPages,editor,modified} from '../../site/src/study.mjs'
 import {describeLesson} from './descriptions.mjs'
 
 export const origin = 'https://grok.51winwin.com'
@@ -23,10 +25,11 @@ export function* publicPages(english=false) {
   const tr=(zh,en)=>english?en:zh
   const siteTitle=tr(siteName,englishName)
   const locale=tr('zh-CN','en')
-  const suffix=tr('','?lang=en')
-  const local=href=>href.startsWith('/')?href+suffix:href
+  const lang=tr('zh','en')
+  const local=href=>href.startsWith('/')?localPath(href,lang):href
   const load=key=>JSON.parse(readFileSync(new URL('../../content/'+locale+'/'+key+'.json',import.meta.url)))
   const home=load('home'),library=load('library'),guides=load('guides'),quizzes=load('quizzes')
+  const summaries=english?null:load('takeaways')
   const types = {eLearning:tr('图文课程','eLearning'), 'Recorded webinar':tr('录像课','Recorded webinar'), Article:tr('文章','Article')}
   const sections = home.sections
   const topics = new Map(sections.map(t => [t.area, t]))
@@ -133,7 +136,7 @@ export function* publicPages(english=false) {
       login)
       : h('header', {className:'course-home-header'}, link('/', tr('Grok 大学','Grok University'), 'university-name'),
         h('nav', {'aria-label':tr('课程导航','Course navigation')}, link('/catalog', tr('浏览全部课程','Browse all resources'))), login)
-    const footer = h('footer', {className:'site-footer'}, h('span', null, siteTitle),
+    const footer = h('footer', {className:'site-footer'}, h('span', null, siteTitle), h(StudyLinks,{lang}),
       link(sourceURL(source), tr('查看原站课程','View original course'), 'under', {rel:'noreferrer'}))
     return renderToStaticMarkup(h('div', {id:'root'}, link('#main-content', tr('跳到主要内容','Skip to main content'), 'skip-link'), header, main, footer))
   }
@@ -150,7 +153,7 @@ export function* publicPages(english=false) {
 
   function homePage() {
     return frame(h('main', {id:'main-content',className:'home-page'},
-      h('section', {className:'home-hero'}, h('h1', null, home.title), p(home.description)),
+      h('section', {className:'home-hero'}, h('h1', null, home.title), p(home.description), h(StudyLinks,{lang})),
       sections.map(t => h('section', {className:'home-group','aria-labelledby':'home-' + t.route},
         box('home-group-heading', h('h2', {id:'home-' + t.route}, t.title),
           link(areaPath(t), tr('查看全部','View all'), 'view-all-link', {'aria-label':tr('查看' + t.title + '全部资源','View all '+t.title+' resources')})),
@@ -219,6 +222,8 @@ export function* publicPages(english=false) {
     const article = l.kind === 'article'
     const outline = []
     const body = reading(c, l, nodes, outline, duration)
+    const key=c.slug+'/'+l.slug
+    if(!english&&!summaries[key])throw Error('Missing Chinese lesson summary: '+key)
     const current = lesson => lesson === l ? {className:'active', 'aria-current':'page'} : {}
     const sidebar = article
       ? h('section', {className:'nav-section'}, h('h2', null, tr('本页目录','On this page')),
@@ -235,12 +240,14 @@ export function* publicPages(english=false) {
         h('header', {className:'lesson-heading'}, box('lesson-breadcrumb',
           link(areaPath(topics.get(c.area)), topics.get(c.area).title), !article && link(coursePath(c), c.title)),
           h('h1', null, title)),
+        !english && h(Takeaway,{text:summaries[key]}),
         l.audio && h('noscript', null, h('p', {className:'reading-note'},
           tr('请启用 JavaScript 收听本节讲解。','Enable JavaScript to listen to this lesson.'),
           ' · ',durationLabel(narration(l,tr('zh','en'))))),
         l.video && l.kind !== 'replay' && box('reading-tabs', link('#reading', tr('阅读图文','Read'), 'button'),
           h('noscript', null, h('small', {className:'listen'}, tr('播放视频需启用 JavaScript。','Enable JavaScript to watch the video.')))),
         h('div', {id:'reading',className:'reading-body'}, body),
+        !english && h('p',{className:'lesson-source'},h(Byline,{path:lessonPath(c,l),lang})),
         h('nav', {className:'bottom-steps', 'aria-label':tr('章节导航','Lesson navigation')},
           prev ? link(lessonPath(c,prev), tr('上一节','Previous'), 'button', {rel:'prev'})
             : link(article ? '/catalog' : coursePath(c), article ? tr('课程目录','Catalog') : tr('课程详情','Course details'), 'button'),
@@ -265,9 +272,16 @@ export function* publicPages(english=false) {
 
   const root = [tr('Grok 大学','Grok University'),'/'], catalog = [tr('课程目录','Catalog'), '/catalog']
   const choose = slug => courses.get(slug)
-  yield {path:'/', name:tr('Grok 大学','Grok University'), title:tr('Grok 大学中文课程 · AI 基础、Grok Bot 与 Grok Build','Grok University · AI Foundations, Grok Bot and Grok Build'),
+  yield {path:'/', name:tr('Grok 大学','Grok University'), title:tr('Grok University 中文站 · Grok 大学免费课程与普通话配音','Grok University · AI Foundations, Grok Bot and Grok Build'),
     description:tr('用中文学习 AI 基础、Grok Bot 与 Grok Build。独立中文学习站提供图文课程、中文配音录像、课程笔记和自测练习，支持跨设备续学。','Study AI foundations, Grok Bot and Grok Build with free courses, original English recordings, audio lessons and independent practice quizzes.'),
     cover:choose(sections[0].resources[0]), crumbs:[], html:homePage()}
+  for(const page of studyPages(lang)){
+    const {path,title,description}=page
+    const entity={'@type':'Article',headline:title,description,inLanguage:locale,isAccessibleForFree:true,
+      editor:{'@type':'Person',name:editor},dateModified:modified(local(path))}
+    yield {path,name:title,title:title+tr(' · Grok 大学中文站',' · Grok University'),description,
+      cover:choose(sections[0].resources[0]),crumbs:[root,[title,path]],entity,html:frame(h(StudyArticle,{page,lang}))}
+  }
   for (const t of [null, ...sections]) {
     const list = t ? library.filter(c => c.area === t.area) : library
     const name = t ? t.title + tr('课程目录',' catalog') : catalog[0]

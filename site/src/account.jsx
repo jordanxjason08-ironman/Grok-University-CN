@@ -1,4 +1,4 @@
-import {t} from './locale.mjs'
+import {t,localPath} from './locale.mjs'
 import {navigate} from './routes.mjs'
 import React,{useState,useRef} from 'react'
 import {Header,Footer,useLearning,useTitle,Copy,resources,learnLink,store,SyncStatus} from './ui'
@@ -21,8 +21,8 @@ export default function Account({mode,from}) {
   const form=useRef(null)
   const title=recovery?t('保存恢复码','Save your recovery code'):mode?titles[mode]:t('我的学习','My learning')
   useTitle(title)
-  const destination=/^\/(learn|course|home|catalog)(\/[-a-z0-9]+){0,2}(\?view=(video|read|clip))?$/.test(from||'')?(from==='/home'?'/':from):'/account'
-  const go=path=>'/account/'+path+(from?'?from='+encodeURIComponent(from):'')
+  const destination=/^\/(learn|course|home|catalog|faq|glossary|learning-paths)(\/[-a-z0-9]+){0,2}(\?view=(video|read|clip))?$/.test(from||'')?(from==='/home'?'/':from):'/account'
+  const go=path=>localPath('/account/'+path)+(from?'?from='+encodeURIComponent(from):'')
   function report(field,message) {
     setError({field,message})
     requestAnimationFrame(()=>form.current?.elements.namedItem(field)?.focus())
@@ -68,7 +68,7 @@ export default function Account({mode,from}) {
     {recovery ? <main className="account-page">
       <h1>{t('保存恢复码','Save your recovery code')}</h1><p>{t('忘记密码时需要这串恢复码。它只显示一次，请保存在你的密码管理器中。','You’ll need this code if you forget your password. It appears only once. Save it in your password manager.')}</p>
       <div className="recovery"><code>{recovery}</code> <Copy text={recovery} label={t('复制恢复码','Copy recovery code')}/></div>
-      <a className="button primary" href={destination} onClick={()=>setRecovery('')}>{t('已保存，继续学习','Saved, continue learning')}</a>
+      <a className="button primary" href={localPath(destination)} onClick={()=>setRecovery('')}>{t('已保存，继续学习','Saved, continue learning')}</a>
     </main> : !ready && !busy ? <main className="notice">{t('正在读取账号…','Loading account…')}</main> :
     !user&&(!mode||mode==='recover-code') ? <main className="notice"><h1>{t('我的学习','My learning')}</h1><p>{t('登录后查看进度和自测记录。','Sign in to see your progress and practice scores.')}</p><a className="button primary" href={go('login')}>{t('登录','Sign in')}</a></main> :
     showForm?<main className="account-page">
@@ -81,8 +81,8 @@ export default function Account({mode,from}) {
         <button className="button primary" disabled={busy}>{busy?t('正在提交…','Submitting…'):titles[mode]}</button>
       </form>
       <nav className="account-links">
-        {mode==='login'?<><a href={go('register')}>{t('注册账号','Create account')}</a><a href={go('reset')}>{t('忘记密码','Forgot password?')}</a></>:<a href={mode==='recover-code'?'/account':go('login')}>{t('返回','Back to ')}{mode==='recover-code'?t('我的学习','My learning'):t('登录','Sign in')}</a>}
-        <a href="/catalog">{t('浏览课程','Browse courses')}</a>
+        {mode==='login'?<><a href={go('register')}>{t('注册账号','Create account')}</a><a href={go('reset')}>{t('忘记密码','Forgot password?')}</a></>:<a href={mode==='recover-code'?localPath('/account'):go('login')}>{t('返回','Back to ')}{mode==='recover-code'?t('我的学习','My learning'):t('登录','Sign in')}</a>}
+        <a href={localPath('/catalog')}>{t('浏览课程','Browse courses')}</a>
       </nav>
     </main> : <main className="my-courses">
       <h1>{t('我的学习','My learning')}</h1><div className="my-account"><span>{user.email}</span><SyncStatus/></div>
@@ -95,8 +95,8 @@ export default function Account({mode,from}) {
             <div><h3>{c.title}</h3><p>{c.kind==='article'?t('文章','Article'):view==='clip'?resume.title+t(' · 操作演示',' · Demo'):label}{point&&(listening?t(' · 听到 ',' · Listen from '):t(' · 看到 ',' · Resume at '))+point}{t(' · 已完成 ',' · Completed ')}{count} / {total}{score!=null?t(' · 自测最高 ',' · Best score ')+score+' / 5':''}</p></div>
             <span className="under">{point?listening?t('继续收听','Resume audio'):t('继续观看','Resume video'):count===total?t('回顾','Review'):t('继续学习','Continue learning')}</span>
           </a></li>
-        })}</ul></>:<section className="empty-state"><h2>{t('还没有学习记录','No learning history yet')}</h2><p>{t('开始阅读、听讲解或看视频后，就能在这里继续学习。','When you start reading, listening or watching, come back here to continue.')}</p><a className="button primary" href="/catalog">{t('浏览全部课程','Browse all resources')}</a></section>}
-      <div className="manage"><a className="under" href="/account/recover-code">{t('更新恢复码','Replace recovery code')}</a>
+        })}</ul></>:<section className="empty-state"><h2>{t('还没有学习记录','No learning history yet')}</h2><p>{t('开始阅读、听讲解或看视频后，就能在这里继续学习。','When you start reading, listening or watching, come back here to continue.')}</p><a className="button primary" href={localPath('/catalog')}>{t('浏览全部课程','Browse all resources')}</a></section>}
+      <div className="manage"><a className="under" href={localPath('/account/recover-code')}>{t('更新恢复码','Replace recovery code')}</a>
         <button className="text-link" disabled={busy||status==='pending'} onClick={logout}>{busy?t('正在退出…','Signing out…'):t('退出登录','Sign out')}</button></div>{problem}
     </main>}<Footer /></>
 }

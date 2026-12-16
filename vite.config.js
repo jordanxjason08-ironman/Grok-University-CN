@@ -19,6 +19,20 @@ export default defineConfig({
     async configureServer(server){
       const {openApi}=await import('./server/api.mjs')
       const {openMedia}=await import('./server/media.mjs')
+      const {languageFor}=await import('./server/locale.mjs')
+      server.middlewares.use((req,res,next)=>{
+        // Mirror bookmarked links on the development server before Vite's SPA fallback.
+        if(!/^\/(?!\/)[a-z0-9/-]*(?:\?|$)/.test(req.url)||req.url.startsWith('/api/'))return next()
+        const url=new URL(req.url,'http://localhost')
+        const lang=url.searchParams.get('lang')
+        if(!['zh','en','auto'].includes(lang))return next()
+        const edition=lang==='auto'?languageFor(req):lang
+        const path=url.pathname.replace(/^\/en(?=\/|$)/,'')||'/'
+        if(path.startsWith('//'))return next()
+        url.searchParams.delete('lang')
+        res.writeHead(302,{'Cache-Control':'no-store',Location:(edition==='en'?'/en':'')+path+url.search})
+        res.end()
+      })
       const api=openApi()
       const media=openMedia()
       server.middlewares.use((req,res,next)=>req.url.startsWith('/media/')?media(req,res):next())

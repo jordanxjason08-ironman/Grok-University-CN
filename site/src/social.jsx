@@ -1,4 +1,4 @@
-import {t} from './locale.mjs'
+import {t,localPath} from './locale.mjs'
 import React,{useEffect,useRef,useState} from 'react'
 import {loginLink,store} from './ui'
 import {request} from './sync.mjs'
@@ -280,7 +280,7 @@ function Board({user,lesson}){
       onCompositionStart={()=>{composing.current=true}} onCompositionEnd={()=>{composing.current=false}}
       onKeyDown={onKeyDown}
       onChange={e=>{setDrafts({...drafts,[slot]:e.target.value});report('');tell('')}}/>
-    <div className="composer-foot"><a href="/account" title={t('编辑学习资料','Edit profile')}><Avatar profile={data.profile}/><span>{displayName(data.profile)}</span></a>
+    <div className="composer-foot"><a href={localPath('/account')} title={t('编辑学习资料','Edit profile')}><Avatar profile={data.profile}/><span>{displayName(data.profile)}</span></a>
       <span id="discussion-keys">{t('Enter 发送，Shift + Enter 换行','Enter to send, Shift + Enter for a new line')}</span>
       <span id="discussion-count">{count} / 600</span>
       <button className="button primary" disabled={busy||count>600}>{busy?t('提交中…','Submitting…'):labels[kind]}</button></div>
