@@ -8,7 +8,7 @@
     "dev": "vite --host 127.0.0.1 --port 4189 --strictPort",
     "build": "node tools/build-site.mjs",
     "start": "node server/main.mjs",
-    "test": "node --test tests/*.test.mjs"
+    "test": "node --test tests/*.test.mjs && node tools/catalog.mjs --check"
   },
   "dependencies": {
     "ip2region": "4.0.1",

@@ -1,8 +1,10 @@
-# Grok 大学中文版
+# Grok 大学中文版 · Grok University CN
 
-**简体中文** · [English](README.md)　|　[开始学习](https://grok.51winwin.com/) · [英文站](https://grok.51winwin.com/en/) · [原版课程](https://learn.grok.com/catalog)
+**简体中文** · [English](README.md)　|　[开始学习](https://grok.51winwin.com/) · [英文站](https://grok.51winwin.com/en/) · [中英课节索引](docs/CATALOG.md)
 
-### 我让 Grok 大学说起了中文。🔊
+[Grok University 中文站](https://grok.51winwin.com/catalog)是独立维护的免费学习站。你可以用中文学习 **AI 基础、Grok Bot 和 Grok Build**，也可以用仓库里的开源工具给自己的视频配音、加字幕。
+
+## 我让 Grok 大学说起了中文。🔊
 
 我用 AI 给 **11 个多小时的英文课程配上了普通话**。视频看到一半，也可以随时切回英语原声，从同一秒接着看。
 
@@ -25,6 +27,14 @@
 - 配音和字幕可以分开选。想看英文术语，可以听中文、开英文字幕。55 节课和 1 篇文章还提供中英文朗读。
 - 我为中文站补充了 5 套自测和 4 份导读。看课、阅读和做题都不用注册。
 - 登录后，电脑上没看完的课，拿起手机就能接着看。
+
+## 从一件想做的事开始
+
+| 想做什么 | 推荐课节 | 同主题课程 |
+| --- | --- | --- |
+| 查证 AI 推荐的函数是否存在 | [识别模型幻觉](https://grok.51winwin.com/learn/ai-foundations/spotting-hallucinations) | [AI 基础能力](docs/CATALOG.md#ai-fluency) |
+| 把每周写周报的步骤保存下来 | [将工作流整理成技能](https://grok.51winwin.com/learn/introduction-to-grok-bot/turn-a-workflow-into-a-skill) | [Grok Bot](docs/CATALOG.md#grok-bot) |
+| 让编程智能体在本地跑起项目 | [在 Grok Build 中打开熟悉的代码库](https://grok.51winwin.com/learn/getting-started-with-grok-build/open-a-codebase-you-know-in-grok-build) | [Grok Build](docs/CATALOG.md#grok-build) |
 
 ## 常见问题
 
@@ -84,6 +94,15 @@ npm start
 中文页面的网址不带语言前缀，英文页面以 `/en/` 开头。构建时会生成[站点地图](https://grok.51winwin.com/sitemap.xml)，列出 127 组公开页面的中英文网址和各自的更新日期，排除账号页面、接口和音视频直链。
 
 已有匹配的媒体库时，可参考[配置示例](.env.example)。如果另行部署，请调整 [pages.mjs](tools/seo/pages.mjs) 中的规范域名，并检查 [reader.jsx](site/src/reader.jsx) 的音视频链接。
+
+调整课程目录后，运行 `node tools/catalog.mjs` 更新[中英课节索引](docs/CATALOG.md)。`npm test` 会核对索引与正式课程清单是否一致。
+
+## 怎么引用代码和课程
+
+- **引用软件**时，按 [CITATION.cff](CITATION.cff) 标注作者 Jason Wang 和项目名 Grok University CN。需要复现实验时，附上使用的提交号。
+- **引用课程**时，从[中英课节索引](docs/CATALOG.md)找到对应的原站链接。例如，原课引用 Grok University 的 [Spotting hallucinations](https://learn.grok.com/learn/course/ai-foundations/topics/spotting-hallucinations)，普通话配音和「本节要点」引用中文站的[《识别模型幻觉》](https://grok.51winwin.com/learn/ai-foundations/spotting-hallucinations)。
+
+[仓库资料索引](llms.txt)列出课程来源、本站补充内容和软件文档。[网站资料索引](https://grok.51winwin.com/llms.txt)按课程列出中文链接与摘要。
 
 ## 致谢
 

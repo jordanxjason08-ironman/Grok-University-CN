@@ -1,8 +1,12 @@
-# Grok University CN
+# Grok University CN · Grok 大学中文版
 
-[简体中文](README.zh-CN.md) · **English**　|　[中文站](https://grok.51winwin.com/) · [Learn in English](https://grok.51winwin.com/en/) · [Original courses](https://learn.grok.com/catalog)
+[简体中文](README.zh-CN.md) · **English**　|　[中文站](https://grok.51winwin.com/) · [Learn in English](https://grok.51winwin.com/en/) · [Lesson index / 课节索引](docs/CATALOG.md)
 
-### I taught Grok University to speak Mandarin. 🔊
+Learn **AI Fluency, Grok Bot and Grok Build** in Mandarin or English for free. This independent project includes the bilingual learning site and the tools I used to dub the lessons.
+
+[在 Grok University 中文站听普通话配音、看中英字幕、做课后自测。](https://grok.51winwin.com/catalog)
+
+## I taught Grok University to speak Mandarin. 🔊
 
 I used AI to dub over **11 hours of English lessons into Mandarin**. Switch audio mid-sentence and the lesson picks up right where you left off.
 
@@ -25,6 +29,14 @@ Explore [AI Fluency, Grok Bot and Grok Build](https://grok.51winwin.com/en/catal
 - Switch audio and captions independently. Read along in English or Chinese, or listen to bilingual narrations for 55 lessons and one article.
 - Try 5 practice quizzes and 4 study guides written for this site. You can watch, read and practice without an account.
 - Sign in to pick up on your phone where you left off on your computer.
+
+## Try a lesson
+
+| What do you want to do? | Start here | More lessons |
+| --- | --- | --- |
+| Check a function an AI suggested against the library docs | [Spotting hallucinations](https://grok.51winwin.com/en/learn/ai-foundations/spotting-hallucinations) | [AI Fluency](docs/CATALOG.md#ai-fluency) |
+| Save the steps you use to draft a weekly report | [Turn a workflow into a skill](https://grok.51winwin.com/en/learn/introduction-to-grok-bot/turn-a-workflow-into-a-skill) | [Grok Bot](docs/CATALOG.md#grok-bot) |
+| Run a familiar project with a coding agent | [Open a codebase you know in Grok Build](https://grok.51winwin.com/en/learn/getting-started-with-grok-build/open-a-codebase-you-know-in-grok-build) | [Grok Build](docs/CATALOG.md#grok-build) |
 
 ## Common questions
 
@@ -84,6 +96,15 @@ The checkout includes the bilingual lessons, illustrations, quizzes, discussion 
 Chinese pages use unprefixed paths. English pages start with `/en/`. The build generates a [sitemap](https://grok.51winwin.com/sitemap.xml) that pairs each of the 127 public pages with its translation and lists the last modification date for each URL. It excludes accounts, APIs and direct media links.
 
 See [configuration](.env.example) for matching local media archives. If you host your own copy, update the canonical origin in [pages.mjs](tools/seo/pages.mjs) and review the media links in [reader.jsx](site/src/reader.jsx).
+
+If you change the curriculum, run `node tools/catalog.mjs` to refresh the [bilingual index](docs/CATALOG.md). The test suite checks that the index matches the published course list.
+
+## How to cite this project
+
+- **Software.** Use [CITATION.cff](CITATION.cff) to credit Jason Wang for *Grok University CN*. Include the commit you used when reporting a result.
+- **Course content.** Follow the Source link in the [lesson index](docs/CATALOG.md) to cite the original instructor or course. For example, [Spotting hallucinations](https://learn.grok.com/learn/course/ai-foundations/topics/spotting-hallucinations) is the original lesson. The [Mandarin version and Chinese takeaways](https://grok.51winwin.com/learn/ai-foundations/spotting-hallucinations) are from this project.
+
+The [repository source guide](llms.txt) links to the course catalog, project materials and software documentation. The [website index](https://grok.51winwin.com/llms.txt) lists the learning resources in Chinese.
 
 ## Thanks to the original team
 

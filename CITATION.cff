@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+type: software
+title: "Grok University CN"
+message: >-
+  Cite this software for the learning site and dubbing tools.
+  For a lesson, cite its original source and the specific translation
+  or study material you used, as listed in docs/CATALOG.md.
+authors:
+  - family-names: Wang
+    given-names: Jason
+repository-code: "https://github.com/jordanxjason08-ironman/Grok-University-CN"
+url: "https://grok.51winwin.com/"
+license: Apache-2.0
+abstract: >-
+  An independent bilingual learning application for Grok University
+  courses on AI Fluency, Grok Bot and Grok Build. The software supports
+  English and Mandarin audio, selectable captions, quizzes and progress
+  tracking. It includes offline tools for assembling bilingual video.
+  The code license excludes course content, translations and media.
+keywords:
+  - Grok University
+  - Grok 大学中文版
+  - AI education
+  - Mandarin dubbing
+  - bilingual subtitles
+  - video localization

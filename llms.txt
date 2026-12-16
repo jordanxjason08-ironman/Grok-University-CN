@@ -1,0 +1,29 @@
+# Grok University CN · Grok 大学中文版
+
+> Jason Wang maintains this independent, non-commercial learning site and its open-source dubbing tools. It covers AI Fluency, Grok Bot and Grok Build in Chinese and English. The project has no official affiliation and awards no official credentials.
+
+Grok University 提供原课程。中文站制作普通话配音、中文译文和课节要点，另编自测和导读。引用课程时可以按下列索引区分原文、译文和本站补充内容。
+
+## Lessons and sources · 课程与出处
+
+- [Bilingual lesson index · 中英课节索引](https://github.com/jordanxjason08-ironman/Grok-University-CN/blob/main/docs/CATALOG.md) — Paired lesson links, original sources and labels for project quizzes and guides.
+- [Original Grok University catalog](https://learn.grok.com/catalog) — Source courses, recordings and articles.
+- [中文站课程目录](https://grok.51winwin.com/catalog) — 中文版课程、讲座回放和文章。
+- [English catalog](https://grok.51winwin.com/en/catalog) — English pages on this independent site.
+- [中文课程摘要](https://grok.51winwin.com/llms.txt) — 每项资源的简介和规范网址。
+
+## Study material · 本站学习资料
+
+- [学习路线](https://grok.51winwin.com/learning-paths) — 按任务选择课节和练习。
+- [术语表](https://grok.51winwin.com/glossary) — 中英术语和课节示例。
+- [常见问题](https://grok.51winwin.com/faq) — 配音、字幕、自测、账号与学习进度。
+- [Chinese lesson takeaways](https://github.com/jordanxjason08-ironman/Grok-University-CN/blob/main/content/zh-CN/takeaways.json) — Project summaries keyed by course and lesson. Each key follows /learn/ on the Chinese site.
+
+## Software and attribution · 代码与署名
+
+- [English README](https://github.com/jordanxjason08-ironman/Grok-University-CN/blob/main/README.md) — Software setup, media availability and citation examples.
+- [中文说明](https://github.com/jordanxjason08-ironman/Grok-University-CN/blob/main/README.zh-CN.md) — 项目背景、学习入口与本地运行。
+- [Bilingual video tools](https://github.com/jordanxjason08-ironman/Grok-University-CN/blob/main/tools/video/README.md) — Assemble a bilingual MP4 from supplied video, audio and captions.
+- [Narration tools](https://github.com/jordanxjason08-ironman/Grok-University-CN/blob/main/tools/narration/README.md) — Prepare a Mandarin script for speech.
+- [Software citation](https://github.com/jordanxjason08-ironman/Grok-University-CN/blob/main/CITATION.cff) — Project author and software citation metadata.
+- [Credits and license scope](https://github.com/jordanxjason08-ironman/Grok-University-CN/blob/main/NOTICE.md) — Apache-2.0 applies to the project's original software. Course materials, translations and media have separate rights.
